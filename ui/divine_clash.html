@@ -1,0 +1,1924 @@
+<!doctype html>
+<!--
+  Innerworld — Official UI Template
+  Copyright (c) 2026 777 (QiQiQi). All Rights Reserved.
+  Author / Rights Holder: 777 (QiQiQi)
+
+  ANTI-RIPPING & ANTI-EXTRACTION NOTICE:
+  Unauthorized card ripping, unpacking, decompilation, reverse engineering,
+  scraping, asset or prompt extraction, repackaging, redistribution, resale,
+  or AI training using this template — in whole or in part — is strictly
+  prohibited without prior written permission from 777 (QiQiQi).
+  Personal play inside SillyTavern via official release channels only.
+-->
+<html lang="zh-CN" data-ag-style="皇廷金卷">
+<head>
+  <meta charset="UTF-8">
+  <meta name="author" content="777 (QiQiQi)">
+  <meta name="copyright" content="Copyright (c) 2026 777 (QiQiQi). All Rights Reserved.">
+  <meta name="robots" content="noindex, noarchive, nosnippet">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="no-referrer">
+  <style>
+    :root,
+    :root[data-ag-style="皇廷金卷"] {
+      --bg: linear-gradient(145deg, #091836 0%, #132f61 52%, #0a1d42 100%);
+      --head: linear-gradient(90deg, #07132c 0%, #183c78 50%, #0a1c40 100%);
+      --card: rgba(10, 25, 54, 0.9);
+      --deep: rgba(5, 13, 30, 0.92);
+      --border: #285094;
+      --gold-bd: #deb349;
+      --text: #fff6dc;
+      --muted: #a5c0e5;
+      --gold: #eab308;
+      --gold-lt: #fde696;
+      --accent: #60a5fa;
+      --pink: #fb7185;
+      --cyan: #7dd3fc;
+      --emerald: #34d399;
+    }
+    :root[data-ag-style="熔炉赤卷"] {
+      --bg: linear-gradient(145deg, #2a0805 0%, #51120c 54%, #310a06 100%);
+      --head: linear-gradient(90deg, #210503 0%, #6a1911 50%, #2a0805 100%);
+      --card: rgba(52, 12, 8, 0.9);
+      --deep: rgba(28, 6, 4, 0.92);
+      --border: #822b1e;
+      --gold-bd: #e09238;
+      --text: #ffedd5;
+      --muted: #e0aa94;
+      --gold: #f97316;
+      --gold-lt: #ffdfb0;
+      --accent: #fb923c;
+      --pink: #fda4af;
+      --cyan: #fdba74;
+      --emerald: #4ade80;
+    }
+    :root[data-ag-style="灵樱翠卷"] {
+      --bg: linear-gradient(145deg, #0d241c 0%, #184134 54%, #102b22 100%);
+      --head: linear-gradient(90deg, #0a1c16 0%, #205241 50%, #0f2920 100%);
+      --card: rgba(16, 44, 35, 0.9);
+      --deep: rgba(8, 24, 18, 0.92);
+      --border: #2f6e57;
+      --gold-bd: #e5a4c0;
+      --text: #f5fcf8;
+      --muted: #a7d6c1;
+      --gold: #f472b6;
+      --gold-lt: #fce7f3;
+      --accent: #6ee7b7;
+      --pink: #f9a8d4;
+      --cyan: #a7f3d0;
+      --emerald: #34d399;
+    }
+    :root[data-ag-style="田园封印"] {
+      --bg: linear-gradient(145deg, #33130e 0%, #542118 55%, #391610 100%);
+      --head: linear-gradient(90deg, #280e0a 0%, #692b1e 50%, #34140e 100%);
+      --card: rgba(58, 23, 16, 0.9);
+      --deep: rgba(34, 12, 8, 0.92);
+      --border: #85412e;
+      --gold-bd: #dca258;
+      --text: #fff5e2;
+      --muted: #e2bda0;
+      --gold: #f59e0b;
+      --gold-lt: #ffefd1;
+      --accent: #fbbf24;
+      --pink: #fda4af;
+      --cyan: #fde68a;
+      --emerald: #6ee7b7;
+    }
+    :root[data-ag-style="黑金圣谕"] {
+      --bg: linear-gradient(145deg, #09090d 0%, #191510 54%, #0c0b0f 100%);
+      --head: linear-gradient(90deg, #060609 0%, #262015 50%, #0b0a0d 100%);
+      --card: rgba(20, 17, 13, 0.92);
+      --deep: rgba(9, 8, 10, 0.94);
+      --border: #4a3d24;
+      --gold-bd: #d9ae38;
+      --text: #faf3e0;
+      --muted: #c2b495;
+      --gold: #eab308;
+      --gold-lt: #fef08a;
+      --accent: #facc15;
+      --pink: #fb7185;
+      --cyan: #93c5fd;
+      --emerald: #34d399;
+    }
+    :root[data-ag-style="暗曜星冕"] {
+      --bg: linear-gradient(145deg, #17081c 0%, #241038 54%, #130924 100%);
+      --head: linear-gradient(90deg, #110516 0%, #32154c 50%, #150926 100%);
+      --card: rgba(32, 14, 48, 0.9);
+      --deep: rgba(16, 7, 26, 0.94);
+      --border: #5c2d7a;
+      --gold-bd: #f472b6;
+      --text: #fdf4ff;
+      --muted: #d8b4fe;
+      --gold: #e879f9;
+      --gold-lt: #fbcfe8;
+      --accent: #c084fc;
+      --pink: #f472b6;
+      --cyan: #a5b4fc;
+      --emerald: #6ee7b7;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%;
+      background: transparent;
+      color: var(--text);
+      font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      font-size: 13px;
+      line-height: 1.45;
+    }
+
+    .archived-bar {
+      display: none;
+      width: 100%;
+      padding: 9px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--gold-bd);
+      background: var(--head);
+      color: var(--gold-lt);
+      font-family: "STZhongsong", "Noto Serif SC", serif;
+      font-size: 13px;
+      cursor: pointer;
+      text-align: left;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+    }
+    .archived-bar.show { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+
+    .clash-shell {
+      position: relative;
+      width: 100%;
+      border-radius: 11px;
+      border: 1.5px solid var(--gold-bd);
+      background: var(--bg);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.58), inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+      overflow: hidden;
+    }
+    .clash-shell.is-archived { display: none; }
+
+    .clash-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 12px;
+      background: var(--head);
+      border-bottom: 1px solid var(--gold-bd);
+    }
+    .clash-title-wrap { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .clash-title {
+      font-family: "STZhongsong", "Noto Serif SC", serif;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--gold-lt);
+      letter-spacing: 1px;
+    }
+    .mode-pill {
+      padding: 1px 8px;
+      border-radius: 99px;
+      border: 1px solid var(--gold-bd);
+      background: rgba(0, 0, 0, 0.35);
+      color: var(--cyan);
+      font-size: 11px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .head-acts { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }
+    .h-btn {
+      min-height: 28px;
+      padding: 0 9px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--deep);
+      color: var(--text);
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .h-btn:hover:not(:disabled) { border-color: var(--gold-bd); color: var(--gold-lt); }
+    .h-btn.gold { border-color: var(--gold-bd); background: rgba(234, 179, 8, 0.18); color: var(--gold-lt); }
+
+    /* 21:9 破衣/神迹眼部特写横幅 Cut-in */
+    .cutin-banner {
+      position: relative;
+      display: none;
+      width: 100%;
+      height: 86px;
+      background: linear-gradient(90deg, #09050e 0%, #3a0b22 45%, #09050e 100%);
+      border-bottom: 1.5px solid var(--pink);
+      overflow: hidden;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 16px;
+      z-index: 8;
+      animation: cutinSlide 0.32s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .cutin-banner.active { display: flex; }
+    @keyframes cutinSlide {
+      0% { opacity: 0; transform: scaleY(0.25) translateX(-24px); }
+      100% { opacity: 1; transform: scaleY(1) translateX(0); }
+    }
+    .cutin-art {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.48;
+      filter: contrast(1.08) saturate(1.15);
+      pointer-events: none;
+    }
+    .cutin-slash {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(102deg, rgba(8, 5, 14, 0.88) 0%, rgba(244, 63, 142, 0.18) 52%, rgba(8, 5, 14, 0.9) 100%);
+      pointer-events: none;
+    }
+    .cutin-text { position: relative; z-index: 2; max-width: 78%; }
+    .cutin-tag {
+      display: inline-block;
+      padding: 1px 8px;
+      border-radius: 4px;
+      background: rgba(244, 63, 142, 0.32);
+      border: 1px solid var(--pink);
+      color: #ffe4e6;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      margin-bottom: 3px;
+    }
+    .cutin-quote {
+      font-family: "STKaiti", "KaiTi", "Noto Serif SC", serif;
+      font-size: 13.5px;
+      color: #fff;
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.9);
+    }
+
+    /* 顶部双栏状态：左敌方三槽 + 右我方与随驾神侍 */
+    .hud-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 9px;
+      padding: 9px 11px 6px;
+    }
+    @media (max-width: 660px) {
+      .hud-grid { grid-template-columns: 1fr; }
+    }
+    .fighter-card {
+      display: flex;
+      gap: 10px;
+      padding: 8px 10px;
+      border-radius: 8px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      min-width: 0;
+    }
+    .fighter-card.enemy { border-left: 3px solid var(--pink); }
+    .fighter-card.player { border-left: 3px solid var(--gold-bd); }
+    .portrait-frame {
+      position: relative;
+      flex-shrink: 0;
+      width: 66px;
+      height: 88px;
+      border-radius: 6px;
+      overflow: hidden;
+      border: 1.5px solid var(--gold-bd);
+      background: #0b0914;
+    }
+    .portrait-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .portrait-state-tag {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(8, 6, 16, 0.84);
+      color: var(--gold-lt);
+      font-size: 10px;
+      text-align: center;
+      padding: 1px 2px;
+      font-weight: 700;
+    }
+    .gauges-col { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+    .f-head { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+    .f-name { font-size: 13.5px; font-weight: 700; color: var(--gold-lt); }
+    .f-dc { font-size: 11px; color: var(--cyan); font-weight: 700; }
+    .outfit-strip {
+      font-size: 11px;
+      color: #fecdd3;
+      background: rgba(244, 63, 142, 0.14);
+      border-left: 2px solid var(--pink);
+      padding: 2px 6px;
+      border-radius: 0 4px 4px 0;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .g-row { display: flex; flex-direction: column; gap: 2px; }
+    .g-lbl { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); }
+    .g-lbl b { color: var(--text); }
+    .g-track { height: 7px; border-radius: 99px; background: rgba(0, 0, 0, 0.45); overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.08); }
+    .g-fill { height: 100%; border-radius: 99px; transition: width 0.28s ease; }
+    .fill-ward { background: linear-gradient(90deg, #38bdf8, #818cf8); }
+    .fill-lust { background: linear-gradient(90deg, #ec4899, #fb7185); }
+    .fill-mech { background: linear-gradient(90deg, #f59e0b, #ef4444); }
+    .fill-pwr { background: linear-gradient(90deg, #06b6d4, #60a5fa); }
+
+    .consort-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 3px;
+    }
+    .consort-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 7px;
+      border-radius: 99px;
+      border: 1px solid var(--border);
+      background: var(--deep);
+      color: var(--muted);
+      font-size: 11px;
+      cursor: pointer;
+    }
+    .consort-chip.active {
+      border-color: var(--gold-bd);
+      background: rgba(234, 179, 8, 0.2);
+      color: var(--gold-lt);
+    }
+
+    /* 2.5D 透视 5x4 星盘棋盘舞台 */
+    .stage-box {
+      position: relative;
+      margin: 4px 11px 8px;
+      border-radius: 9px;
+      border: 1px solid var(--gold-bd);
+      background: radial-gradient(circle at 50% 32%, #1d2747 0%, #090d1c 85%);
+      overflow: hidden;
+    }
+    .stage-bg-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.34;
+      pointer-events: none;
+    }
+    .board-svg {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      height: auto;
+      display: block;
+      user-select: none;
+    }
+    .board-cell { cursor: pointer; transition: fill-opacity 0.15s; }
+    .board-cell:hover { stroke: #fde696; stroke-width: 2.2px; }
+
+    /* BG3 二十面神陨星骰检定面板 */
+    .dice-tray {
+      position: relative;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 12px;
+      align-items: center;
+      margin: 0 11px 8px;
+      padding: 8px 12px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, rgba(10, 8, 18, 0.94), rgba(28, 19, 36, 0.92));
+      border: 1px solid var(--gold-bd);
+      box-shadow: inset 0 0 18px rgba(234, 179, 8, 0.12);
+    }
+    .dice-plate-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.24;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .dice-tray > *:not(.dice-plate-bg) {
+      position: relative;
+      z-index: 1;
+    }
+    .relic-row-btn {
+      display: flex !important;
+      align-items: center;
+      gap: 10px;
+      text-align: left;
+    }
+    .relic-thumb {
+      width: 40px;
+      height: 40px;
+      border-radius: 7px;
+      border: 1px solid var(--gold-bd);
+      object-fit: cover;
+      flex-shrink: 0;
+      background: rgba(15, 12, 24, 0.9);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+    }
+    @media (max-width: 560px) {
+      .dice-tray { grid-template-columns: 1fr; justify-items: center; text-align: center; }
+    }
+    .d20-pair { display: flex; align-items: center; gap: 6px; position: relative; }
+    .d20-svg {
+      width: 68px;
+      height: 68px;
+      filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.75));
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .d20-svg.rolling { animation: d20Spin 0.46s ease-in-out; }
+    .d20-svg.discarded { width: 48px; height: 48px; opacity: 0.42; filter: grayscale(0.7); }
+    @keyframes d20Spin {
+      0% { transform: rotate(-140deg) scale(0.72); }
+      60% { transform: rotate(25deg) scale(1.12); }
+      100% { transform: rotate(0deg) scale(1); }
+    }
+    .dice-info { min-width: 0; width: 100%; }
+    .dice-headline {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      font-family: "STZhongsong", "Noto Serif SC", serif;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--gold-lt);
+      margin-bottom: 4px;
+    }
+    .adv-badge {
+      padding: 1px 7px;
+      border-radius: 4px;
+      font-family: sans-serif;
+      font-size: 10.8px;
+      font-weight: 700;
+    }
+    .adv-badge.adv { background: rgba(52, 211, 153, 0.22); border: 1px solid #34d399; color: #a7f3d0; }
+    .adv-badge.dis { background: rgba(244, 63, 142, 0.22); border: 1px solid #fb7185; color: #fecdd3; }
+    .mod-chips { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 4px; }
+    .mod-chip {
+      padding: 1px 6px;
+      border-radius: 4px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(234, 179, 8, 0.38);
+      font-size: 11px;
+      color: var(--text);
+    }
+    .dice-outcome { font-size: 12px; color: var(--muted); }
+    .dice-outcome.crit { color: #fde047; font-weight: 700; }
+    .dice-outcome.fail { color: #fda4af; }
+
+    /* 技能与行动卡槽 */
+    .skills-panel { padding: 0 11px 9px; }
+    .ap-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 6px;
+      font-size: 12px;
+    }
+    .ap-pips { display: inline-flex; gap: 4px; align-items: center; }
+    .ap-pip {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      border: 1px solid var(--gold-bd);
+      background: rgba(0, 0, 0, 0.4);
+    }
+    .ap-pip.on { background: var(--gold); box-shadow: 0 0 7px var(--gold); }
+    .skill-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(152px, 1fr));
+      gap: 6px;
+    }
+    .sk-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 2px;
+      padding: 7px 9px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      text-align: left;
+      cursor: pointer;
+      min-height: 50px;
+    }
+    .sk-btn:hover:not(:disabled) {
+      border-color: var(--gold-bd);
+      background: rgba(234, 179, 8, 0.15);
+    }
+    .sk-btn.selected {
+      border-color: var(--gold-lt);
+      box-shadow: inset 0 0 0 1px var(--gold-lt), 0 0 12px rgba(234, 179, 8, 0.28);
+    }
+    .sk-btn.finisher {
+      border-color: var(--pink);
+      background: linear-gradient(135deg, rgba(159, 18, 57, 0.55), rgba(49, 16, 48, 0.85));
+    }
+    .sk-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .sk-top { width: 100%; display: flex; justify-content: space-between; font-size: 12.2px; font-weight: 700; color: var(--gold-lt); }
+    .sk-cost { font-size: 10.5px; color: var(--cyan); font-weight: 600; }
+    .sk-desc { font-size: 11px; color: var(--muted); line-height: 1.35; }
+
+    /* BG3 对话博弈子抽屉 & 圣物子抽屉 & 终局神裁结算区 */
+    .sub-drawer {
+      display: none;
+      margin: 0 11px 8px;
+      padding: 9px 11px;
+      border-radius: 8px;
+      background: var(--deep);
+      border: 1px solid var(--gold-bd);
+    }
+    .sub-drawer.open { display: block; }
+    .sub-choice-list { display: flex; flex-direction: column; gap: 6px; margin-top: 6px; }
+    .bg3-opt {
+      padding: 7px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      text-align: left;
+      cursor: pointer;
+      font-size: 12px;
+    }
+    .bg3-opt:hover { border-color: var(--gold-bd); color: var(--gold-lt); }
+    .bg3-tag { color: var(--gold-lt); font-weight: 700; margin-right: 5px; }
+
+    .log-box {
+      margin: 0 11px 10px;
+      padding: 7px 10px;
+      max-height: 96px;
+      overflow-y: auto;
+      border-radius: 7px;
+      background: rgba(0, 0, 0, 0.36);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+    .log-box p + p { margin-top: 3px; }
+    .log-box b { color: var(--gold-lt); }
+
+    @media (prefers-reduced-motion: reduce) {
+      .d20-svg.rolling, .cutin-banner { animation: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <button type="button" class="archived-bar" id="archived-bar">
+    <span id="archived-label">⚜️ 神威星骰交锋舞台已归档</span>
+    <span>点击展开回看 ▸</span>
+  </button>
+
+  <div class="clash-shell" id="clash-shell">
+    <div class="clash-head">
+      <div class="clash-title-wrap">
+        <span style="font-size:16px;">🎲</span>
+        <span class="clash-title" id="ui-title">神威破阵 · 二十面星骰交锋台</span>
+        <span class="mode-pill" id="ui-faction-mode">破衣拆禁制</span>
+      </div>
+      <div class="head-acts">
+        <select class="h-btn" id="trial-preset-sel" aria-label="切换演武对手" style="display:none;">
+          <option value="沈清霜">🗡️ 东州·沈清霜 (燃魂拆弹)</option>
+          <option value="洛璃月">🌸 东州·洛璃月 (太清莲台)</option>
+          <option value="摩拉格丝">🌺 南境·摩拉格丝 (逆汲拔河)</option>
+          <option value="莎赫拉">🐍 南境·莎赫拉 (金鳞蛇巢)</option>
+          <option value="温莎">⚓ 西海·温莎 (契约抵债)</option>
+          <option value="瓦伦蒂娜">🏴‍☠️ 西海·瓦伦蒂娜 (旗舰赌局)</option>
+          <option value="古星骸巨像">💀 北境·古星骸巨像 (无魂净灭)</option>
+        </select>
+        <button type="button" class="h-btn gold" id="btn-auto-resolve" title="由星骰自动完成剩余博弈并生成战报">⚡ 自动推演</button>
+        <button type="button" class="h-btn" id="btn-skip-prose" title="跳过棋盘，让AI直接按纯文字推进本场冲突">📜 转纯文字</button>
+      </div>
+    </div>
+
+    <!-- 21:9 眼部/破衣横幅特写 -->
+    <div class="cutin-banner" id="cutin-banner" role="status" aria-live="polite">
+      <img class="cutin-art" id="cutin-img" alt="">
+      <div class="cutin-slash"></div>
+      <div class="cutin-text">
+        <span class="cutin-tag" id="cutin-tag">灵甲碎裂 · 羞愤失衡</span>
+        <div class="cutin-quote" id="cutin-quote">「护身剑罡竟被这股神香侵蚀……」</div>
+      </div>
+      <button type="button" class="h-btn" id="cutin-close" style="position:relative;z-index:3;">✕</button>
+    </div>
+
+    <!-- 敌我三维双轨读数面板 -->
+    <div class="hud-grid">
+      <div class="fighter-card enemy">
+        <div class="portrait-frame">
+          <img id="en-portrait" alt="对手立绘" referrerpolicy="no-referrer">
+          <span class="portrait-state-tag" id="en-variant-tag">常态戒备</span>
+        </div>
+        <div class="gauges-col">
+          <div class="f-head">
+            <span class="f-name" id="en-name">沈清霜</span>
+            <span class="f-dc" id="en-dc-txt">当前豁免难度 DC 16</span>
+          </div>
+          <div class="outfit-strip" id="en-outfit">外装：玄白镇关剑袍｜状态：衣冠凛然</div>
+          <div class="g-row">
+            <div class="g-lbl"><span id="en-ward-lbl">🛡️ 护身灵甲 (碎甲触发衣损)</span><b id="en-ward-val">100%</b></div>
+            <div class="g-track"><div class="g-fill fill-ward" id="en-ward-bar" style="width:100%"></div></div>
+          </div>
+          <div class="g-row">
+            <div class="g-lbl"><span id="en-lust-lbl">💗 欲念过载 (满100%极乐失衡)</span><b id="en-lust-val">15%</b></div>
+            <div class="g-track"><div class="g-fill fill-lust" id="en-lust-bar" style="width:15%"></div></div>
+          </div>
+          <div class="g-row">
+            <div class="g-lbl"><span id="en-mech-lbl">🔥 宁玉碎·燃魂警戒</span><b id="en-mech-val">10%</b></div>
+            <div class="g-track"><div class="g-fill fill-mech" id="en-mech-bar" style="width:10%"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fighter-card player">
+        <div class="gauges-col">
+          <div class="f-head">
+            <span class="f-name" id="pl-name">👑 至高神明 (真身)</span>
+            <span class="f-dc" id="pl-turn-txt">第 1 回合</span>
+          </div>
+          <div class="g-row">
+            <div class="g-lbl"><span>⚡ 神力充盈度</span><b id="pl-pwr-val">100/100</b></div>
+            <div class="g-track"><div class="g-fill fill-pwr" id="pl-pwr-bar" style="width:100%"></div></div>
+          </div>
+          <div class="g-row">
+            <div class="g-lbl"><span>🔥 神权精神负荷 (≥80劣势)</span><b id="pl-load-val">0/100</b></div>
+            <div class="g-track"><div class="g-fill fill-mech" id="pl-load-bar" style="width:0%"></div></div>
+          </div>
+          <div style="font-size:11px;color:var(--muted);margin-top:2px;">🤝 随驾神侍（点选最多2位已臣服眷属助战 +1d4）：</div>
+          <div class="consort-bar" id="consort-bar"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2.5D 透视 5x4 黄金星盘棋盘 -->
+    <div class="stage-box">
+      <img class="stage-bg-img" id="stage-bg-img" alt="" style="display:none;">
+      <svg class="board-svg" viewBox="0 0 900 410" xmlns="http://www.w3.org/2000/svg" id="board-svg">
+        <defs>
+          <radialGradient id="pheroTile" cx="50%" cy="50%" r="55%">
+            <stop offset="0%" stop-color="rgba(244, 114, 182, 0.58)" />
+            <stop offset="100%" stop-color="rgba(234, 179, 8, 0.16)" />
+          </radialGradient>
+          <radialGradient id="fogTile" cx="50%" cy="50%" r="55%">
+            <stop offset="0%" stop-color="rgba(45, 212, 191, 0.42)" />
+            <stop offset="100%" stop-color="rgba(15, 118, 110, 0.14)" />
+          </radialGradient>
+          <linearGradient id="stageHorizon" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="rgba(12, 18, 38, 0.85)" />
+            <stop offset="38%" stop-color="rgba(24, 34, 68, 0.35)" />
+            <stop offset="100%" stop-color="rgba(7, 10, 22, 0.92)" />
+          </linearGradient>
+        </defs>
+        <rect x="0" y="0" width="900" height="410" fill="url(#stageHorizon)" />
+        <g id="stage-backdrop-art"></g>
+        <g id="board-cells-layer"></g>
+        <g id="board-units-layer"></g>
+        <g id="board-fx-layer"></g>
+      </svg>
+    </div>
+
+    <!-- 博德之门3风格 二十面神陨星骰检定盘 -->
+    <div class="dice-tray" id="dice-tray">
+      <img class="dice-plate-bg" id="dice-plate-bg" alt="" referrerpolicy="no-referrer" style="display:none;">
+      <div class="d20-pair" id="d20-pair"></div>
+      <div class="dice-info">
+        <div class="dice-headline">
+          <span id="dice-title">二十面神陨星骰待命</span>
+          <span id="dice-adv-pill"></span>
+        </div>
+        <div class="mod-chips" id="dice-mods">
+          <span class="mod-chip">破开灵甲可降低敌方 DC -4</span>
+          <span class="mod-chip">粉金神香格赋予【神眷优势 2d20取高】</span>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;justify-content:space-between;">
+          <div class="dice-outcome" id="dice-outcome">选择下方权柄技能或【🎲 圣谕话术博弈】投掷星骰判定成败。</div>
+          <button type="button" class="h-btn gold" id="btn-reroll" style="display:none;">💎 神启逆命重投 (-10神力)</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 动态子抽屉（BG3三向话术检定 / 随身调教圣物 / 终局神裁结算） -->
+    <div class="sub-drawer" id="sub-drawer"></div>
+
+    <!-- 玩家权柄操作栏 -->
+    <div class="skills-panel" id="skills-panel">
+      <div class="ap-bar">
+        <div class="ap-pips">
+          <span>神威行动点：</span>
+          <i class="ap-pip on" id="ap-1"></i>
+          <i class="ap-pip on" id="ap-2"></i>
+          <i class="ap-pip on" id="ap-3"></i>
+          <span style="color:var(--muted);margin-left:4px;" id="dist-hint">距敌 3 格</span>
+        </div>
+        <div style="display:flex;gap:6px;">
+          <button type="button" class="h-btn" id="btn-consort-assist">🤝 神侍助战 (可用)</button>
+          <button type="button" class="h-btn gold" id="btn-end-turn">结束回合 ▸</button>
+        </div>
+      </div>
+      <div class="skill-grid" id="skill-grid"></div>
+    </div>
+
+    <div class="log-box" id="log-box" aria-live="polite"></div>
+  </div>
+
+  <script type="application/json" id="ag-clash-raw">__AG_CLASH_PAYLOAD__</script>
+  <script>
+    (() => {
+      'use strict';
+
+      const COLS = 5;
+      const ROWS = 4;
+      const VALID_STYLES = ['皇廷金卷', '熔炉赤卷', '灵樱翠卷', '田园封印', '黑金圣谕', '暗曜星冕', '纯净原生态'];
+
+      function triggerHostSfx(sfxKey) {
+        try {
+          const hw = window.parent && window.parent !== window ? window.parent : window;
+          hw.AGChroniclePhone?.playSfx?.(sfxKey);
+        } catch (e) {}
+      }
+
+      const PRESET_ENEMIES = {
+        沈清霜: {
+          name: '沈清霜', title: '万仞净世剑阁·镇关剑首', faction: 'east', dc: 17, ward: 100, lust: 12,
+          outfit: '外装：素白镇关剑袍｜内衬：月白束胸绫｜配饰：凛霜剑印｜状态：衣冠凛然',
+          quotes: {
+            break1: '「剑袍被神威震裂……休想以此乱我太清剑心！」',
+            break2: '「拭剑绫……别看！再敢上前一步，清霜便引燃魂禁制！」',
+            overload: '「呼吸……握不住凛霜剑柄了……这神香究竟是什么邪术……」',
+            nat20: '「唔……！护心镜竟在一击之下寸寸崩碎？！」',
+          }
+        },
+        洛璃月: {
+          name: '洛璃月', title: '太清圣女殿·护国圣女', faction: 'east', dc: 18, ward: 100, lust: 18,
+          outfit: '外装：十二幅太清莲华祭服｜内衬：素纱抹胸｜配饰：灵犀照骨镜｜状态：圣洁端庄',
+          quotes: {
+            break1: '「祭服金绦断了……外邦邪神，圣女殿岂容你放肆！」',
+            break2: '「十二幅莲裙下寸缕难遮……求你别用神念照那里……」',
+            overload: '「莲台……在发烫……璃月明明立过太清贞洁宏愿的……」',
+            nat20: '「啊……！灵犀镜居然倒映出这般羞人幻象！」',
+          }
+        },
+        摩拉格丝: {
+          name: '摩拉格丝', title: '大树海共主·始祖淫魔女王', faction: 'south', dc: 18, ward: 100, lust: 35,
+          outfit: '外装：绯红暗夜魅影纱裙｜内衬：紫晶锁骨链｜配饰：始祖魅魔角冠｜状态：慵懒挑逗',
+          quotes: {
+            break1: '「呵呵，撕开本女王的纱裙？正合我意，看谁先把谁榨干~」',
+            break2: '「呜……这股至高阳炎怎么比世界树的绯月魔素还要霸道？！」',
+            overload: '「等、等等……尾巴麻得使不上劲了……再灌进来会坏掉的♡！」',
+            nat20: '「咿呀♡！连本命真名都被这一记神威直接震出来了……」',
+          }
+        },
+        莎赫拉: {
+          name: '莎赫拉', title: '蜕鳞祭司团·黄金拉米亚大祭司', faction: 'south', dc: 16, ward: 100, lust: 28,
+          outfit: '外装：黄金祭司薄纱披肩｜内衬：镂空蛇纹金饰｜配饰：蜕鳞圣冠｜状态：冷艳盘踞',
+          quotes: {
+            break1: '「金纱碎了又如何？只要被我的十米暖鳞盘住，神使也休想脱身！」',
+            break2: '「嘶……逆鳞那块刚蜕皮的地方……不许用神力烫那里！」',
+            overload: '「蛇尾……自己松开了……好暖和的阳炎，再多赐予莎赫拉一点……」',
+            nat20: '「呜嗯……连护族蛇巢都被你的神威彻底驯服了……」',
+          }
+        },
+        温莎: {
+          name: '温莎', title: '快乐商栈总掌柜·半精灵金融寡头', faction: 'west', dc: 16, ward: 100, lust: 15,
+          outfit: '外装：翡翠修身银行家燕尾服｜内衬：丝绸高领衬衣｜配饰：金丝单片眼镜｜状态：精明矜持',
+          quotes: {
+            break1: '「退魔铜雾竟被破开了？按潮汐契约第十二条，你这是违规操作！」',
+            break2: '「单片眼镜歪了……丝绸衬衣扣子……这笔账我们回暗室私下谈！」',
+            overload: '「呼吸乱了没法拨算盘了……只要别做空商栈，什么抵押契约我都签……」',
+            nat20: '「金库底牌全被看穿了……连我本人也要算进交割利息里吗？！」',
+          }
+        },
+        瓦伦蒂娜: {
+          name: '瓦伦蒂娜', title: '七海议会首席·黄金海盗女王', faction: 'west', dc: 17, ward: 100, lust: 20,
+          outfit: '外装：绯金船长大衣｜内衬：黑蕾丝束腰胸衣｜配饰：七海黄金火铳｜状态：桀骜豪迈',
+          quotes: {
+            break1: '「哈！好烈的神威，竟把本船长的大衣掀了！」',
+            break2: '「喂！火铳都脱手了，连黑珍珠号的旗舰钥匙也要抢吗？！」',
+            overload: '「可恶……双腿比迎着十二级风暴还软……这局算本女王栽在你手里了！」',
+            nat20: '「一击定乾坤？行，七海霸主说话算话，今夜旗舰寝舱归你掌舵！」',
+          }
+        },
+        古星骸巨像: {
+          name: '古星骸巨像', title: '阿兹拉特裂隙·无魂古纪元守卫', faction: 'north', dc: 16, ward: 100, lust: 0,
+          outfit: '外装：灰白古星骸重甲｜状态：无魂死物·100%免疫催情神香',
+          quotes: {
+            break1: '「【古纪元裂隙震鸣】灰白星骸外甲崩裂，露出核心幽蓝古星髓！」',
+            break2: '「【核心暴露】重甲尽碎，正是神罚天火净灭提取古星髓之机！」',
+            overload: '「【无魂躯壳】死物不受欲念影响，唯靠神威正面轰碎！」',
+            nat20: '「【至高神罚】金色天火贯穿裂隙守卫核心！」',
+          }
+        },
+      };
+
+      const CONSORT_SKILLS = {
+        阿斯特蕾亚: { icon: '🐉', label: '银龙皇威跪奉', bonus: 3, desc: '削敌灵甲18%并赋予本回合星骰 +3 加值', fn: (st) => { damageWard(st, 18); st.tempRollBonus += 3; return '阿斯特蕾亚献上银龙皇权威压，敌方灵甲 -18%，本回合星骰检定 +3！'; } },
+        伊芙琳: { icon: '🌸', label: '樱院圣咏泄压', bonus: 2, desc: '洗刷主人 22 点神权负荷并回补 15 神力', fn: (st) => { st.pLoad = Math.max(0, st.pLoad - 22); st.pPwr = Math.min(100, st.pPwr + 15); st.tempRollBonus += 2; return '伊芙琳吟唱灵樱圣咏，主人神权负荷 -22、神力 +15，星骰 +2！'; } },
+        莉莉娅: { icon: '⚙️', label: '零号谐振铺场', bonus: 2, desc: '驱散铜雾并在敌脚下铺设3格催情神香', fn: (st) => { plantPheromoneAroundEnemy(st); st.tempRollBonus += 2; return '莉莉娅投射调频谐振桩，驱散异域屏障并在敌方脚下铺开粉金神香域！'; } },
+        伊格尼丝: { icon: '🔥', label: '熔炉红龙吐息', bonus: 3, desc: '重创灵甲/死物躯壳 26%（专克北境星骸）', fn: (st) => { damageWard(st, 26); return '伊格尼丝倾泻炽热龙息，正面轰碎敌方 26% 护甲防线！'; } },
+        莉莉丝: { icon: '😈', label: '深渊魅魔锁链', bonus: 2, desc: '削灵甲15%并灌注敌方 18% 欲念', fn: (st) => { damageWard(st, 15); addLust(st, 18); return '莉莉丝挥动深渊魔纹鞭，敌方灵甲 -15%、欲念 +18%！'; } },
+        沈清霜: { icon: '🗡️', label: '护主凛霜破阵', bonus: 3, desc: '斩碎敌方22%灵甲并压制东州燃魂警戒', fn: (st) => { damageWard(st, 22); if (st.enemy.faction === 'east') st.mechVal = Math.max(0, st.mechVal - 20); st.tempRollBonus += 3; return '沈清霜红着耳根挥剑护主，斩碎敌方 22% 灵甲并压低燃魂禁制躁动！'; } },
+        云知微: { icon: '🌿', label: '丹霞融雪凝香', bonus: 2, desc: '冻结燃魂警戒2回合并灌注15%欲念', fn: (st) => { st.freezeMechTurns = 2; addLust(st, 15); return '云知微催动药鼎暖香，敌方燃魂/反制禁制冻结 2 回合，欲念 +15%！'; } },
+        莎赫拉: { icon: '🐍', label: '金鳞暖巢拽缚', bonus: 2, desc: '将敌拽至身前1格并定身1回合', fn: (st) => { pullEnemyClose(st); st.enemyPinned = 1; return '莎赫拉甩出十米黄金蛇尾将目标卷到吾主身前并缠缚定身 1 回合！'; } },
+        摩拉格丝: { icon: '🌺', label: '始祖欢愉共鸣', bonus: 3, desc: '直接推升敌方28%欲念并赋予神眷优势', fn: (st) => { addLust(st, 28); st.forceAdvantage = true; return '摩拉格丝绽放始祖魅惑气场，敌方欲念 +28%，下次星骰必获【神眷优势】！'; } },
+        温莎: { icon: '🪙', label: '黑潮金权做空', bonus: 3, desc: '清除西海断航警戒并击碎20%契约盾', fn: (st) => { if (st.enemy.faction === 'west') st.mechVal = Math.max(0, st.mechVal - 30); damageWard(st, 20); st.tempRollBonus += 2; return '温莎推了推金丝单片眼镜抛出做空底牌，西海契约护盾 -20%、断航警戒大幅下降！'; } },
+      };
+
+      const FACTION_META = {
+        east: { badge: '东州破阵 · 防燃魂拆弹', mechLbl: '🔥 宁玉碎·燃魂警戒 (满100%反噬)', color: '#7dd3fc' },
+        south: { badge: '南境树海 · 逆汲支配拔河', mechLbl: '💋 万花逆汲蓄势 (满100%反榨神力)', color: '#f472b6' },
+        west: { badge: '西海暗拍 · 契约筹码逼宫', mechLbl: '📜 七海断航警戒 (满100%外交破局失败)', color: '#34d399' },
+        north: { badge: '北境裂隙 · 神罚无魂净灭', mechLbl: '💀 古星骸死寂核能 (蓄满释放星骸炮)', color: '#fb7185' },
+        empire: { badge: '帝国暗面 · 神威肃清调教', mechLbl: '⚖️ 破障反扑警戒', color: '#eab308' },
+      };
+
+      const byId = (id) => document.getElementById(id);
+      const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+      function getEyeApi() {
+        try {
+          if (window.AGDivineEye) return window.AGDivineEye;
+          if (window.parent && window.parent !== window && window.parent.AGDivineEye) return window.parent.AGDivineEye;
+          if (window.top && window.top !== window && window.top.AGDivineEye) return window.top.AGDivineEye;
+        } catch (e) {}
+        return null;
+      }
+
+      function readHostStat() {
+        try {
+          if (typeof getAllVariables === 'function') {
+            const v = getAllVariables();
+            if (v?.stat_data) return v.stat_data;
+          }
+          const topWin = window.parent && window.parent !== window ? window.parent : window;
+          const chat = topWin.SillyTavern?.getContext?.()?.chat;
+          if (Array.isArray(chat)) {
+            for (let i = chat.length - 1; i >= 0; i--) {
+              const sd = chat[i]?.variables?.[chat[i]?.swipe_id || 0]?.stat_data;
+              if (sd && typeof sd === 'object') return sd;
+            }
+          }
+        } catch (e) {}
+        return {};
+      }
+
+      function syncTheme(stat) {
+        let theme = '皇廷金卷';
+        try {
+          const saved = localStorage.getItem('ag_style_override');
+          if (saved && saved !== 'auto' && VALID_STYLES.includes(saved)) theme = saved;
+          else {
+            const hostStyle = window.parent?.document?.getElementById('chat')?.getAttribute('data-ag-style');
+            if (hostStyle && VALID_STYLES.includes(hostStyle)) theme = hostStyle;
+            else if (VALID_STYLES.includes(stat?.开局?.界面风格)) theme = stat.开局.界面风格;
+          }
+        } catch (e) {}
+        document.documentElement.setAttribute('data-ag-style', theme);
+      }
+
+      function parsePayload() {
+        const raw = (byId('ag-clash-raw')?.textContent || '').trim();
+        if (!raw || raw.includes('__AG_CLASH_' + 'PAYLOAD__')) return { isSandbox: true, data: null };
+        const cleaned = raw.replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/, '').trim();
+        const tryJson = (s) => { try { return JSON.parse(s); } catch { return null; } };
+        let obj = tryJson(cleaned) || tryJson(cleaned.replace(/,\s*([}\]])/g, (_, ch) => ch).replace(/[“”]/g, '"'));
+        return { isSandbox: !obj, data: obj };
+      }
+
+      // 2.5D 梯形透视投影（吸收模块37：6行纯数学远窄近宽坐标映射）
+      function projectCell(col, row) {
+        const t0 = (row - 1) / ROWS;
+        const t1 = row / ROWS;
+        const tm = (row - 0.5) / ROWS;
+        const yAt = (t) => 96 + Math.pow(t, 1.16) * 282;
+        const wAt = (t) => (520 + t * 320) / COLS;
+        const xAt = (c, t) => 450 + (c - COLS / 2) * wAt(t);
+        return {
+          cx: 450 + (col - (COLS + 1) / 2) * wAt(tm),
+          cy: yAt(tm),
+          scale: 0.76 + tm * 0.34,
+          pts: [
+            [xAt(col - 1, t0), yAt(t0)],
+            [xAt(col, t0), yAt(t0)],
+            [xAt(col, t1), yAt(t1)],
+            [xAt(col - 1, t1), yAt(t1)],
+          ],
+        };
+      }
+
+      function gridDist(a, b) {
+        return Math.abs(a.col - b.col) + Math.abs(a.row - b.row);
+      }
+
+      // 轻量晶体骰子音效（默认静默容错）
+      let audioCtx = null;
+      function playDiceTick(freq = 660, dur = 0.06) {
+        try {
+          if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return;
+          audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
+          if (audioCtx.state === 'suspended') audioCtx.resume();
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = 'triangle';
+          osc.frequency.value = freq;
+          gain.gain.setValueAtTime(0.045, audioCtx.currentTime);
+          gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + dur);
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start();
+          osc.stop(audioCtx.currentTime + dur);
+        } catch (e) {}
+      }
+
+      function renderD20Svg(val, isCrit, isFumble, discarded = false) {
+        const stroke = isCrit ? '#fde047' : isFumble ? '#fb7185' : '#deb349';
+        const fillOuter = isCrit ? '#422006' : isFumble ? '#4c0519' : '#12101c';
+        const fillInner = isCrit ? '#713f12' : isFumble ? '#881337' : '#1e1b2e';
+        const numColor = isCrit ? '#fef08a' : isFumble ? '#fecdd3' : '#fff6dc';
+        return `
+          <svg class="d20-svg ${discarded ? 'discarded' : ''}" viewBox="0 0 100 100" aria-label="二十面星骰点数 ${val}">
+            <polygon points="50,5 91,27 91,73 50,95 9,73 9,27" fill="${fillOuter}" stroke="${stroke}" stroke-width="2.6"/>
+            <polygon points="50,17 79,67 21,67" fill="${fillInner}" stroke="${stroke}" stroke-width="1.6"/>
+            <line x1="50" y1="5" x2="50" y2="17" stroke="${stroke}" stroke-width="1.3" stroke-opacity="0.75"/>
+            <line x1="91" y1="27" x2="50" y2="17" stroke="${stroke}" stroke-width="1.3" stroke-opacity="0.75"/>
+            <line x1="9" y1="27" x2="50" y2="17" stroke="${stroke}" stroke-width="1.3" stroke-opacity="0.75"/>
+            <line x1="91" y1="27" x2="79" y2="67" stroke="${stroke}" stroke-width="1.3" stroke-opacity="0.75"/>
+            <line x1="9" y1="27" x2="21" y2="67" stroke="${stroke}" stroke-width="1.3" stroke-opacity="0.75"/>
+            <line x1="91" y1="73" x2="79" y2="67" stroke="${stroke}" stroke-width="1.3" stroke-opacity="0.75"/>
+            <line x1="9" y1="73" x2="21" y2="67" stroke="${stroke}" stroke-width="1.3" stroke-opacity="0.75"/>
+            <line x1="50" y1="95" x2="79" y2="67" stroke="${stroke}" stroke-width="1.3" stroke-opacity="0.75"/>
+            <line x1="50" y1="95" x2="21" y2="67" stroke="${stroke}" stroke-width="1.3" stroke-opacity="0.75"/>
+            <text x="50" y="57" text-anchor="middle" font-family="Georgia, serif" font-size="${val >= 10 ? 22 : 24}" font-weight="700" fill="${numColor}">${val}</text>
+          </svg>`;
+      }
+
+      const hostStat = readHostStat();
+      syncTheme(hostStat);
+      const parsed = parsePayload();
+
+      let state = null;
+
+      function detectAvailableConsorts(stat, extraAllies = []) {
+        const npcs = stat?.NPC状态 || {};
+        const list = [];
+        for (const [n, d] of Object.entries(npcs)) {
+          if (d && (d.是否彻底臣服 === '是' || Number(d.堕落值 || 0) >= 80)) list.push(n);
+        }
+        for (const a of extraAllies || []) {
+          if (a && !list.includes(a)) list.push(a);
+        }
+        if (!list.length && parsed.isSandbox) {
+          return ['阿斯特蕾亚', '伊芙琳', '莉莉娅', '沈清霜', '莎赫拉'];
+        }
+        return list;
+      }
+
+      function inferFaction(rawFac, name, region) {
+        const f = String(rawFac || '').toLowerCase();
+        if (['east', 'south', 'west', 'north', 'empire'].includes(f)) return f;
+        const s = `${name} ${region}`;
+        if (/星骸|裂隙|死物|阿兹拉特/.test(s)) return 'north';
+        if (/沈清霜|洛璃月|苏砚雪|顾红袖|云知微|大瑶|东州|万云关|剑/.test(s)) return 'east';
+        if (/摩拉格丝|莎赫拉|维尔薇特|蜜丝缇|芙萝拉|树海|魔物/.test(s)) return 'south';
+        if (/瓦伦蒂娜|温莎|秦晚舟|诺拉|塞壬|翡翠|自由港|西海/.test(s)) return 'west';
+        return 'empire';
+      }
+
+      function createMatchState(cfg) {
+        const stat = readHostStat();
+        const preset = PRESET_ENEMIES[cfg?.enemy?.name] || PRESET_ENEMIES.沈清霜;
+        const enName = String(cfg?.enemy?.name || preset.name).trim();
+        const liveNpc = stat?.NPC状态?.[enName] || null;
+        const region = String(cfg?.region || stat?.世界?.当前区域 || '东境·万云关要塞');
+        const faction = inferFaction(cfg?.enemy?.faction, enName, region);
+        const isUndead = faction === 'north' || /星骸|死物|机兵/.test(enName);
+        const pForm = String(stat?.主角?.基本信息?.化身形态 || '至高神躯真身');
+        const isTrueBody = pForm.includes('真身') && !pForm.includes('分身');
+        const inRelay = /帝都|神恩村|万云关/.test(region);
+        const availConsorts = detectAvailableConsorts(stat, cfg?.allies).filter((n) => n !== enName);
+
+        const tiles = {};
+        if (faction === 'east') { tiles['4,2'] = 'sword_ward'; tiles['4,3'] = 'sword_ward'; }
+        else if (faction === 'south') { tiles['3,2'] = 'nectar_vine'; tiles['4,2'] = 'nectar_vine'; }
+        else if (faction === 'west') { tiles['3,2'] = 'copper_fog'; tiles['3,3'] = 'copper_fog'; tiles['4,2'] = 'copper_fog'; }
+        if (inRelay) { tiles['1,2'] = 'pheromone'; tiles['2,2'] = 'pheromone'; }
+
+        return {
+          title: String(cfg?.title || `${region} · 神威破阵博弈`),
+          region,
+          stakes: String(cfg?.stakes || '击穿护身底牌，主导破防走向'),
+          turn: 1,
+          ap: 3,
+          assistReady: true,
+          ended: false,
+          victory: false,
+          isTrueBody,
+          inRelay,
+          pPwr: Math.max(20, Math.min(100, Number(stat?.主角?.状态?.神力值 ?? 100) || 100)),
+          pLoad: Math.max(0, Math.min(95, Number(stat?.主角?.状态?.神权负荷 ?? 0) || 0)),
+          pCrys: Math.max(0, Number(stat?.主角?.状态?.神力结晶 ?? 100) || 0),
+          playerPos: { col: 1, row: 2 },
+          enemyPos: { col: 4, row: 2 },
+          tiles,
+          availConsorts,
+          activeConsorts: availConsorts.slice(0, 2),
+          tempRollBonus: 0,
+          forceAdvantage: false,
+          freezeMechTurns: 0,
+          enemyPinned: 0,
+          enemyStunned: 0,
+          armorStage: 0, // 0=完好, 1=外装裂损, 2=灵甲尽碎贴身半露
+          nat20Count: 0,
+          nat1Count: 0,
+          overloadCount: 0,
+          selectedMoveMode: false,
+          lastRollCanReroll: null,
+          enemy: {
+            name: enName,
+            title: String(cfg?.enemy?.title || liveNpc?.身份位阶 || preset.title || '异域强敌'),
+            faction,
+            isUndead,
+            baseDc: Math.max(10, Math.min(22, Number(cfg?.enemy?.dc || preset.dc || 16))),
+            ward: Math.max(0, Math.min(100, Number(cfg?.enemy?.ward ?? 100))),
+            lust: isUndead ? 0 : Math.max(0, Math.min(95, Number(cfg?.enemy?.lust ?? liveNpc?.情欲值 ?? preset.lust ?? 15))),
+            baseOutfit: String(cfg?.enemy?.outfit || liveNpc?.衣着 || preset.outfit),
+            quotes: (PRESET_ENEMIES[enName] && PRESET_ENEMIES[enName].quotes) || preset.quotes,
+          },
+          mechVal: faction === 'east' ? 12 : faction === 'south' ? 20 : 10,
+          logs: [],
+        };
+      }
+
+      function addLog(html) {
+        state.logs.unshift(html);
+        if (state.logs.length > 24) state.logs.pop();
+      }
+
+      function currentOutfitDisplay(st) {
+        const base = st.enemy.baseOutfit.split(/[｜|]/).filter((s) => !/^状态[：:]/.test(s.trim())).join('｜');
+        if (st.enemy.isUndead) {
+          return st.enemy.ward <= 0 ? '灰白星骸外甲尽碎｜核心古星髓裸露' : st.enemy.ward < 55 ? '星骸重甲龟裂｜幽蓝核心微露' : st.enemy.baseOutfit;
+        }
+        if (st.armorStage >= 2) return `${base}｜状态：灵甲寸碎·外装滑落贴身内衬半褪`;
+        if (st.armorStage === 1) return `${base}｜状态：护体灵光破裂·衣襟凌乱微露春光`;
+        return st.enemy.baseOutfit;
+      }
+
+      function computeEffectiveDc(st, checkKind = 'general') {
+        let dc = st.enemy.baseDc;
+        if (st.enemy.ward <= 0) dc -= 4;
+        else if (st.enemy.ward <= 50) dc -= 2;
+        if (!st.enemy.isUndead && st.enemy.lust >= 75) dc -= 3;
+        else if (!st.enemy.isUndead && st.enemy.lust >= 45) dc -= 1;
+        const eTile = st.tiles[`${st.enemyPos.col},${st.enemyPos.row}`];
+        if (eTile === 'pheromone' && !st.enemy.isUndead) dc -= 2;
+        if (eTile === 'sword_ward' && checkKind === 'might') dc += 2;
+        return Math.max(6, Math.min(24, dc));
+      }
+
+      function computeRollMode(st, checkKind) {
+        let adv = st.forceAdvantage || st.enemyStunned > 0;
+        let dis = st.pLoad >= 80;
+        const eTile = st.tiles[`${st.enemyPos.col},${st.enemyPos.row}`];
+        if (eTile === 'pheromone' && !st.enemy.isUndead && (checkKind === 'seduction' || checkKind === 'finisher')) adv = true;
+        if (eTile === 'copper_fog' && (checkKind === 'seduction' || checkKind === 'finisher')) dis = true;
+        if (st.armorStage >= 2 && checkKind === 'seduction') adv = true;
+        if (adv && !dis) return 'adv';
+        if (dis && !adv) return 'dis';
+        return 'norm';
+      }
+
+      function triggerCutin(tag, quote, preferSlot = 'aroused') {
+        const banner = byId('cutin-banner');
+        const img = byId('cutin-img');
+        byId('cutin-tag').textContent = tag;
+        byId('cutin-quote').textContent = quote;
+        const eye = getEyeApi();
+        const customCutin = eye?.getV3Media?.(`cutin_${state.enemy.name}`) || '';
+        if (customCutin) {
+          img.src = customCutin;
+          img.style.objectPosition = '50% 50%';
+        } else {
+          const pInfo = eye?.getPortraitInfo?.(state.enemy.name, { 情欲值: state.enemy.lust, 堕落值: 45, 衣着: currentOutfitDisplay(state) }, preferSlot);
+          if (pInfo?.url) {
+            img.src = pInfo.url;
+            img.style.objectPosition = `${pInfo.focusX ?? 50}% ${Math.max(10, (pInfo.focusY ?? 18) - 2)}%`;
+          }
+        }
+        banner.classList.add('active');
+      }
+
+      function damageWard(st, amt) {
+        const prev = st.enemy.ward;
+        st.enemy.ward = Math.max(0, Math.round(prev - amt));
+        if (prev > 50 && st.enemy.ward <= 50 && st.enemy.ward > 0 && st.armorStage < 1) {
+          st.armorStage = 1;
+          triggerHostSfx('sfx_ward_shatter');
+          triggerCutin('🛡️ 外层灵甲裂损 · 衣衫凌乱', st.enemy.quotes.break1, 'aroused');
+          addLog(`<b>【衣损破甲】</b>${esc(st.enemy.name)}护体灵光炸裂，外装衣襟受损，豁免难度 DC 下降！`);
+        } else if (prev > 0 && st.enemy.ward === 0 && st.armorStage < 2) {
+          st.armorStage = 2;
+          triggerHostSfx('sfx_ward_shatter');
+          triggerCutin('💔 灵甲寸碎 · 贴身失护', st.enemy.quotes.break2, 'damaged');
+          addLog(`<b>【灵甲尽碎】</b>${esc(st.enemy.name)}护身底牌彻底瓦解，贴身内衬半露，攻心与铭印获大幅优势！`);
+        }
+      }
+
+      function addLust(st, amt) {
+        if (st.enemy.isUndead) return;
+        const mult = st.enemy.ward === 0 ? 1.45 : st.enemy.ward <= 50 ? 1.2 : 1;
+        const gain = Math.round(amt * mult);
+        st.enemy.lust = Math.min(100, st.enemy.lust + gain);
+        if (st.enemy.lust >= 100 && st.enemyStunned === 0) {
+          st.enemyStunned = 1;
+          st.overloadCount++;
+          triggerHostSfx('sfx_lust_overload');
+          if (st.enemy.faction === 'east') st.mechVal = Math.max(0, st.mechVal - 35);
+          triggerCutin('💗 欲念100%极乐过载 · 腿软失衡', st.enemy.quotes.overload, 'damaged');
+          addLog(`<b>【极乐破防】</b>${esc(st.enemy.name)}羞耻潮红双腿发软，陷入1回合【失衡】且防洗脑禁制彻底哑火！`);
+        }
+      }
+
+      function plantPheromoneAroundEnemy(st) {
+        const { col, row } = st.enemyPos;
+        for (let dc = -1; dc <= 1; dc++) {
+          for (let dr = -1; dr <= 1; dr++) {
+            const c = col + dc, r = row + dr;
+            if (c >= 1 && c <= COLS && r >= 1 && r <= ROWS) st.tiles[`${c},${r}`] = 'pheromone';
+          }
+        }
+      }
+
+      function pullEnemyClose(st) {
+        const targetCol = Math.min(COLS, st.playerPos.col + 1);
+        st.enemyPos = { col: targetCol, row: st.playerPos.row };
+      }
+
+      function rollD20Check(title, checkKind, onResult) {
+        const dc = computeEffectiveDc(state, checkKind);
+        const mode = computeRollMode(state, checkKind);
+        state.forceAdvantage = false;
+
+        const r1 = Math.floor(Math.random() * 20) + 1;
+        const r2 = Math.floor(Math.random() * 20) + 1;
+        const raw = mode === 'adv' ? Math.max(r1, r2) : mode === 'dis' ? Math.min(r1, r2) : r1;
+        const discarded = mode === 'adv' ? Math.min(r1, r2) : mode === 'dis' ? Math.max(r1, r2) : null;
+
+        const formMod = state.isTrueBody ? 4 : 1;
+        const relayMod = state.tiles[`${state.playerPos.col},${state.playerPos.row}`] === 'pheromone' ? 3 : state.inRelay ? 2 : 0;
+        const consortD4 = state.activeConsorts.length > 0 ? Math.floor(Math.random() * 4) + 1 : 0;
+        const extraMod = state.tempRollBonus;
+        state.tempRollBonus = 0;
+
+        const total = raw + formMod + relayMod + consortD4 + extraMod;
+        const isCrit = raw === 20;
+        const isFumble = raw === 1;
+        const success = isCrit || (!isFumble && total >= dc);
+
+        if (isCrit) {
+          state.nat20Count++;
+          playDiceTick(980, 0.14);
+          triggerHostSfx('sfx_nat20_miracle');
+          triggerCutin('🌟 NAT 20 · 至高神迹大成功！', state.enemy.quotes.nat20, 'damaged');
+        } else if (isFumble) {
+          state.nat1Count++;
+          playDiceTick(220, 0.16);
+          triggerHostSfx('sfx_nat1_backlash');
+        } else {
+          playDiceTick(success ? 720 : 340, 0.08);
+          triggerHostSfx('sfx_d20_roll');
+        }
+
+        const pairEl = byId('d20-pair');
+        pairEl.innerHTML =
+          renderD20Svg(raw, isCrit, isFumble, false) +
+          (discarded !== null ? renderD20Svg(discarded, false, false, true) : '');
+        pairEl.querySelectorAll('.d20-svg').forEach((el) => {
+          el.classList.remove('rolling');
+          void el.offsetWidth;
+          el.classList.add('rolling');
+        });
+
+        byId('dice-title').textContent = `${title}（目标 DC ${dc}）`;
+        const pill = byId('dice-adv-pill');
+        if (mode === 'adv') {
+          pill.className = 'adv-badge adv';
+          pill.textContent = `神眷优势 2d20取高 (${r1}, ${r2})`;
+        } else if (mode === 'dis') {
+          pill.className = 'adv-badge dis';
+          pill.textContent = `法则劣势 2d20取低 (${r1}, ${r2})`;
+        } else {
+          pill.className = '';
+          pill.textContent = '';
+        }
+
+        const mods = [
+          `<span class="mod-chip">骰面 <b>${raw}</b></span>`,
+          `<span class="mod-chip">${state.isTrueBody ? '至高真身 +4' : '神使分身 +1'}</span>`,
+        ];
+        if (relayMod) mods.push(`<span class="mod-chip">神香谐振 +${relayMod}</span>`);
+        if (consortD4) mods.push(`<span class="mod-chip">神侍助威骰 +${consortD4}</span>`);
+        if (extraMod) mods.push(`<span class="mod-chip">战术加成 +${extraMod}</span>`);
+        mods.push(`<span class="mod-chip" style="border-color:var(--gold-lt);color:var(--gold-lt);">合计 <b>${total}</b> vs DC ${dc}</span>`);
+        byId('dice-mods').innerHTML = mods.join('');
+
+        const outEl = byId('dice-outcome');
+        if (isCrit) {
+          outEl.className = 'dice-outcome crit';
+          outEl.textContent = `✦ 自然 20 至高神迹！极效击穿防线并额外返还 1 点神威行动点！`;
+          state.ap = Math.min(3, state.ap + 1);
+        } else if (isFumble) {
+          outEl.className = 'dice-outcome fail';
+          outEl.textContent = `✕ 自然 1 禁制擦枪走火！不仅检定失手，还引动了敌方反制气机！`;
+        } else if (success) {
+          outEl.className = 'dice-outcome crit';
+          outEl.textContent = `✓ 检定成功（${total} ≥ DC ${dc}）！神权精准压制对手防线。`;
+        } else {
+          outEl.className = 'dice-outcome fail';
+          outEl.textContent = `△ 检定未过（${total} < DC ${dc}），仅造成余波擦伤，可消耗神力【神启重投】！`;
+        }
+
+        state.lastRollCanReroll = !success && state.pPwr >= 10 ? () => rollD20Check(title, checkKind, onResult) : null;
+        byId('btn-reroll').style.display = state.lastRollCanReroll ? 'inline-block' : 'none';
+
+        onResult({ success, isCrit, isFumble, raw, total, dc });
+        checkMatchEnd();
+        renderAll();
+      }
+
+      function executeSkill(skId) {
+        if (state.ended) return;
+        byId('sub-drawer').classList.remove('open');
+        const dist = gridDist(state.playerPos, state.enemyPos);
+
+        if (skId === 'move') {
+          state.selectedMoveMode = !state.selectedMoveMode;
+          renderAll();
+          return;
+        }
+        state.selectedMoveMode = false;
+
+        if (skId === 'shatter') {
+          if (state.ap < 1 || state.pPwr < 8) return;
+          state.ap -= 1;
+          state.pPwr = Math.max(0, state.pPwr - 8);
+          if (state.enemy.faction === 'west') state.mechVal = Math.min(100, state.mechVal + 14);
+          rollD20Check('【威压检定 · 碎衣圣裁】', 'might', ({ success, isCrit, isFumble }) => {
+            if (isCrit) { damageWard(state, 48); addLust(state, 16); }
+            else if (success) { damageWard(state, 32); addLust(state, 8); }
+            else { damageWard(state, 12); if (isFumble) state.pLoad = Math.min(100, state.pLoad + 12); }
+          });
+        } else if (skId === 'pheromone') {
+          if (state.ap < 1 || state.pPwr < 10) return;
+          state.ap -= 1;
+          state.pPwr = Math.max(0, state.pPwr - 10);
+          plantPheromoneAroundEnemy(state);
+          addLust(state, 20);
+          addLog(`<b>【催情神香域】</b>粉金神香铺满 ${esc(state.enemy.name)} 脚下3×3星盘格，赋予后续魅惑检定【神眷优势】！`);
+          checkMatchEnd();
+          renderAll();
+        } else if (skId === 'touch') {
+          if (state.ap < 1 || state.pPwr < 10) return;
+          if (dist > 2) {
+            addLog(`<span>⚠️ 距离过远（当前 ${dist} 格）：请先点棋盘格靠近至 2 格以内再施展近身攻心抚触！</span>`);
+            state.selectedMoveMode = true;
+            renderAll();
+            return;
+          }
+          state.ap -= 1;
+          state.pPwr = Math.max(0, state.pPwr - 10);
+          rollD20Check('【魅惑检定 · 越界抚触】', 'seduction', ({ success, isCrit, isFumble }) => {
+            if (state.enemy.isUndead) {
+              addLog(`<span>💀 古星骸死物没有情欲感知，抚触无效，请改用【碎衣圣裁 / 神罚天火】！</span>`);
+              return;
+            }
+            if (isCrit) { addLust(state, 52); damageWard(state, 15); }
+            else if (success) { addLust(state, 36); }
+            else {
+              addLust(state, 12);
+              if (isFumble && state.enemy.faction === 'south') {
+                state.pPwr = Math.max(0, state.pPwr - 14);
+                addLog(`<b>【逆汲擦枪】</b>${esc(state.enemy.name)}顺势缠住你的手指反吸一口神力（神力 -14）！`);
+              }
+            }
+          });
+        } else if (skId === 'dialogue') {
+          openBg3DialogueDrawer();
+        } else if (skId === 'relic') {
+          openRelicDrawer();
+        } else if (skId === 'finisher') {
+          if (state.ap < 1) return;
+          state.ap -= 1;
+          // 东州未破甲未满欲强行铭印会涨燃魂
+          if (state.enemy.faction === 'east' && state.enemy.ward > 30 && state.enemy.lust < 70 && state.freezeMechTurns <= 0) {
+            state.mechVal = Math.min(100, state.mechVal + 48);
+            state.pLoad = Math.min(100, state.pLoad + 22);
+            addLog(`<b>🚨【燃魂禁制反扑】</b>灵甲未碎便强行篡改识海，引动东州「宁玉碎」反弹（神权负荷 +22，燃魂警戒暴涨）！`);
+          }
+          rollD20Check(state.enemy.isUndead ? '【终局神罚 · 净灭提髓】' : '【终局权柄 · 圣眷铭印】', 'finisher', ({ success, isCrit }) => {
+            if (success || isCrit) {
+              state.ended = true;
+              state.victory = true;
+              damageWard(state, 100);
+              if (!state.enemy.isUndead) state.enemy.lust = 100;
+              openSettlementDrawer();
+            } else {
+              damageWard(state, 15);
+              addLust(state, 15);
+            }
+          });
+        }
+      }
+
+      function openBg3DialogueDrawer() {
+        const dr = byId('sub-drawer');
+        const f = state.enemy.faction;
+        const dcBase = computeEffectiveDc(state, 'seduction');
+        const opts = f === 'east'
+          ? [
+              { kind: 'seduction', tag: `[魅惑 DC ${dcBase}]`, txt: '贴近耳畔点破她剑诀紊乱下的滚烫心跳，瓦解燃魂执念', eff: () => { addLust(state, 30); state.mechVal = Math.max(0, state.mechVal - 28); } },
+              { kind: 'guile', tag: `[攻心秘辛 DC ${Math.max(8, dcBase - 1)}]`, txt: '提及圣恩感化营旧部与护道软肋，动摇其护心剑罡', eff: () => { damageWard(state, 26); state.mechVal = Math.max(0, state.mechVal - 18); } },
+              { kind: 'might', tag: `[神威逼视 DC ${dcBase + 1}]`, txt: '释放纯粹至高神压迫使其屈膝卸力', eff: () => { damageWard(state, 34); state.enemyPinned = 1; } },
+            ]
+          : f === 'south'
+            ? [
+                { kind: 'might', tag: `[上位阳炎支配 DC ${dcBase}]`, txt: '反客为主扣住她的敏感逆鳞/尾根，灌入滚烫至高阳炎撑爆承受极限', eff: () => { addLust(state, 42); state.mechVal = Math.max(0, state.mechVal - 25); } },
+                { kind: 'seduction', tag: `[神香诱饵 DC ${Math.max(8, dcBase - 1)}]`, txt: '故意放开一丝高纯度神血芬芳诱其贪嘴破防', eff: () => { addLust(state, 34); damageWard(state, 20); } },
+                { kind: 'guile', tag: `[真名喝破 DC ${dcBase}]`, txt: '以母晶全知视角直呼其氏族本源契约弱点，封锁逆汲1回合', eff: () => { state.freezeMechTurns = 2; damageWard(state, 22); } },
+              ]
+            : f === 'west'
+              ? [
+                  { kind: 'guile', tag: `[金权筹码逼空 DC ${Math.max(8, dcBase - 2)}]`, txt: '亮出圣晶配额断供令与谐振专利，合法击穿中立商业护盘', eff: () => { damageWard(state, 35); state.mechVal = Math.max(0, state.mechVal - 30); } },
+                  { kind: 'seduction', tag: `[暗室肉身抵债契 DC ${dcBase}]`, txt: '推过鎏金私密抵债契约，指尖轻挑其下颌要求以自身清偿', eff: () => { addLust(state, 34); damageWard(state, 18); } },
+                  { kind: 'might', tag: `[静音结界威慑 DC ${dcBase + 1}]`, txt: '张开隔音神域震碎随身铜雾弹，不惊动港外议会', eff: () => { plantPheromoneAroundEnemy(state); damageWard(state, 20); } },
+                ]
+              : [
+                  { kind: 'might', tag: `[至高神罚裁决 DC ${dcBase}]`, txt: '凝聚神陨母晶天火正面贯穿核心裂隙', eff: () => { damageWard(state, 42); } },
+                  { kind: 'seduction', tag: `[神言惑心 DC ${dcBase}]`, txt: '低吟神国圣咏瓦解残存抵抗意志', eff: () => { addLust(state, 35); damageWard(state, 20); } },
+                ];
+
+        dr.innerHTML = `
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <strong style="color:var(--gold-lt);">🎲 博德之门3式 · 圣谕情境话术检定（消耗 1 行动点）</strong>
+            <button type="button" class="h-btn" id="sub-close">收起</button>
+          </div>
+          <div class="sub-choice-list">
+            ${opts.map((o, idx) => `<button type="button" class="bg3-opt" data-dopt="${idx}"><span class="bg3-tag">${esc(o.tag)}</span>${esc(o.txt)}</button>`).join('')}
+          </div>`;
+        dr.classList.add('open');
+        dr.querySelector('#sub-close')?.addEventListener('click', () => dr.classList.remove('open'));
+        dr.querySelectorAll('[data-dopt]').forEach((b) => {
+          b.addEventListener('click', () => {
+            if (state.ap < 1) return;
+            const pick = opts[Number(b.getAttribute('data-dopt'))];
+            state.ap -= 1;
+            dr.classList.remove('open');
+            rollD20Check(`【圣谕话术 · ${pick.tag}】`, pick.kind, ({ success, isCrit }) => {
+              if (success || isCrit) pick.eff();
+              else addLust(state, 8);
+            });
+          });
+        });
+      }
+
+      function openRelicDrawer() {
+        const dr = byId('sub-drawer');
+        const eye = getEyeApi();
+        const items = [
+          { key: 'relic_至高神权法杖', name: '至高神权法杖', desc: '释放原初神威震击：直接轰碎敌方 22% 护身灵甲并赋予本轮星骰 +2', fn: () => { damageWard(state, 22); state.tempRollBonus += 2; addLog('<b>【圣物·至高神权法杖】</b>原初权杖迸发神辉，敌方灵甲 -22%，本回合星骰 +2！'); } },
+          { key: 'relic_便携谐振拘束锚', name: '便携谐振拘束锚', desc: '驱散全场铜雾/剑障格，铺设粉金神香域并获下次【神眷优势】', fn: () => { plantPheromoneAroundEnemy(state); state.forceAdvantage = true; addLog('<b>【圣物·便携谐振拘束锚】</b>高频母晶神香瞬间覆盖敌阵，下次星骰必获双骰取高优势！'); } },
+          { key: 'relic_锁灵黄铜项圈', name: '锁灵黄铜项圈', desc: '锁死敌方退路定身 1 回合，灌注 20% 欲念并降低豁免抵抗', fn: () => { state.enemyPinned = Math.max(state.enemyPinned, 1); addLust(state, 20); state.tempRollBonus += 2; addLog('<b>【圣物·锁灵黄铜项圈】</b>精密黄铜谐振环虚影扣住玉颈，敌方定身 1 回合且欲念 +20%！'); } },
+          { key: 'relic_神恩融雪丹', name: '神恩融雪丹', desc: '冻结敌方燃魂/逆汲/断航警戒槽 2 回合，并洗刷自身 20 点负荷', fn: () => { state.freezeMechTurns = 2; state.pLoad = Math.max(0, state.pLoad - 20); addLog('<b>【圣物·神恩融雪丹】</b>清凉丹香镇压识海躁动，敌方反制槽冻结 2 回合，神权负荷 -20！'); } },
+          { key: 'relic_秘银缚灵蛛丝', name: '秘银缚灵蛛丝', desc: '将敌方直接拽至身前 1 格，定身 1 回合并削减 18% 灵甲', fn: () => { pullEnemyClose(state); state.enemyPinned = 1; damageWard(state, 18); addLog('<b>【圣物·秘银缚灵蛛丝】</b>银丝缠绕娇躯将对手拉至身前跪定 1 回合，灵甲 -18%！'); } },
+          { key: 'relic_催情圣香炉', name: '催情圣香炉', desc: '浓郁粉金神香直透识海：铺满神香域并立即推升 26% 欲念值', fn: () => { plantPheromoneAroundEnemy(state); addLust(state, 26); addLog('<b>【圣物·催情圣香炉】</b>圣香金雾弥漫全场，敌方双颊潮红欲念直涨 +26%！'); } },
+          { key: 'relic_退魔破障匣', name: '退魔破障匣', desc: '清空全场敌方异域屏障格并削减 25 点阵营警戒度', fn: () => { state.tiles = {}; state.mechVal = Math.max(0, state.mechVal - 25); addLog('<b>【圣物·退魔破障匣】</b>反向中和异域护阵与铜雾，敌方阵营反制槽直降 25 点！'); } },
+          { key: 'relic_古星髓核心', name: '古星髓核心', desc: '汲取高纯度古星髓结晶：立即恢复 35 点神力值并平复 12 点负荷', fn: () => { state.pPwr = Math.min(100, state.pPwr + 35); state.pLoad = Math.max(0, state.pLoad - 12); addLog('<b>【圣物·古星髓核心】</b>捏碎高纯度星髓圣晶，神力值 +35、神权负荷 -12！'); } },
+        ];
+        dr.innerHTML = `
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <strong style="color:var(--gold-lt);">🏺 催动随身调教圣物（不消耗行动点，每回合限1次）</strong>
+            <button type="button" class="h-btn" id="sub-close">收起</button>
+          </div>
+          <div class="sub-choice-list">
+            ${items
+              .map((it, i) => {
+                const iconUrl = eye?.getV3Media?.(it.key) || eye?.getRelicIcon?.(it.name) || '';
+                const imgHtml = iconUrl
+                  ? `<img class="relic-thumb" src="${esc(iconUrl)}" alt="${esc(it.name)}" referrerpolicy="no-referrer">`
+                  : `<span class="relic-thumb" style="display:inline-grid;place-items:center;font-size:18px;">🏺</span>`;
+                return `<button type="button" class="bg3-opt relic-row-btn" data-rit="${i}">${imgHtml}<div><div class="bg3-tag">✦ ${esc(it.name)}</div><div style="font-size:11.3px;opacity:0.9;">${esc(it.desc)}</div></div></button>`;
+              })
+              .join('')}
+          </div>`;
+        dr.classList.add('open');
+        dr.querySelector('#sub-close')?.addEventListener('click', () => dr.classList.remove('open'));
+        dr.querySelectorAll('[data-rit]').forEach((b) => {
+          b.addEventListener('click', () => {
+            if (state.usedRelicThisTurn) {
+              addLog('<span>本回合已催动过一件圣物，下回合可再次使用。</span>');
+              dr.classList.remove('open');
+              renderAll();
+              return;
+            }
+            state.usedRelicThisTurn = true;
+            items[Number(b.getAttribute('data-rit'))].fn();
+            dr.classList.remove('open');
+            checkMatchEnd();
+            renderAll();
+          });
+        });
+      }
+
+      function enemyTurn() {
+        if (state.ended) return;
+        if (state.enemyStunned > 0) {
+          state.enemyStunned = 0;
+          addLog(`<b>【敌方失衡跳过】</b>${esc(state.enemy.name)}仍陷于极乐潮红与气息紊乱中，本回合无力组织反击！`);
+        } else {
+          const dist = gridDist(state.playerPos, state.enemyPos);
+          const f = state.enemy.faction;
+          if (f === 'south') {
+            if (dist > 1 && state.enemyPinned <= 0) {
+              state.enemyPos.col = Math.max(1, state.enemyPos.col - 1);
+              state.enemyPos.row = state.playerPos.row;
+            }
+            const drain = state.isTrueBody ? 10 : 16;
+            state.pPwr = Math.max(0, state.pPwr - drain);
+            if (state.freezeMechTurns <= 0) state.mechVal = Math.min(100, state.mechVal + 22);
+            addLog(`<b>【敌方·万花逆汲】</b>${esc(state.enemy.name)}欺身缠绕试图榨取神元，吸走 ${drain} 点神力！`);
+          } else if (f === 'east') {
+            state.pPwr = Math.max(0, state.pPwr - 9);
+            state.pLoad = Math.min(100, state.pLoad + 8);
+            if (state.freezeMechTurns <= 0 && state.enemy.lust < 65) state.mechVal = Math.min(100, state.mechVal + 14);
+            addLog(`<b>【敌方·太清诛邪剑气】</b>${esc(state.enemy.name)}强提凛冽剑意斩来，神力 -9、负荷 +8！`);
+          } else if (f === 'west') {
+            state.tiles[`${state.enemyPos.col},${state.enemyPos.row}`] = 'copper_fog';
+            state.pPwr = Math.max(0, state.pPwr - 8);
+            if (state.freezeMechTurns <= 0) state.mechVal = Math.min(100, state.mechVal + 12);
+            addLog(`<b>【敌方·退魔铜雾护盘】</b>${esc(state.enemy.name)}引爆退魔铜雾弹重整契约防线，神力 -8！`);
+          } else {
+            state.pPwr = Math.max(0, state.pPwr - 14);
+            addLog(`<b>【敌方·星骸轰击】</b>${esc(state.enemy.name)}释放狂暴裂隙冲击，神力 -14！`);
+          }
+        }
+
+        if (state.enemyPinned > 0) state.enemyPinned--;
+        if (state.freezeMechTurns > 0) state.freezeMechTurns--;
+
+        // 神香地格持续生效
+        if (state.tiles[`${state.enemyPos.col},${state.enemyPos.row}`] === 'pheromone' && !state.enemy.isUndead) {
+          addLust(state, 12);
+          addLog(`<span>🌸 ${esc(state.enemy.name)}立足粉金神香域内，不知不觉吸入催情异香（欲念持续上升）！</span>`);
+        }
+
+        state.turn++;
+        state.ap = 3;
+        state.assistReady = true;
+        state.usedRelicThisTurn = false;
+        checkMatchEnd();
+        renderAll();
+      }
+
+      function checkMatchEnd() {
+        if (state.ended) return;
+        if (state.enemy.isUndead && state.enemy.ward <= 0) {
+          state.ended = true;
+          state.victory = true;
+          openSettlementDrawer();
+          return;
+        }
+        if (!state.enemy.isUndead && state.enemy.ward <= 0 && state.enemy.lust >= 100) {
+          state.ended = true;
+          state.victory = true;
+          openSettlementDrawer();
+          return;
+        }
+        if (state.mechVal >= 100 || state.pPwr <= 0 || state.pLoad >= 100) {
+          state.ended = true;
+          state.victory = false;
+          openSettlementDrawer();
+        }
+      }
+
+      function buildBattleReportText(disposition) {
+        const consortTxt = state.activeConsorts.length ? `随驾神侍（${state.activeConsorts.join('、')}）默契护驾助战` : '至高神独自出手';
+        const diceTxt = `共历经 ${state.turn} 回合星骰博弈（触发自然20神迹 ${state.nat20Count} 次，极乐过载失衡 ${state.overloadCount} 次）`;
+        const outfitFinal = currentOutfitDisplay(state);
+        if (state.victory) {
+          return `【神威星骰交锋战报】我在「${state.region}」与【${state.enemy.name}】的交锋大获全胜！${consortTxt}，${diceTxt}。当前${state.enemy.name}护身灵甲剩余 ${state.enemy.ward}%、欲念值升至 ${state.enemy.lust}%，衣着状态变为「${outfitFinal}」；我方剩余神力 ${state.pPwr}/100、神权负荷 ${state.pLoad}/100。终局神裁抉择：${disposition}`;
+        }
+        const loseReason = state.enemy.faction === 'south'
+          ? `神力耗尽反被${state.enemy.name}顺势拉入温床蛇巢/花帐之中展开逆位骑乘榨取，分身濒临溃散（神权负荷升至 ${Math.min(100, state.pLoad + 20)}）`
+          : state.enemy.faction === 'east' && state.mechVal >= 100
+            ? `触碰东州「宁玉碎·燃魂禁制」极限引来剑气反扑，分身受创退避（神权负荷升至 ${Math.min(100, state.pLoad + 25)}），但${state.enemy.name}自身衣衫亦在拉锯中变为「${outfitFinal}」（欲念 ${state.enemy.lust}%）`
+            : state.enemy.faction === 'west' && state.mechVal >= 100
+              ? `动静过大惊动翡翠港议会巡防，被迫暂缓强攻转为暗线筹谋`
+              : `神力透支暂时后撤重整旗鼓（剩余神力 ${state.pPwr}，负荷 ${state.pLoad}）`;
+        return `【神威星骰交锋战报】我在「${state.region}」与【${state.enemy.name}】的星骰博弈暂时受挫：${loseReason}。请紧扣此战况、衣着细节与反噬代价续写高张力后续剧情！`;
+      }
+
+      async function submitReportToTavern(text, autoSend = true) {
+        const safe = String(text || '').replace(/\|/g, '｜').trim();
+        if (!safe) return;
+        try {
+          if (typeof triggerSlash === 'function') {
+            if (autoSend) await triggerSlash(`/send ${safe} | /trigger`);
+            else await triggerSlash(`/setinput ${safe}`);
+            return;
+          }
+          const topSlash = window.parent?.triggerSlash;
+          if (typeof topSlash === 'function') {
+            if (autoSend) await topSlash(`/send ${safe} | /trigger`);
+            else await topSlash(`/setinput ${safe}`);
+            return;
+          }
+        } catch (e) {}
+        try { await navigator.clipboard.writeText(safe); } catch (e) {}
+        addLog('<b>已复制战报至剪贴板（当前处于离线独立预览模式，在酒馆内将自动发送）。</b>');
+        renderAll();
+      }
+
+      function openSettlementDrawer() {
+        const dr = byId('sub-drawer');
+        if (state.victory) {
+          const choices = state.enemy.isUndead
+            ? [
+                { label: '🔥 神罚净灭 · 提炼高纯度「古星髓」入库', disp: '以至高神火彻底净化古星骸核心，当场提炼稀有战略圣材「古星髓」收入圣物栏！' },
+              ]
+            : [
+                { label: '🔱 当场铭刻潜伏神印 · 趁极乐失衡深度调教破防', disp: `趁${state.enemy.name}灵甲尽碎、娇躯瘫软失衡之际，欺身按住其敏感灵枢当场刻下神恩烙印，展开酣畅淋漓的破防调教！` },
+                { label: '⛓️ 锁灵剥甲生擒 · 押入私密行宫/感化营慢慢审讯', disp: `以锁灵金链扣住衣衫半褪的${state.enemy.name}，将其秘密带回行宫暗室单独审讯调教！` },
+                { label: '🕯️ 留满腔欲念放归 · 欲擒故纵彻底乱其道心', disp: `故意在最后关头停手，留衣衫凌乱、满身神香与情欲未退的${state.enemy.name}狼狈逃回本阵，令其夜不能寐道心自溃！` },
+              ];
+          dr.innerHTML = `
+            <div style="color:#fde047;font-weight:700;font-size:14px;margin-bottom:6px;">👑 破防大捷！请选择终局神裁方式（点击即回传战报交由 AI 续写高潮正文）：</div>
+            <div class="sub-choice-list">
+              ${choices.map((c, i) => `<button type="button" class="bg3-opt" data-end-pick="${i}"><span class="bg3-tag">${esc(c.label)}</span></button>`).join('')}
+              <button type="button" class="h-btn" id="btn-fill-only" style="margin-top:4px;">✎ 仅将战报填入聊天输入框（自行补充细节后发）</button>
+            </div>`;
+          dr.classList.add('open');
+          dr.querySelectorAll('[data-end-pick]').forEach((b) => {
+            b.addEventListener('click', () => {
+              const pick = choices[Number(b.getAttribute('data-end-pick'))];
+              submitReportToTavern(buildBattleReportText(pick.disp), true);
+            });
+          });
+          dr.querySelector('#btn-fill-only')?.addEventListener('click', () => {
+            submitReportToTavern(buildBattleReportText(choices[0].disp), false);
+          });
+        } else {
+          const rep = buildBattleReportText('');
+          dr.innerHTML = `
+            <div style="color:#fda4af;font-weight:700;font-size:13.5px;margin-bottom:6px;">⚡ 博弈受挫 · 触发战败反噬/逆位特殊分支：</div>
+            <p style="font-size:12px;color:var(--text);margin-bottom:8px;">${esc(rep)}</p>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button type="button" class="h-btn gold" id="btn-submit-loss">🎭 承接战败/逆位剧情继续推演</button>
+              <button type="button" class="h-btn" id="btn-retry-clash">⟲ 重新推演本场棋盘</button>
+            </div>`;
+          dr.classList.add('open');
+          dr.querySelector('#btn-submit-loss')?.addEventListener('click', () => submitReportToTavern(rep, true));
+          dr.querySelector('#btn-retry-clash')?.addEventListener('click', () => {
+            dr.classList.remove('open');
+            state = createMatchState(parsed.data || { enemy: PRESET_ENEMIES[state.enemy.name] });
+            addLog('<b>【星晷回溯】</b>已重新展开 2.5D 神威交锋舞台！');
+            renderAll();
+          });
+        }
+      }
+
+      function renderBoard() {
+        const eye = getEyeApi();
+        const bgUrl = eye?.getV3Media?.(`stage_${state.enemy.faction}`) || '';
+        const bgImg = byId('stage-bg-img');
+        if (bgUrl) {
+          bgImg.src = bgUrl;
+          bgImg.style.display = 'block';
+        } else {
+          bgImg.style.display = 'none';
+        }
+        const plateUrl = eye?.getV3Media?.('dice_plate') || '';
+        const plateImg = byId('dice-plate-bg');
+        if (plateImg) {
+          if (plateUrl) {
+            plateImg.src = plateUrl;
+            plateImg.style.display = 'block';
+          } else {
+            plateImg.style.display = 'none';
+          }
+        }
+
+        // 程序化阵营舞台远景矢量装饰
+        const fColor = FACTION_META[state.enemy.faction]?.color || '#eab308';
+        byId('stage-backdrop-art').innerHTML = `
+          <ellipse cx="450" cy="96" rx="340" ry="42" fill="none" stroke="${fColor}" stroke-opacity="0.22" stroke-dasharray="6 5"/>
+          <circle cx="450" cy="68" r="28" fill="none" stroke="${fColor}" stroke-opacity="0.35" stroke-width="1.5"/>
+          <path d="M 110,96 L 790,96" stroke="${fColor}" stroke-opacity="0.3" stroke-width="1.2"/>
+        `;
+
+        let cellsHtml = '';
+        for (let r = 1; r <= ROWS; r++) {
+          for (let c = 1; c <= COLS; c++) {
+            const p = projectCell(c, r);
+            const key = `${c},${r}`;
+            const tType = state.tiles[key] || '';
+            const isOccupied = (state.playerPos.col === c && state.playerPos.row === r) || (state.enemyPos.col === c && state.enemyPos.row === r);
+            const canMoveHere = state.selectedMoveMode && !isOccupied && Math.abs(state.playerPos.col - c) + Math.abs(state.playerPos.row - r) <= 2;
+            const fill = tType === 'pheromone'
+              ? 'url(#pheroTile)'
+              : tType === 'copper_fog'
+                ? 'url(#fogTile)'
+                : tType === 'nectar_vine'
+                  ? 'rgba(217, 70, 239, 0.24)'
+                  : tType === 'sword_ward'
+                    ? 'rgba(56, 189, 248, 0.22)'
+                    : canMoveHere
+                      ? 'rgba(250, 204, 21, 0.26)'
+                      : 'rgba(15, 23, 42, 0.56)';
+            const stroke = canMoveHere ? '#fde047' : tType === 'pheromone' ? '#f472b6' : 'rgba(222, 179, 73, 0.36)';
+            const ptsStr = p.pts.map((xy) => `${xy[0].toFixed(1)},${xy[1].toFixed(1)}`).join(' ');
+            const tagTxt = tType === 'pheromone' ? '🌸神香' : tType === 'copper_fog' ? '⚓铜雾' : tType === 'sword_ward' ? '❄️剑障' : tType === 'nectar_vine' ? '🌺逆汲' : '';
+            cellsHtml += `
+              <g class="board-cell" data-col="${c}" data-row="${r}">
+                <polygon points="${ptsStr}" fill="${fill}" stroke="${stroke}" stroke-width="${canMoveHere ? 2.2 : 1.2}"/>
+                ${tagTxt ? `<text x="${p.cx.toFixed(1)}" y="${(p.cy + 15).toFixed(1)}" text-anchor="middle" font-size="10.5" fill="rgba(255,255,255,0.78)">${tagTxt}</text>` : ''}
+              </g>`;
+          }
+        }
+        byId('board-cells-layer').innerHTML = cellsHtml;
+
+        // 绘制单位棋子（按行纵深排序）
+        const preferSlot = state.victory && !state.enemy.isUndead ? 'subjugated' : state.armorStage >= 2 ? 'damaged' : state.armorStage === 1 || state.enemy.lust >= 55 ? 'aroused' : 'default';
+        const pInfo = eye?.getPortraitInfo?.(state.enemy.name, { 情欲值: state.enemy.lust, 堕落值: state.victory ? 85 : 30, 衣着: currentOutfitDisplay(state) }, preferSlot);
+        const enImgUrl = pInfo?.url || '';
+
+        const units = [
+          { kind: 'player', col: state.playerPos.col, row: state.playerPos.row, label: state.isTrueBody ? '👑 至高真身' : '👁️ 神使分身', color: '#fde047', sub: `神力${state.pPwr}%` },
+          { kind: 'enemy', col: state.enemyPos.col, row: state.enemyPos.row, label: state.enemy.name, color: '#fb7185', sub: state.enemyStunned ? '💗极乐失衡' : `灵甲${state.enemy.ward}%`, img: enImgUrl },
+        ];
+        state.activeConsorts.forEach((cn, idx) => {
+          const cr = Math.max(1, Math.min(ROWS, state.playerPos.row + (idx === 0 ? -1 : 1)));
+          if (!(cr === state.enemyPos.row && state.playerPos.col === state.enemyPos.col)) {
+            const cAva = eye?.getAvatarInfo?.(cn, { 堕落值: 90, 是否彻底臣服: '是' });
+            units.push({ kind: 'consort', col: state.playerPos.col, row: cr, label: `侍·${cn}`, color: '#f9a8d4', sub: CONSORT_SKILLS[cn]?.icon || '✦', img: cAva?.avatarUrl || '' });
+          }
+        });
+        units.sort((a, b) => a.row - b.row);
+
+        byId('board-units-layer').innerHTML = units.map((u, idx) => {
+          const p = projectCell(u.col, u.row);
+          const r = Math.round((u.kind === 'consort' ? 21 : 27) * p.scale);
+          const cy = p.cy - r * 0.58;
+          const clipId = `uclip-${idx}`;
+          return `
+            <g transform="translate(${p.cx.toFixed(1)}, ${cy.toFixed(1)})" style="pointer-events:none;">
+              <ellipse cx="0" cy="${(r + 6).toFixed(1)}" rx="${(r * 0.9).toFixed(1)}" ry="${(r * 0.32).toFixed(1)}" fill="rgba(0,0,0,0.55)"/>
+              ${u.img ? `<defs><clipPath id="${clipId}"><circle cx="0" cy="0" r="${r}"/></clipPath></defs>` : ''}
+              <circle cx="0" cy="0" r="${r + 2.5}" fill="#0c0a18" stroke="${u.color}" stroke-width="2.4"/>
+              ${
+                u.img
+                  ? `<image href="${esc(u.img)}" x="${-r}" y="${-r}" width="${r * 2}" height="${r * 2}" preserveAspectRatio="xMidYMin slice" clip-path="url(#${clipId})"/>`
+                  : `<text x="0" y="6" text-anchor="middle" font-size="${Math.round(r * 0.78)}" fill="${u.color}" font-weight="700">${esc(u.label.replace(/^[^·]*·|\s+/g, '').slice(0, 1))}</text>`
+              }
+              <rect x="-44" y="${-r - 22}" width="88" height="17" rx="4" fill="rgba(7,10,24,0.88)" stroke="${u.color}" stroke-width="1"/>
+              <text x="0" y="${-r - 10}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff8e1">${esc(u.label)}</text>
+              <text x="0" y="${r + 17}" text-anchor="middle" font-size="10" font-weight="700" fill="${u.color}">${esc(u.sub)}</text>
+            </g>`;
+        }).join('');
+      }
+
+      function renderAll() {
+        const eye = getEyeApi();
+        const fMeta = FACTION_META[state.enemy.faction] || FACTION_META.empire;
+        byId('ui-title').textContent = state.title;
+        byId('ui-faction-mode').textContent = fMeta.badge;
+
+        const preferSlot = state.victory && !state.enemy.isUndead ? 'subjugated' : state.armorStage >= 2 ? 'damaged' : state.armorStage === 1 || state.enemy.lust >= 55 ? 'aroused' : 'default';
+        const pInfo = eye?.getPortraitInfo?.(state.enemy.name, { 情欲值: state.enemy.lust, 堕落值: state.victory ? 85 : 30, 衣着: currentOutfitDisplay(state) }, preferSlot);
+        const enImg = byId('en-portrait');
+        if (pInfo?.url) {
+          enImg.src = pInfo.url;
+          enImg.style.objectPosition = `${pInfo.focusX ?? 50}% ${pInfo.focusY ?? 18}%`;
+        } else {
+          enImg.src = 'data:image/svg+xml;utf8,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 160"><rect width="120" height="160" fill="#141022"/><circle cx="60" cy="66" r="34" fill="none" stroke="${fMeta.color}" stroke-width="2"/><text x="60" y="76" text-anchor="middle" font-size="28" fill="${fMeta.color}" font-family="serif">${state.enemy.name.slice(0, 1)}</text></svg>`);
+        }
+        byId('en-variant-tag').textContent = state.enemyStunned ? '极乐失衡' : state.armorStage >= 2 ? '衣损半褪' : state.armorStage === 1 ? '灵甲裂损' : '常态戒备';
+        byId('en-name').textContent = `${state.enemy.name} · ${state.enemy.title}`;
+        byId('en-dc-txt').textContent = `当前豁免 DC ${computeEffectiveDc(state)}`;
+        byId('en-outfit').textContent = currentOutfitDisplay(state);
+
+        byId('en-ward-val').textContent = `${state.enemy.ward}%`;
+        byId('en-ward-bar').style.width = `${state.enemy.ward}%`;
+        byId('en-lust-lbl').textContent = state.enemy.isUndead ? '💀 无魂躯壳 (免疫神香欲念)' : '💗 欲念过载 (满100%极乐失衡)';
+        byId('en-lust-val').textContent = state.enemy.isUndead ? '免疫' : `${state.enemy.lust}%`;
+        byId('en-lust-bar').style.width = `${state.enemy.lust}%`;
+        byId('en-mech-lbl').textContent = fMeta.mechLbl + (state.freezeMechTurns > 0 ? ` [冻结${state.freezeMechTurns}轮]` : '');
+        byId('en-mech-val').textContent = `${state.mechVal}%`;
+        byId('en-mech-bar').style.width = `${state.mechVal}%`;
+
+        byId('pl-name').textContent = state.isTrueBody ? '👑 至高神明 (真身 +4)' : '👁️ 神使分身 (分身 +1)';
+        byId('pl-turn-txt').textContent = `第 ${state.turn} 回合`;
+        byId('pl-pwr-val').textContent = `${state.pPwr}/100`;
+        byId('pl-pwr-bar').style.width = `${state.pPwr}%`;
+        byId('pl-load-val').textContent = `${state.pLoad}/100`;
+        byId('pl-load-bar').style.width = `${state.pLoad}%`;
+
+        const cBar = byId('consort-bar');
+        if (!state.availConsorts.length) {
+          cBar.innerHTML = '<span style="font-size:11px;color:var(--muted);">尚无已彻底臣服(堕落≥80)角色可随驾助战</span>';
+        } else {
+          cBar.innerHTML = state.availConsorts.map((cn) => {
+            const on = state.activeConsorts.includes(cn);
+            const sk = CONSORT_SKILLS[cn];
+            return `<button type="button" class="consort-chip ${on ? 'active' : ''}" data-toggle-consort="${esc(cn)}" title="${esc(sk ? sk.desc : '随驾助威星骰 +1d4')}">${sk?.icon || '👑'} ${esc(cn)}</button>`;
+          }).join('');
+        }
+
+        [1, 2, 3].forEach((i) => byId(`ap-${i}`)?.classList.toggle('on', state.ap >= i));
+        const dist = gridDist(state.playerPos, state.enemyPos);
+        byId('dist-hint').textContent = `距敌 ${dist} 格${state.tiles[`${state.enemyPos.col},${state.enemyPos.row}`] === 'pheromone' ? ' · 敌处神香格(优势)' : ''}`;
+
+        const assistBtn = byId('btn-consort-assist');
+        assistBtn.disabled = state.ended || !state.assistReady || !state.activeConsorts.length;
+        assistBtn.textContent = state.activeConsorts.length ? `🤝 神侍合击 (${state.assistReady ? '可用' : '本轮已用'})` : '🤝 暂无随驾神侍';
+
+        const canFinish = state.enemy.isUndead
+          ? state.enemy.ward <= 35
+          : state.enemyStunned > 0 || (state.enemy.ward === 0 && state.enemy.lust >= 65) || state.enemy.lust >= 85;
+
+        const skills = [
+          { id: 'move', name: state.selectedMoveMode ? '👣 点亮黄格落位中…' : '👣 神行步法移位', cost: '1 AP', desc: '在5×4星盘移动至多2格，贴近可施抚触或避开铜雾', sel: state.selectedMoveMode, dis: state.ap < 1 },
+          { id: 'shatter', name: state.enemy.isUndead ? '🔥 神陨天火轰击' : '⚔️ 碎衣圣裁', cost: '1 AP · 8神力', desc: '威压d20检定：重创护身灵甲，破50%/0%触发两段衣损', dis: state.ap < 1 || state.pPwr < 8 },
+          { id: 'pheromone', name: '🌸 催情神香域', cost: '1 AP · 10神力', desc: '在敌脚下铺3×3粉金神香格，降DC并赋魅惑【双骰取高】', dis: state.ap < 1 || state.pPwr < 10 },
+          { id: 'touch', name: '💋 越界抚触·攻心', cost: '1 AP · 10神力', desc: '需距≤2格，魅惑d20检定：高倍灌注欲念且不触燃魂禁制', dis: state.ap < 1 || state.pPwr < 10 },
+          { id: 'dialogue', name: '🎲 圣谕话术博弈', cost: '1 AP · BG3检定', desc: '展开3条针对东州/南境/西海弱点的跑团说服与欺瞒检定', dis: state.ap < 1 },
+          { id: 'relic', name: '🏺 催动调教圣物', cost: '0 AP · 限1/轮', desc: '使用谐振拘束锚、融雪丹、缚灵蛛丝或神力结晶破局', dis: Boolean(state.usedRelicThisTurn) },
+          { id: 'finisher', name: state.enemy.isUndead ? '⚡ 终局净灭提髓' : '🔱 圣眷铭印·终局征服', cost: '1 AP · 终结技', desc: canFinish ? '目标已破防失衡！投掷终局星骰一击定音！' : '需先令对手极乐失衡，或破尽灵甲且欲念≥65%方可铭印', fin: true, dis: state.ap < 1 || !canFinish },
+        ];
+
+        byId('skill-grid').innerHTML = skills.map((s) => `
+          <button type="button" class="sk-btn ${s.sel ? 'selected' : ''} ${s.fin ? 'finisher' : ''}" data-sk="${s.id}" ${state.ended || s.dis ? 'disabled' : ''}>
+            <div class="sk-top"><span>${esc(s.name)}</span><span class="sk-cost">${esc(s.cost)}</span></div>
+            <div class="sk-desc">${esc(s.desc)}</div>
+          </button>`).join('');
+
+        byId('log-box').innerHTML = state.logs.map((l) => `<p>${l}</p>`).join('');
+        renderBoard();
+      }
+
+      // 事件委托
+      byId('skill-grid').addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-sk]');
+        if (btn && !btn.disabled) executeSkill(btn.getAttribute('data-sk'));
+      });
+
+      byId('board-cells-layer').addEventListener('click', (e) => {
+        const cell = e.target.closest('[data-col]');
+        if (!cell || state.ended) return;
+        const c = Number(cell.getAttribute('data-col'));
+        const r = Number(cell.getAttribute('data-row'));
+        if (!state.selectedMoveMode) return;
+        if (c === state.enemyPos.col && r === state.enemyPos.row) return;
+        const d = Math.abs(state.playerPos.col - c) + Math.abs(state.playerPos.row - r);
+        if (d > 0 && d <= 2 && state.ap >= 1) {
+          state.playerPos = { col: c, row: r };
+          state.ap -= 1;
+          state.selectedMoveMode = false;
+          addLog(`<span>👣 神行踏至星盘 (${c}, ${r}) 格，当前距 ${esc(state.enemy.name)} ${gridDist(state.playerPos, state.enemyPos)} 格。</span>`);
+          renderAll();
+        }
+      });
+
+      byId('consort-bar').addEventListener('click', (e) => {
+        const chip = e.target.closest('[data-toggle-consort]');
+        if (!chip || state.ended) return;
+        const cn = chip.getAttribute('data-toggle-consort');
+        if (state.activeConsorts.includes(cn)) {
+          state.activeConsorts = state.activeConsorts.filter((x) => x !== cn);
+        } else {
+          if (state.activeConsorts.length >= 2) state.activeConsorts.shift();
+          state.activeConsorts.push(cn);
+        }
+        renderAll();
+      });
+
+      byId('btn-consort-assist').addEventListener('click', () => {
+        if (state.ended || !state.assistReady || !state.activeConsorts.length) return;
+        state.assistReady = false;
+        const msgs = [];
+        state.activeConsorts.forEach((cn) => {
+          const sk = CONSORT_SKILLS[cn];
+          if (sk) msgs.push(sk.fn(state));
+          else {
+            state.tempRollBonus += 2;
+            msgs.push(`${cn}献上虔诚侍奉祈祷，本回合星骰检定 +2！`);
+          }
+        });
+        addLog(`<b>【随驾神侍合击】</b>${msgs.join(' ')}`);
+        checkMatchEnd();
+        renderAll();
+      });
+
+      byId('btn-reroll').addEventListener('click', () => {
+        if (!state.lastRollCanReroll || state.pPwr < 10) return;
+        state.pPwr -= 10;
+        const fn = state.lastRollCanReroll;
+        state.lastRollCanReroll = null;
+        addLog('<b>💎【神启逆命重投】</b>消耗 10 点神力逆转星轨，重新投掷二十面神陨星骰！');
+        fn();
+      });
+
+      byId('btn-end-turn').addEventListener('click', () => enemyTurn());
+      byId('cutin-close').addEventListener('click', () => byId('cutin-banner').classList.remove('active'));
+
+      byId('btn-auto-resolve').addEventListener('click', () => {
+        if (state.ended) return;
+        for (let step = 0; step < 6 && !state.ended; step++) {
+          plantPheromoneAroundEnemy(state);
+          damageWard(state, 38);
+          addLust(state, 42);
+          state.turn++;
+          checkMatchEnd();
+        }
+        if (!state.ended) {
+          state.ended = true;
+          state.victory = true;
+          damageWard(state, 100);
+          if (!state.enemy.isUndead) state.enemy.lust = 100;
+          openSettlementDrawer();
+        }
+        renderAll();
+      });
+
+      byId('btn-skip-prose').addEventListener('click', () => {
+        submitReportToTavern(`（跳过棋盘演武，请直接以细腻纯文字与二十面星骰判定描写我与【${state.enemy.name}】在「${state.region}」的正面破防交锋过程与结果。）`, true);
+      });
+
+      // 沙盒预设切换
+      const presetSel = byId('trial-preset-sel');
+      if (parsed.isSandbox && presetSel) {
+        presetSel.style.display = 'inline-block';
+        presetSel.addEventListener('change', () => {
+          byId('sub-drawer').classList.remove('open');
+          byId('cutin-banner').classList.remove('active');
+          state = createMatchState({ enemy: PRESET_ENEMIES[presetSel.value] });
+          addLog(`<b>【演武换将】</b>已切换试炼对手为「${esc(state.enemy.name)}（${esc(FACTION_META[state.enemy.faction].badge)}）」！`);
+          renderAll();
+        });
+      }
+
+      // 旧楼自动折叠防堆积
+      function setupOldFloorArchive() {
+        try {
+          if (typeof getCurrentMessageId !== 'function' || typeof getLastMessageId !== 'function') return;
+          const floor = getCurrentMessageId();
+          const bar = byId('archived-bar');
+          const shell = byId('clash-shell');
+          let userOpened = false;
+          const check = () => {
+            if (userOpened) return;
+            const last = getLastMessageId();
+            if (floor < last) {
+              shell.classList.add('is-archived');
+              bar.classList.add('show');
+              byId('archived-label').textContent = `⚜️ 【${state.title}】星骰交锋台已归档（对手：${state.enemy.name}）`;
+            }
+          };
+          bar.addEventListener('click', () => {
+            userOpened = true;
+            bar.classList.remove('show');
+            shell.classList.remove('is-archived');
+          });
+          setTimeout(check, 120);
+        } catch (e) {}
+      }
+
+      // 自适应酒馆 iframe 高度
+      if (window.frameElement) {
+        new ResizeObserver(() => {
+          try {
+            const h = document.documentElement.scrollHeight;
+            if (h > 20) window.frameElement.style.height = h + 4 + 'px';
+          } catch (e) {}
+        }).observe(document.body);
+      }
+
+      state = createMatchState(parsed.data || { enemy: PRESET_ENEMIES.沈清霜 });
+      addLog(`<b>【神威交锋开启】</b>战场「${esc(state.region)}」—— 先以【碎衣圣裁】削减灵甲触发衣损，再铺【催情神香域】获双骰优势推满欲念，切忌在燃魂禁制未软化前强行铭印！`);
+      renderAll();
+      setupOldFloorArchive();
+    })();
+  </script>
+</body>
+</html>

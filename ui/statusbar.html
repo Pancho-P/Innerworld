@@ -1,0 +1,3583 @@
+<!doctype html>
+<!--
+  Innerworld — Official UI Template
+  Copyright (c) 2026 777 (QiQiQi). All Rights Reserved.
+  Author / Rights Holder: 777 (QiQiQi)
+
+  ANTI-RIPPING & ANTI-EXTRACTION NOTICE:
+  Unauthorized card ripping, unpacking, decompilation, reverse engineering,
+  scraping, asset or prompt extraction, repackaging, redistribution, resale,
+  or AI training using this template — in whole or in part — is strictly
+  prohibited without prior written permission from 777 (QiQiQi).
+  Personal play inside SillyTavern via official release channels only.
+-->
+<html lang="zh-CN" data-ag-style="皇廷金卷">
+<head>
+  <meta charset="UTF-8">
+  <meta name="author" content="777 (QiQiQi)">
+  <meta name="copyright" content="Copyright (c) 2026 777 (QiQiQi). All Rights Reserved.">
+  <meta name="robots" content="noindex, noarchive, nosnippet">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="no-referrer">
+  <style>
+    /* ======================================================================
+       六大路线同步撞色状态栏主题系统（与 04_theme_beautifier.js 实时联动）
+       默认：皇廷金卷（皇室普鲁士深蓝丝绒底 × 璀璨香槟赤金字，与金底刻印正文形成高贵蓝金撞色）
+       ====================================================================== */
+    :root,
+    :root[data-ag-style="皇廷金卷"] {
+      --bg:
+        repeating-linear-gradient(135deg, rgba(234, 179, 8, 0.038) 0px, rgba(234, 179, 8, 0.038) 1px, transparent 1px, transparent 15px),
+        linear-gradient(145deg, #0a1d40 0%, #143469 52%, #0c234c 100%);
+      --head-bg: linear-gradient(90deg, #081633 0%, #183e7c 50%, #0b1f45 100%);
+      --hud-bg: rgba(6, 15, 34, 0.78);
+      --card: rgba(11, 29, 62, 0.86);
+      --card-deep: rgba(6, 17, 38, 0.88);
+      --border: #274f91;
+      --border-gold: #deb349;
+      --text: #fff5d9;
+      --muted: #a4bfe3;
+      --gold: #eab308;
+      --gold-light: #fde696;
+      --accent: #60a5fa;
+      --pink: #fb7185;
+      --cyan: #7dd3fc;
+      --emerald: #34d399;
+      --nav-active-bg: linear-gradient(135deg, rgba(234, 179, 8, 0.28), rgba(30, 64, 138, 0.65));
+      --outer-shadow: 0 10px 28px rgba(6, 16, 38, 0.55), inset 0 0 0 1px rgba(253, 230, 138, 0.2);
+    }
+
+    /* 风格2：熔炉赤卷（熔岩深赤红锻铁斜纹底 × 灼热熔金字，与战地焦痕牛皮正文撞色） */
+    :root[data-ag-style="熔炉赤卷"] {
+      --bg:
+        repeating-linear-gradient(-45deg, rgba(251, 146, 60, 0.048) 0px, rgba(251, 146, 60, 0.048) 2px, transparent 2px, transparent 11px),
+        linear-gradient(145deg, #2e0906 0%, #56140e 54%, #360b07 100%);
+      --head-bg: linear-gradient(90deg, #240604 0%, #6e1a12 50%, #2e0906 100%);
+      --hud-bg: rgba(28, 5, 3, 0.8);
+      --card: rgba(56, 13, 9, 0.88);
+      --card-deep: rgba(32, 7, 5, 0.9);
+      --border: #822b1e;
+      --border-gold: #e09238;
+      --text: #ffedd5;
+      --muted: #e0aa94;
+      --gold: #f97316;
+      --gold-light: #ffdfb0;
+      --accent: #fb923c;
+      --pink: #fda4af;
+      --cyan: #fdba74;
+      --emerald: #4ade80;
+      --nav-active-bg: linear-gradient(135deg, rgba(249, 115, 22, 0.32), rgba(124, 29, 20, 0.68));
+      --outer-shadow: 0 10px 28px rgba(42, 8, 5, 0.6), inset 0 0 0 1px rgba(251, 146, 60, 0.22);
+    }
+
+    /* 风格3：灵樱翠卷（苍翠深林碧玉底 × 柔樱粉白嫩金字，与浅粉落樱和纸正文撞色） */
+    :root[data-ag-style="灵樱翠卷"] {
+      --bg:
+        radial-gradient(circle at top right, rgba(244, 114, 182, 0.16), transparent 52%),
+        linear-gradient(145deg, #0e261e 0%, #1a4537 54%, #112e24 100%);
+      --head-bg: linear-gradient(90deg, #0b1f18 0%, #215443 50%, #102b22 100%);
+      --hud-bg: rgba(8, 22, 17, 0.78);
+      --card: rgba(17, 46, 37, 0.86);
+      --card-deep: rgba(9, 26, 20, 0.88);
+      --border: #2f6e57;
+      --border-gold: #e5a4c0;
+      --text: #f5fcf8;
+      --muted: #a7d6c1;
+      --gold: #f472b6;
+      --gold-light: #fce7f3;
+      --accent: #6ee7b7;
+      --pink: #f9a8d4;
+      --cyan: #a7f3d0;
+      --emerald: #34d399;
+      --nav-active-bg: linear-gradient(135deg, rgba(244, 114, 182, 0.26), rgba(29, 78, 62, 0.68));
+      --outer-shadow: 0 10px 26px rgba(10, 32, 24, 0.48), inset 0 0 0 1px rgba(229, 164, 192, 0.22);
+    }
+
+    /* 风格4：田园封印（古祠胭脂朱砂胡桃木底 × 暖麦奶油金字，与手工横格麦笺正文撞色） */
+    :root[data-ag-style="田园封印"] {
+      --bg:
+        repeating-linear-gradient(90deg, rgba(220, 162, 88, 0.038) 0px, rgba(220, 162, 88, 0.038) 2px, transparent 2px, transparent 16px),
+        linear-gradient(145deg, #36150f 0%, #59241a 55%, #3d1811 100%);
+      --head-bg: linear-gradient(90deg, #2b100b 0%, #6e2d20 50%, #381610 100%);
+      --hud-bg: rgba(34, 12, 8, 0.8);
+      --card: rgba(62, 25, 18, 0.88);
+      --card-deep: rgba(38, 14, 10, 0.9);
+      --border: #85412e;
+      --border-gold: #dca258;
+      --text: #fff5e2;
+      --muted: #e2bda0;
+      --gold: #f59e0b;
+      --gold-light: #ffefd1;
+      --accent: #fbbf24;
+      --pink: #fda4af;
+      --cyan: #fde68a;
+      --emerald: #6ee7b7;
+      --nav-active-bg: linear-gradient(135deg, rgba(245, 158, 11, 0.28), rgba(110, 45, 32, 0.68));
+      --outer-shadow: 0 10px 26px rgba(40, 14, 10, 0.52), inset 0 0 0 1px rgba(220, 162, 88, 0.22);
+    }
+
+    /* 风格5：黑金圣谕（玄黑曜石金丝大理石底 × 帝王纯金亮字，与象牙白玉诏书正文撞色） */
+    :root[data-ag-style="黑金圣谕"] {
+      --bg:
+        radial-gradient(circle at top left, rgba(212, 175, 55, 0.12), transparent 48%),
+        linear-gradient(145deg, #09090c 0%, #181510 55%, #0d0c0f 100%);
+      --head-bg: linear-gradient(90deg, #070709 0%, #262014 50%, #0d0c0f 100%);
+      --hud-bg: rgba(5, 5, 7, 0.86);
+      --card: rgba(22, 19, 15, 0.92);
+      --card-deep: rgba(11, 10, 8, 0.94);
+      --border: #423822;
+      --border-gold: #d9ae38;
+      --text: #f7f2e4;
+      --muted: #bfb399;
+      --gold: #eab308;
+      --gold-light: #f7d774;
+      --accent: #facc15;
+      --pink: #fb7185;
+      --cyan: #fde047;
+      --emerald: #34d399;
+      --nav-active-bg: linear-gradient(135deg, rgba(217, 174, 56, 0.28), rgba(40, 33, 20, 0.8));
+      --outer-shadow: 0 12px 30px rgba(0, 0, 0, 0.65), inset 0 0 0 1px rgba(247, 215, 116, 0.22);
+    }
+
+    /* 风格6：暗曜星冕（皇家勃艮第酒红紫晶丝绒底 × 绯月玫瑰金字，与极夜深蓝星砂正文撞色） */
+    :root[data-ag-style="暗曜星冕"] {
+      --bg:
+        radial-gradient(circle at top right, rgba(244, 63, 142, 0.18), transparent 52%),
+        linear-gradient(145deg, #290d22 0%, #1f1033 58%, #150b24 100%);
+      --head-bg: linear-gradient(90deg, #21091b 0%, #3d1436 50%, #1b0e2c 100%);
+      --hud-bg: rgba(14, 6, 22, 0.82);
+      --card: rgba(36, 15, 44, 0.88);
+      --card-deep: rgba(19, 8, 27, 0.9);
+      --border: #592861;
+      --border-gold: rgba(244, 114, 182, 0.58);
+      --text: #fdf2f8;
+      --muted: #d2addf;
+      --gold: #f472b6;
+      --gold-light: #fde68a;
+      --accent: #c084fc;
+      --pink: #f472b6;
+      --cyan: #7dd3fc;
+      --emerald: #34d399;
+      --nav-active-bg: linear-gradient(135deg, rgba(244, 114, 182, 0.28), rgba(59, 20, 68, 0.72));
+      --outer-shadow: 0 12px 30px rgba(0, 0, 0, 0.62), inset 0 0 0 1px rgba(244, 114, 182, 0.2);
+    }
+
+    /* 风格7：纯净原生态（极简石板暗灰 · 配合无包裹原生正文） */
+    :root[data-ag-style="纯净原生态"] {
+      --bg: linear-gradient(145deg, #121723 0%, #192030 55%, #10141f 100%);
+      --head-bg: linear-gradient(90deg, #0f1420 0%, #1d2639 50%, #111623 100%);
+      --hud-bg: rgba(10, 14, 22, 0.82);
+      --card: rgba(22, 29, 44, 0.88);
+      --card-deep: rgba(13, 18, 28, 0.92);
+      --border: #2c384e;
+      --border-gold: rgba(148, 163, 184, 0.45);
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --gold: #cbd5e1;
+      --gold-light: #f1f5f9;
+      --accent: #38bdf8;
+      --pink: #f472b6;
+      --cyan: #7dd3fc;
+      --emerald: #34d399;
+      --nav-active-bg: linear-gradient(135deg, rgba(148, 163, 184, 0.24), rgba(30, 41, 59, 0.78));
+      --outer-shadow: 0 8px 22px rgba(0, 0, 0, 0.48), inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+    }
+
+    .rel-mini-ico {
+      width: 22px; height: 22px; border-radius: 5px; object-fit: cover;
+      vertical-align: middle; margin-right: 4px; border: 1px solid var(--border-gold);
+    }
+    .rel-big-ico {
+      width: 52px; height: 52px; border-radius: 8px; object-fit: cover;
+      border: 1.5px solid var(--border-gold); flex-shrink: 0; background: rgba(0,0,0,0.45);
+    }
+    .relic-codex-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(175px, 1fr)); gap: 6px; margin-top: 7px;
+    }
+    .relic-codex-card {
+      display: flex; align-items: center; gap: 7px; padding: 5px 7px; border-radius: 7px;
+      background: var(--card-deep); border: 1px solid rgba(222,179,73,0.28); font-size: 11px;
+    }
+    .relic-codex-card img { width: 34px; height: 34px; border-radius: 6px; object-fit: cover; border: 1px solid var(--border-gold); flex-shrink: 0; }
+    .dos-banner { position: relative; }
+    .dos-banner.is-veiled .dos-banner-img { filter: blur(6px) brightness(0.55) saturate(0.8) !important; transform: scale(1.05); }
+    .dos-banner-badge {
+      position: absolute; right: 8px; bottom: 6px; z-index: 3;
+      padding: 2px 8px; border-radius: 99px; font-size: 10.5px; font-weight: 700;
+      background: rgba(10, 12, 24, 0.82); border: 1px solid rgba(253, 230, 138, 0.45); color: #fde68a;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      background: transparent !important;
+      background-color: transparent !important;
+      color: var(--text);
+      font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+
+    body {
+      padding: 4px 0;
+    }
+
+    .term-wrap {
+      width: 100%;
+      max-width: 860px;
+      margin: 4px auto;
+      background: var(--bg);
+      border: 1.5px solid var(--border-gold);
+      border-radius: 11px;
+      box-shadow: var(--outer-shadow);
+      overflow: hidden;
+      transition: background 0.25s ease, border-color 0.25s ease;
+    }
+
+    /* 顶部栏 */
+    .term-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 14px;
+      background: var(--head-bg);
+      border-bottom: 1.5px solid var(--border-gold);
+    }
+
+    .term-brand {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .term-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--gold-light);
+      letter-spacing: 1.2px;
+      font-family: "STZhongsong", "Noto Serif SC", "PingFang SC", serif;
+    }
+
+    .route-pill {
+      font-size: 11px;
+      padding: 1px 9px;
+      border-radius: 99px;
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-light);
+    }
+
+    .head-tools {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .style-select {
+      background: var(--card-deep);
+      color: var(--gold-light);
+      border: 1px solid var(--border-gold);
+      border-radius: 6px;
+      padding: 3px 7px;
+      font-size: 11.8px;
+      outline: none;
+      cursor: pointer;
+    }
+
+    .tool-btn {
+      background: var(--card-deep);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 3px 9px;
+      font-size: 11.8px;
+      cursor: pointer;
+      transition: 0.18s;
+    }
+
+    .tool-btn:hover {
+      border-color: var(--gold-light);
+      color: var(--gold-light);
+    }
+
+    /* 常驻速览读数带 */
+    .hud-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 14px;
+      padding: 7px 14px;
+      background: var(--hud-bg);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 12px;
+    }
+
+    .hud-item b {
+      color: var(--gold-light);
+      font-weight: 600;
+    }
+
+    .hud-item .cyan { color: var(--cyan); }
+    .hud-item .pink { color: var(--pink); }
+    .hud-item .warn { color: #fb7185; font-weight: 700; }
+
+    /* 主体区 */
+    .term-body {
+      padding: 12px 14px 14px;
+    }
+
+    .term-wrap.collapsed .term-body {
+      display: none;
+    }
+
+    /* 主导航选项卡 */
+    .nav-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 7px;
+      margin-bottom: 12px;
+    }
+
+    @media (max-width: 580px) {
+      .nav-row { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    .nav-btn {
+      background: var(--card-deep);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      color: var(--muted);
+      padding: 7px 8px;
+      font-size: 12.3px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      transition: 0.2s;
+    }
+
+    .nav-btn:hover {
+      color: var(--text);
+      border-color: var(--border-gold);
+    }
+
+    .nav-btn.active {
+      background: var(--nav-active-bg);
+      border-color: var(--border-gold);
+      color: var(--gold-light);
+      box-shadow: inset 0 0 12px rgba(253, 230, 138, 0.12);
+    }
+
+    .cnt-pill {
+      font-size: 10.5px;
+      padding: 0 6px;
+      border-radius: 99px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: var(--gold-light);
+    }
+
+    .tab-view {
+      display: none;
+      animation: fadeIn 0.2s ease;
+    }
+
+    .tab-view.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(3px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ====== Tab 1: 人物双轨监控 ====== */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .f-pill {
+      background: var(--card-deep);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 3px 10px;
+      border-radius: 99px;
+      font-size: 11.5px;
+      cursor: pointer;
+    }
+
+    .f-pill.active {
+      border-color: var(--border-gold);
+      background: var(--nav-active-bg);
+      color: var(--gold-light);
+      font-weight: 600;
+    }
+
+    .npc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 10px;
+    }
+
+    .npc-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 3.5px solid var(--muted);
+      padding: 10px 12px;
+      border-radius: 7px;
+    }
+
+    .npc-card.present { border-left-color: var(--cyan); }
+    .npc-card.done { border-left-color: var(--gold); }
+
+    .npc-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      cursor: pointer;
+      gap: 8px;
+    }
+
+    .npc-name {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--gold-light);
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .track-tag {
+      font-size: 10.5px;
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+
+    .track-done {
+      background: rgba(244, 63, 142, 0.22);
+      border: 1px solid rgba(251, 113, 133, 0.5);
+      color: #fecdd3;
+    }
+
+    .track-norm {
+      background: rgba(56, 189, 248, 0.16);
+      border: 1px solid rgba(125, 211, 252, 0.45);
+      color: #bae6fd;
+    }
+
+    .npc-sub {
+      font-size: 11.5px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 3px;
+    }
+
+    .npc-det {
+      margin-top: 9px;
+      padding-top: 9px;
+      border-top: 1px dashed rgba(255, 255, 255, 0.16);
+    }
+
+    .npc-card.folded .npc-det {
+      display: none;
+    }
+
+    .outfit-box {
+      background: rgba(0, 0, 0, 0.3);
+      border-left: 2.5px solid var(--gold);
+      padding: 5px 9px;
+      font-size: 12px;
+      color: var(--gold-light);
+      margin-bottom: 8px;
+      border-radius: 0 4px 4px 0;
+    }
+
+    .thought-box {
+      background: rgba(255, 255, 255, 0.05);
+      border-left: 2.5px solid var(--accent);
+      padding: 5px 9px;
+      font-size: 12px;
+      color: var(--text);
+      margin-top: 7px;
+      font-style: italic;
+      border-radius: 0 4px 4px 0;
+    }
+
+    .prog { margin-bottom: 7px; }
+    .prog-top { display: flex; justify-content: space-between; font-size: 11.5px; margin-bottom: 2px; }
+    .prog-bg { width: 100%; height: 6px; background: rgba(0, 0, 0, 0.45); border: 1px solid rgba(255, 255, 255, 0.14); overflow: hidden; border-radius: 99px; }
+    .prog-fill { height: 100%; transition: width 0.35s ease; }
+    .fill-purple { background: linear-gradient(90deg, #9333ea, #e879f9); }
+    .fill-pink { background: linear-gradient(90deg, #e11d48, #fb7185); }
+    .fill-gold { background: linear-gradient(90deg, #ca8a04, #fde047); }
+    .fill-cyan { background: linear-gradient(90deg, #0284c7, #38bdf8); }
+
+    .kv-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      margin-bottom: 4px;
+    }
+
+    .kv-row .lbl { color: var(--muted); white-space: nowrap; }
+    .kv-row .val { color: var(--text); font-weight: 600; text-align: right; }
+
+    /* ====== Tab 2: 泛大陆星盘互动地图（支持外置高清底图 + 矢量兜底 + 地标实景横幅） ====== */
+    .map-layout {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1.44fr 1fr;
+      gap: 12px;
+      align-items: stretch;
+    }
+
+    .map-canvas-box {
+      background: radial-gradient(circle at 46% 48%, #1c2545 0%, #0b0f1f 100%);
+      border: 1.5px solid var(--border-gold);
+      border-radius: 8px;
+      padding: 5px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .map-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      user-select: none;
+      touch-action: manipulation;
+      border-radius: 5px;
+    }
+
+    /* 当加载了高清外置海图底图时，自动隐退底层矢量色块，并将航路弧线转为柔和暗金星轨 */
+    .map-svg.has-bg-art .vec-fallback {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .map-routes {
+      opacity: 0.62;
+      transition: opacity 0.25s ease;
+      pointer-events: none;
+    }
+
+    .map-svg.has-bg-art .map-routes {
+      opacity: 0.34;
+    }
+
+    .map-node {
+      cursor: pointer;
+    }
+
+    .map-node .node-hit {
+      fill: #ffffff;
+      fill-opacity: 0;
+      pointer-events: all;
+    }
+
+    .map-node .node-mk {
+      pointer-events: none;
+      transition: transform 0.18s ease, filter 0.18s ease;
+    }
+
+    .map-node:hover .node-mk {
+      transform: translateY(-2.5px);
+      filter: drop-shadow(0 3px 8px rgba(253, 224, 71, 0.65));
+    }
+
+    .map-node.selected .node-mk,
+    .map-node.current .node-mk {
+      transform: translateY(-3px);
+      filter: drop-shadow(0 2px 7px rgba(253, 224, 71, 0.5));
+    }
+
+    .map-node.selected circle.node-dot {
+      stroke: #ffffff;
+      stroke-width: 2.6px;
+    }
+
+    .pulse-ring {
+      fill: none;
+      stroke: #fde047;
+      stroke-width: 2.2;
+    }
+
+    .mob-map-bar {
+      display: none;
+      margin-top: 8px;
+      padding: 7px 11px;
+      background: var(--card);
+      border: 1px solid var(--border-gold);
+      border-radius: 6px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+
+    .map-dossier {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 3.5px solid var(--border-gold);
+      border-radius: 7px;
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    /* 16:9 高清地标实景横幅展示窗（在线完整无裁切呈现，离线断网自动无痕收起） */
+    .dos-banner {
+      display: none;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 6px;
+      margin-bottom: 8px;
+      overflow: hidden;
+      border: 1px solid var(--border-gold);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+      background: var(--card-deep);
+    }
+
+    .dos-banner.on {
+      display: block;
+    }
+
+    .dos-banner-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .dos-head-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .dos-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--gold-light);
+    }
+
+    .dos-close-btn {
+      display: none;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-light);
+      border-radius: 4px;
+      padding: 2px 8px;
+      font-size: 11.5px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .dos-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 8px;
+    }
+
+    .dos-chip {
+      font-size: 11px;
+      padding: 1px 7px;
+      border-radius: 4px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    .dos-chip.hazard {
+      background: rgba(244, 63, 142, 0.16);
+      border-color: rgba(251, 113, 133, 0.48);
+      color: #fecdd3;
+    }
+
+    .dos-desc {
+      font-size: 12.2px;
+      color: var(--text);
+      opacity: 0.92;
+      line-height: 1.58;
+      margin-bottom: 8px;
+    }
+
+    .dos-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+    }
+
+    @media (max-width: 720px) {
+      .map-layout {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+      .mob-map-bar {
+        display: flex;
+      }
+      .map-dossier {
+        display: none;
+      }
+      .map-layout.mob-open .map-dossier {
+        display: flex;
+        position: absolute;
+        inset: 0;
+        z-index: 6;
+        background: var(--bg);
+        border: 1.5px solid var(--border-gold);
+        overflow-y: auto;
+      }
+      .map-layout.mob-open .dos-close-btn {
+        display: inline-block;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .tab-view, .map-node .node-mk, .prog-fill, .term-wrap {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+
+    /* ====== Tab 3 & Tab 4: 神权圣物库与四方态势 ====== */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    @media (max-width: 680px) {
+      .two-col { grid-template-columns: 1fr; }
+    }
+
+    .box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 3.5px solid var(--accent);
+      border-radius: 7px;
+      padding: 11px 13px;
+      margin-bottom: 10px;
+    }
+
+    .box.gold { border-left-color: var(--border-gold); }
+
+    .box-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--gold-light);
+      margin-bottom: 9px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .tags-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .relic-tag {
+      font-size: 12px;
+      padding: 4px 10px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-light);
+      border-radius: 4px;
+      cursor: pointer;
+      transition: 0.18s;
+    }
+
+    .relic-tag:hover, .relic-tag.active {
+      background: var(--nav-active-bg);
+      border-color: #fff;
+      color: #fff;
+    }
+
+    .relic-detail {
+      display: none;
+      margin-top: 9px;
+      padding: 8px 10px;
+      background: rgba(0, 0, 0, 0.35);
+      border: 1px dashed var(--border-gold);
+      border-radius: 4px;
+      font-size: 12px;
+    }
+
+    .cmd-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 7px;
+    }
+
+    .cmd-btn {
+      background: var(--card-deep);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-light);
+      padding: 7px 8px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      border-radius: 5px;
+      transition: 0.18s;
+      text-align: center;
+    }
+
+    .cmd-btn:hover {
+      border-color: #fff;
+      color: #fff;
+      background: var(--nav-active-bg);
+    }
+
+    .cmd-btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .cmd-input-row {
+      display: none;
+      margin-top: 9px;
+      gap: 6px;
+    }
+
+    .cmd-input {
+      flex: 1;
+      background: rgba(0, 0, 0, 0.55);
+      border: 1px solid var(--border-gold);
+      color: #fff;
+      padding: 6px 9px;
+      font-size: 12px;
+      border-radius: 4px;
+      outline: none;
+    }
+
+    .cmd-send {
+      background: var(--gold);
+      color: #1c1305;
+      border: none;
+      padding: 0 12px;
+      font-size: 12px;
+      font-weight: 700;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .empty-box {
+      text-align: center;
+      padding: 18px;
+      color: var(--muted);
+      border: 1px dashed var(--border);
+      border-radius: 6px;
+      font-size: 12.5px;
+    }
+
+    .toast-bar {
+      display: none;
+      margin-top: 8px;
+      padding: 6px 10px;
+      background: rgba(0, 0, 0, 0.45);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-light);
+      text-align: center;
+      font-size: 12px;
+      border-radius: 5px;
+    }
+
+    /* ======================================================================
+       V2.0 升级层（桌面/手机共用）：开场白象征装饰 · 四段衣着 · 表里心声 · 四方战线三幕勋章 · 凡尘问心梦横幅
+       ====================================================================== */
+    #term-wrap { position: relative; }
+    #term-wrap > .term-head,
+    #term-wrap > .mob-head { position: relative; overflow: hidden; }
+    #term-wrap > .term-head > :not(.v2-motif),
+    #term-wrap > .mob-head > :not(.v2-motif) { position: relative; z-index: 1; }
+    #term-wrap[data-route] #hd-crest { display: none; }
+
+    /* 路线徽章 */
+    .v2-emblem {
+      display: inline-grid;
+      place-items: center;
+      flex-shrink: 0;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      color: var(--gold-light);
+      background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.16), transparent 62%), var(--card-deep);
+      border: 1px solid var(--border-gold);
+      box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.28), 0 0 12px -2px var(--gold);
+    }
+    .v2-emblem:empty { display: none; }
+    .v2-emblem svg { display: block; width: 24px; height: 24px; filter: drop-shadow(0 0 3px var(--gold)); }
+
+    /* 头部氛围层（只在头部条带内活动） */
+    .v2-motif { position: absolute; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+    .v2-motif i { position: absolute; display: block; }
+    .v2-motif[data-m="forge"] { background: radial-gradient(70% 160% at 50% 140%, rgba(249, 115, 22, 0.26), transparent 70%); }
+    .v2-motif[data-m="wheat"] { background: radial-gradient(60% 150% at 88% 130%, rgba(251, 191, 36, 0.24), transparent 70%); }
+    .v2-motif[data-m="sakura"] { background: radial-gradient(50% 140% at 92% -30%, rgba(244, 114, 182, 0.2), transparent 70%); }
+    .v2-motif[data-m="stars"] { background: radial-gradient(45% 120% at 80% 0%, rgba(192, 132, 252, 0.18), transparent 70%); }
+
+    .v2-motif .v2-petal { top: -10px; width: 8px; height: 6px; border-radius: 70% 0 70% 0; background: linear-gradient(135deg, #fce7f3, #f472b6); opacity: 0; animation: v2-petal 8s linear infinite; }
+    .v2-motif .v2-ember { bottom: -4px; width: 3px; height: 3px; border-radius: 50%; background: #fed7aa; box-shadow: 0 0 6px 1px #fb923c; opacity: 0; animation: v2-ember 4.6s ease-in infinite; }
+    .v2-motif .v2-star { width: 2px; height: 2px; border-radius: 50%; background: #fff; box-shadow: 0 0 5px 1px rgba(253, 230, 138, 0.85); animation: v2-twinkle 3.4s ease-in-out infinite; }
+    .v2-motif .v2-mote { width: 3px; height: 3px; border-radius: 50%; background: #fde68a; box-shadow: 0 0 6px #f59e0b; opacity: 0; animation: v2-drift 7s ease-in-out infinite; }
+    .v2-motif .v2-gear {
+      width: 120px; height: 120px; right: -34px; top: -46px;
+      border-radius: 50%; border: 7px dotted var(--border-gold); opacity: 0.2;
+      animation: v2-spin 48s linear infinite;
+    }
+    .v2-motif .v2-gear::after { content: ''; position: absolute; inset: 14px; border-radius: 50%; border: 1.5px solid var(--border-gold); }
+    .v2-motif .v2-gear.sm { width: 62px; height: 62px; right: 74px; top: -22px; border-width: 5px; animation-direction: reverse; animation-duration: 30s; }
+    .v2-motif .v2-gear.sm::after { inset: 8px; }
+    .v2-motif .v2-compass {
+      width: 132px; height: 132px; right: -42px; top: -54px; border-radius: 50%;
+      border: 1px dashed var(--border-gold); opacity: 0.26;
+      background:
+        linear-gradient(var(--border-gold), var(--border-gold)) center / 1px 100% no-repeat,
+        linear-gradient(var(--border-gold), var(--border-gold)) center / 100% 1px no-repeat;
+      animation: v2-spin 90s linear infinite;
+    }
+    .v2-motif .v2-compass::after { content: ''; position: absolute; inset: 20px; border-radius: 50%; border: 1px solid var(--border-gold); transform: rotate(45deg); }
+
+    /* 花边纹样（头部下沿 + 主体收尾） */
+    .v2-band, .v2-foot {
+      height: 1px;
+      background: linear-gradient(90deg, transparent 0%, var(--border-gold) 18%, var(--gold-light) 50%, var(--border-gold) 82%, transparent 100%);
+      opacity: 0.85;
+      pointer-events: none;
+    }
+    .v2-foot { width: min(60%, 360px); margin: 10px auto 0; }
+    @supports ((mask-image: url("")) or (-webkit-mask-image: url(""))) {
+      .v2-band, .v2-foot {
+        height: 12px;
+        -webkit-mask-image: var(--v2-band);
+        mask-image: var(--v2-band);
+        -webkit-mask-repeat: repeat-x;
+        mask-repeat: repeat-x;
+        -webkit-mask-position: center;
+        mask-position: center;
+        -webkit-mask-size: auto 12px;
+        mask-size: auto 12px;
+      }
+    }
+
+    /* 主体水印徽章 */
+    #term-wrap > .term-body,
+    #term-wrap > .mob-body { position: relative; isolation: isolate; }
+    .v2-watermark { position: absolute; right: -26px; bottom: -30px; width: 230px; height: 230px; z-index: -1; pointer-events: none; color: var(--gold-light); opacity: 0.055; }
+    .v2-watermark svg { width: 100%; height: 100%; display: block; }
+    .mob-body .v2-watermark { width: 170px; height: 170px; right: -20px; bottom: -22px; }
+
+    /* 凡尘问心梦横幅：幻梦另成一界，固定月夜紫调，不随古卷皮肤变化 */
+    .v2-dream {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      padding: 9px 14px;
+      overflow: hidden;
+      background:
+        radial-gradient(120% 140% at 0% 50%, rgba(196, 181, 253, 0.3), transparent 60%),
+        linear-gradient(90deg, #1a1440, #2a1f5c 55%, #160f33);
+      border-bottom: 1px solid rgba(196, 181, 253, 0.45);
+      color: #ede9fe;
+    }
+    .v2-dream[hidden] { display: none !important; }
+    .v2-dream::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(115deg, transparent 0 18px, rgba(255, 255, 255, 0.035) 18px 19px); }
+    .v2-dream-moon { flex-shrink: 0; width: 26px; height: 26px; border-radius: 50%; box-shadow: inset -7px -2px 0 0 #f5f3ff; filter: drop-shadow(0 0 8px rgba(221, 214, 254, 0.85)); transform: rotate(-20deg); }
+    .v2-dream-main { flex: 1; min-width: 0; }
+    .v2-dream-title { font-family: "STZhongsong", "Noto Serif SC", serif; font-size: 13.5px; font-weight: 700; letter-spacing: 1.5px; color: #f5f3ff; }
+    .v2-dream-sub { font-size: 11.8px; color: #c4b5fd; overflow-wrap: anywhere; }
+    .v2-dream-acts { display: flex; gap: 4px; flex-shrink: 0; }
+    .v2-dream-acts i { width: 7px; height: 7px; border-radius: 50%; border: 1px solid #c4b5fd; }
+    .v2-dream-acts i.on { background: #ddd6fe; box-shadow: 0 0 6px #c4b5fd; }
+
+    .cmd-btn.v2-dream-btn {
+      grid-column: 1 / -1;
+      background: linear-gradient(90deg, rgba(76, 29, 149, 0.6), rgba(30, 27, 75, 0.8));
+      border-color: rgba(196, 181, 253, 0.65);
+      color: #ede9fe;
+    }
+    .cmd-btn.v2-dream-btn:hover:not(:disabled) { background: linear-gradient(90deg, rgba(109, 40, 217, 0.7), rgba(49, 46, 129, 0.85)); border-color: #ddd6fe; color: #fff; }
+    .cmd-btn.v2-dream-btn:disabled { opacity: 0.75; }
+
+    /* 四段式衣着 */
+    .v2-outfit {
+      margin-bottom: 8px;
+      padding: 7px 9px 8px;
+      border-radius: 6px;
+      background: linear-gradient(180deg, rgba(0, 0, 0, 0.32), rgba(0, 0, 0, 0.16));
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .v2-outfit-row { display: grid; grid-template-columns: 3.3em 1fr; gap: 7px; align-items: baseline; padding: 2px 0; font-size: 12px; }
+    .v2-ol {
+      justify-self: start;
+      padding: 0 5px;
+      border: 1px solid var(--pc, var(--border-gold));
+      border-radius: 3px;
+      color: var(--pc, var(--gold-light));
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      line-height: 1.6;
+      white-space: nowrap;
+    }
+    .v2-ov { color: var(--text); overflow-wrap: anywhere; }
+    .v2-outfit-row[data-part="外装"] { --pc: var(--gold-light); }
+    .v2-outfit-row[data-part="内衬"] { --pc: var(--pink); }
+    .v2-outfit-row[data-part="配饰"] { --pc: var(--cyan); }
+    .v2-outfit-state {
+      display: flex;
+      align-items: baseline;
+      gap: 7px;
+      margin-top: 6px;
+      padding: 5px 8px;
+      border-left: 2.5px solid var(--pink);
+      border-radius: 0 4px 4px 0;
+      background: linear-gradient(90deg, rgba(251, 113, 133, 0.22), rgba(251, 113, 133, 0.04));
+      font-size: 12px;
+      color: var(--text);
+    }
+    .v2-outfit-state .v2-ol { --pc: var(--pink); }
+
+    /* 表里反差心声 */
+    .v2-thought {
+      position: relative;
+      margin-top: 8px;
+      padding: 7px 11px 8px 30px;
+      border-left: 2.5px solid var(--accent);
+      border-radius: 0 8px 8px 0;
+      background: radial-gradient(140% 120% at 0% 0%, rgba(255, 255, 255, 0.08), transparent 60%), rgba(0, 0, 0, 0.22);
+    }
+    .v2-thought::before { content: '「'; position: absolute; left: 8px; top: 3px; font-family: "STZhongsong", serif; font-size: 22px; line-height: 1; color: var(--accent); opacity: 0.65; }
+    .v2-thought-lbl { display: block; margin-bottom: 1px; font-size: 10.5px; letter-spacing: 1px; color: var(--muted); }
+    .v2-thought p { font-family: "STKaiti", "KaiTi", "Noto Serif SC", serif; font-size: 13px; line-height: 1.6; color: var(--text); overflow-wrap: anywhere; }
+
+    /* 四方战线三幕勋章 */
+    .v2-fronts { margin-bottom: 12px; }
+    .v2-sec-title { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; font-size: 13px; font-weight: 700; letter-spacing: 1px; color: var(--gold-light); }
+    .v2-sec-title::before, .v2-sec-title::after { content: ''; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, var(--border-gold)); }
+    .v2-sec-title::after { background: linear-gradient(90deg, var(--border-gold), transparent); }
+    .v2-front-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 8px; }
+    .v2-front {
+      --fc: var(--gold);
+      position: relative;
+      padding: 9px 11px 10px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 2px solid var(--fc);
+      border-radius: 8px;
+    }
+    .v2-front.is-focus { border-color: var(--fc); box-shadow: inset 0 0 0 1px var(--fc), 0 0 16px -6px var(--fc); }
+    .v2-front-head { display: flex; align-items: center; gap: 6px; font-size: 12.8px; font-weight: 700; color: var(--text); }
+    .v2-front-icon { font-size: 14px; }
+    .v2-focus-tag { margin-left: auto; padding: 0 6px; border: 1px solid var(--fc); border-radius: 99px; color: var(--fc); font-size: 10.5px; font-weight: 600; }
+    .v2-acts { display: flex; align-items: center; margin: 9px 2px 7px; }
+    .v2-act {
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: rgba(0, 0, 0, 0.25);
+      color: var(--muted);
+      font-family: "STZhongsong", "Noto Serif SC", serif;
+      font-size: 11.5px;
+      font-weight: 700;
+    }
+    .v2-act.done { background: var(--fc); border-color: var(--fc); color: #1a1205; }
+    .v2-act.cur { border: 1.5px solid var(--fc); box-shadow: 0 0 10px -1px var(--fc); animation: v2-pulse 2.4s ease-in-out infinite; }
+    .v2-act.cur:not(.done) { background: rgba(0, 0, 0, 0.35); color: var(--fc); }
+    .v2-link { flex: 1; height: 2px; margin: 0 3px; border-radius: 2px; background: rgba(255, 255, 255, 0.14); }
+    .v2-link.done { background: var(--fc); }
+    .v2-front-stage { font-size: 11.8px; line-height: 1.45; color: var(--muted); overflow-wrap: anywhere; }
+
+    .v2-milestones { margin-top: 8px; padding: 7px 11px; background: var(--card-deep); border: 1px dashed var(--border-gold); border-radius: 8px; }
+    .v2-milestones summary { cursor: pointer; list-style: none; font-size: 12.3px; font-weight: 700; color: var(--gold-light); }
+    .v2-milestones summary::-webkit-details-marker { display: none; }
+    .v2-milestones ol { list-style: none; display: flex; flex-direction: column; gap: 5px; margin-top: 7px; max-height: 170px; overflow-y: auto; }
+    .v2-milestones li { position: relative; padding: 4px 10px 4px 22px; border-radius: 3px 12px 12px 3px; background: linear-gradient(90deg, rgba(255, 255, 255, 0.07), transparent); font-size: 12px; color: var(--text); overflow-wrap: anywhere; }
+    .v2-milestones li::before { content: '✦'; position: absolute; left: 7px; top: 50%; transform: translateY(-50%); font-size: 10px; color: var(--gold-light); }
+    .v2-ms-empty { margin-top: 6px; font-size: 12px; color: var(--muted); }
+
+    .v2-dos-front {
+      --fc: var(--gold);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 10px;
+      margin-top: 7px;
+      padding: 6px 9px;
+      border-left: 2.5px solid var(--fc);
+      border-radius: 0 6px 6px 0;
+      background: rgba(0, 0, 0, 0.28);
+      font-size: 11.8px;
+      color: var(--muted);
+    }
+    .v2-dos-front:empty { display: none; }
+    .v2-dos-front b { color: var(--text); }
+    .v2-dos-front .v2-acts { width: 96px; margin: 0; }
+    .v2-dos-front .v2-act { width: 18px; height: 18px; font-size: 10px; }
+
+    @keyframes v2-petal { 0% { transform: translate(0, 0) rotate(0deg); opacity: 0; } 12% { opacity: 0.8; } 100% { transform: translate(-60px, 90px) rotate(260deg); opacity: 0; } }
+    @keyframes v2-ember { 0% { transform: translate(0, 0); opacity: 0; } 15% { opacity: 0.9; } 100% { transform: translate(8px, -64px); opacity: 0; } }
+    @keyframes v2-twinkle { 0%, 100% { opacity: 0.15; transform: scale(0.7); } 50% { opacity: 0.95; transform: scale(1.25); } }
+    @keyframes v2-drift { 0% { transform: translate(0, 0); opacity: 0; } 20% { opacity: 0.85; } 100% { transform: translate(80px, -10px); opacity: 0; } }
+    @keyframes v2-spin { to { transform: rotate(360deg); } }
+    @keyframes v2-pulse { 0%, 100% { box-shadow: 0 0 6px -2px var(--fc); } 50% { box-shadow: 0 0 14px 0 var(--fc); } }
+    #term-wrap.collapsed .v2-motif i { animation-play-state: paused; }
+    @media (prefers-reduced-motion: reduce) {
+      .v2-motif i, .v2-act.cur { animation: none !important; }
+      .v2-motif .v2-petal, .v2-motif .v2-ember, .v2-motif .v2-mote { opacity: 0.6; }
+    }
+
+    /* V2.1 方案A：神陨星晷·万象鉴录仪一体融合切换条 */
+    .eye-mode-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 9px;
+      padding: 6px 9px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, rgba(16, 13, 21, 0.84), rgba(34, 24, 30, 0.78));
+      border: 1px solid var(--border-gold);
+    }
+    .eye-mode-seg {
+      display: inline-flex;
+      gap: 5px;
+      flex-wrap: wrap;
+    }
+    .eye-mbtn {
+      min-height: 30px;
+      padding: 0 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--card-deep);
+      color: var(--muted);
+      font-size: 11.8px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .eye-mbtn.active {
+      border-color: var(--border-gold);
+      background: var(--nav-active-bg);
+      color: var(--gold-light);
+    }
+    .eye-mbtn.is-jade {
+      border-color: rgba(229, 190, 99, 0.65);
+      color: #fae09e;
+      background: rgba(212, 165, 62, 0.16);
+    }
+    .npc-head-acts {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .npc-eye-btn {
+      padding: 2px 7px;
+      border-radius: 5px;
+      border: 1px solid rgba(229, 190, 99, 0.56);
+      background: rgba(28, 21, 18, 0.8);
+      color: #f4d282;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .npc-eye-btn:hover { background: rgba(212, 165, 62, 0.25); color: #fff6d9; }
+    .npc-mini-ava {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1.5px solid var(--border-gold);
+      vertical-align: middle;
+      flex-shrink: 0;
+    }
+
+    /* ====== V3.0 神香疆域 · 双层可缩放星盘动态地图扩展样式 ====== */
+    .v3-map-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px 10px;
+      margin-bottom: 8px;
+      padding: 6px 10px;
+      border-radius: 7px;
+      background: var(--card-deep);
+      border: 1px solid var(--border-gold);
+    }
+    .v3-relay-pill {
+      display: inline-flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 11.6px;
+      color: var(--gold-light);
+    }
+    .v3-abs-warn {
+      padding: 1px 7px;
+      border-radius: 99px;
+      background: rgba(244, 63, 94, 0.22);
+      border: 1px solid #fb7185;
+      color: #fecdd3;
+      font-size: 10.8px;
+      font-weight: 700;
+    }
+    .v3-zoom-ctrls {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px;
+    }
+    .v3-zbtn {
+      min-height: 26px;
+      padding: 0 8px;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font-size: 11.2px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .v3-zbtn:hover, .v3-zbtn.active {
+      border-color: var(--border-gold);
+      color: var(--gold-light);
+      background: var(--nav-active-bg);
+    }
+    .map-svg.is-zoomed { cursor: grab; }
+    .map-svg.is-panning { cursor: grabbing; }
+    .v3-sub-pin, .v3-ava-pin { cursor: pointer; }
+    .v3-sub-pin:hover rect { stroke: #ffffff; stroke-width: 1.8px; }
+    .v3-ava-pin:hover circle.ava-ring { stroke: #ffffff; stroke-width: 2.6px; }
+
+    .v3-sub-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin: 6px 0 8px;
+    }
+    .v3-sub-chip {
+      padding: 3px 8px;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+      background: var(--card-deep);
+      color: var(--muted);
+      font-size: 11.2px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .v3-sub-chip.active {
+      border-color: var(--border-gold);
+      background: var(--nav-active-bg);
+      color: var(--gold-light);
+    }
+    .v3-cost-strip {
+      margin: 6px 0;
+      padding: 6px 8px;
+      border-radius: 5px;
+      background: rgba(0, 0, 0, 0.3);
+      border: 1px dashed rgba(222, 179, 73, 0.5);
+      font-size: 11.3px;
+      color: var(--muted);
+      line-height: 1.48;
+    }
+    .v3-cost-strip b { color: var(--gold-light); }
+    .v3-cast-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 5px;
+    }
+    .v3-cast-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 8px;
+      border-radius: 99px;
+      border: 1px solid var(--border);
+      background: var(--card-deep);
+      color: var(--text);
+      font-size: 11.2px;
+      cursor: pointer;
+    }
+    .v3-cast-chip.active {
+      border-color: var(--pink);
+      background: rgba(244, 63, 142, 0.22);
+      color: #ffe4e6;
+      font-weight: 700;
+    }
+    .v3-erotic-actions {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 5px;
+      margin-top: 7px;
+      padding-top: 7px;
+      border-top: 1px dashed rgba(222, 179, 73, 0.35);
+    }
+    @media (max-width: 520px) {
+      .v3-erotic-actions { grid-template-columns: 1fr; }
+    }
+    .cmd-btn.v3-pink {
+      border-color: rgba(251, 113, 133, 0.7);
+      background: linear-gradient(135deg, rgba(136, 19, 55, 0.55), rgba(30, 14, 34, 0.88));
+      color: #ffe4e6;
+    }
+    .cmd-btn.v3-pink:hover:not(:disabled) {
+      border-color: #fda4af;
+      background: linear-gradient(135deg, rgba(190, 24, 93, 0.72), rgba(59, 17, 54, 0.92));
+    }
+  </style>
+</head>
+<body>
+  <div class="term-wrap" id="term-wrap">
+    <!-- 顶部控制栏 -->
+    <div class="term-head">
+      <div class="term-brand" id="brand-toggle" title="点击收起/展开终端">
+        <span style="font-size:16px;" id="hd-crest">⚜️</span>
+        <span class="term-title">神陨妄信之庭 · 神权终端</span>
+        <span class="route-pill" id="hd-route">皇廷朝议线 · 皇廷金卷</span>
+      </div>
+      <div class="head-tools">
+        <select class="style-select" id="style-select" aria-label="切换正文与终端主题风格" title="同步切换正文卷轴与状态栏撞色皮肤">
+          <option value="auto">🎨 主题：跟随开局</option>
+          <option value="皇廷金卷">⚜️ 皇廷金卷 (蓝金圣谕)</option>
+          <option value="熔炉赤卷">🔥 熔炉赤卷 (牛皮赤铁)</option>
+          <option value="灵樱翠卷">🌸 灵樱翠卷 (粉笺翠林)</option>
+          <option value="田园封印">🏮 田园封印 (麦笺朱祠)</option>
+          <option value="黑金圣谕">◈ 黑金圣谕 (白玉玄金)</option>
+          <option value="暗曜星冕">🌙 暗曜星冕 (星砂紫晶)</option>
+          <option value="纯净原生态">🍃 纯净原生态 (无正文美化包裹)</option>
+        </select>
+        <button type="button" class="tool-btn" id="btn-top-chronicle" title="打开帝国圣典编年史、分支读档与长档大总结">📜 圣典/读档</button>
+        <button type="button" class="tool-btn" id="btn-top-reader" title="打开纯享实体书小说阅读模式">📖 阅读器</button>
+        <button type="button" class="tool-btn" id="btn-top-comm" title="打开悬浮母晶神念玉简（跨空私聊与暗夜密报）">🔮 神念玉简</button>
+        <button type="button" class="tool-btn" id="btn-fold">▾ 收起</button>
+      </div>
+    </div>
+
+    <!-- 常驻读数速览条 -->
+    <div class="hud-bar">
+      <span class="hud-item">⏰ <b id="hud-time">-</b></span>
+      <span class="hud-item">📍 <b id="hud-loc">-</b></span>
+      <span class="hud-item">⚡ 神力 <b class="cyan" id="hud-pwr">100%</b></span>
+      <span class="hud-item">🔥 负荷 <b class="pink" id="hud-load">0%</b></span>
+      <span class="hud-item">🪙 <b id="hud-gold">0</b></span>
+      <span class="hud-item">💎 <b id="hud-crys">0</b></span>
+    </div>
+
+    <!-- 展开主体 -->
+    <div class="term-body">
+      <div class="nav-row">
+        <button type="button" class="nav-btn active" data-tab="v-npcs">
+          👥 人物双轨监控 <span class="cnt-pill" id="cnt-npcs">0</span>
+        </button>
+        <button type="button" class="nav-btn" data-tab="v-map">
+          🗺️ 泛大陆星盘地图
+        </button>
+        <button type="button" class="nav-btn" data-tab="v-god">
+          👑 神权与圣物库 <span class="cnt-pill" id="cnt-relics">0</span>
+        </button>
+        <button type="button" class="nav-btn" data-tab="v-world">
+          🌍 四方文明态势
+        </button>
+      </div>
+
+      <!-- 视图 1：角色双轨监控（支持一键切换全知圣眸双栏与圣躯秘录） -->
+      <div class="tab-view active" id="v-npcs">
+        <div class="eye-mode-bar">
+          <div class="eye-mode-seg">
+            <button type="button" class="eye-mbtn active" data-npc-view="cards">📋 经典名录卡</button>
+            <button type="button" class="eye-mbtn is-jade" data-npc-view="eye">☸ 神陨星晷 · 万象鉴录</button>
+          </div>
+          <div class="eye-mode-seg">
+            <button type="button" class="eye-mbtn" id="btn-eye-portraits">🖼️ 27立绘库</button>
+            <button type="button" class="eye-mbtn" id="btn-v3-media-top">📂 V3素材包</button>
+            <button type="button" class="eye-mbtn" id="btn-eye-modal">↗ 星晷大窗</button>
+          </div>
+        </div>
+        <div id="npc-classic-wrap">
+          <div class="filter-bar">
+            <div class="filter-pills">
+              <button type="button" class="f-pill active" data-filter="all">全部记录</button>
+              <button type="button" class="f-pill" data-filter="present">🟢 当前在场</button>
+              <button type="button" class="f-pill" data-filter="done">👑 彻底臣服轨</button>
+              <button type="button" class="f-pill" data-filter="resist">⚔️ 未臣服博弈轨</button>
+            </div>
+            <span style="font-size:11.5px;color:var(--muted);" id="npc-stat-summary">点击人物栏可折叠详情</span>
+          </div>
+          <div class="npc-grid" id="npc-grid"></div>
+        </div>
+        <div id="eye-inline-mount" style="display:none;"></div>
+      </div>
+
+      <!-- 视图 2：泛大陆星盘互动大地图（V3.0 双层无级缩放 + 神香辐射光环 + 28微观子据点 + BG3星骰入口） -->
+      <div class="tab-view" id="v-map">
+        <div class="v3-map-bar" id="v3-map-bar">
+          <div class="v3-relay-pill" id="v3-relay-pill">📡 母晶中继强覆盖 · 皇城神香稳定</div>
+          <div class="v3-zoom-ctrls">
+            <button type="button" class="v3-zbtn active" data-v3-zoom="1">🌐 全域 1.0x</button>
+            <button type="button" class="v3-zbtn" data-v3-zoom="2.2">🏰 城域 2.2x</button>
+            <button type="button" class="v3-zbtn" id="btn-v3-zout" title="缩小星盘视野">－</button>
+            <span style="font-size:11px;color:var(--gold-light);min-width:34px;text-align:center;" id="v3-zoom-readout">1.0x</span>
+            <button type="button" class="v3-zbtn" id="btn-v3-zin" title="放大显影微观据点与人物头像">＋</button>
+            <button type="button" class="v3-zbtn" id="btn-v3-light" title="切换实时昼夜天象光影滤镜（默认跟随世界时段）">🌤️ 实时天象</button>
+            <button type="button" class="v3-zbtn" id="btn-v3-media" title="打开34大图图床链接与本地v3_media总控台">🖼️ 图床/素材台</button>
+          </div>
+        </div>
+        <div class="map-layout" id="map-layout">
+          <div class="map-canvas-box">
+            <svg class="map-svg" viewBox="0 0 1000 563" xmlns="http://www.w3.org/2000/svg" id="continent-svg">
+              <defs>
+                <radialGradient id="impGlow" cx="45%" cy="45%" r="55%">
+                  <stop offset="0%" stop-color="rgba(218,165,32,0.28)" />
+                  <stop offset="100%" stop-color="rgba(218,165,32,0.02)" />
+                </radialGradient>
+                <radialGradient id="eastGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="rgba(56,189,248,0.24)" />
+                  <stop offset="100%" stop-color="rgba(56,189,248,0.02)" />
+                </radialGradient>
+                <radialGradient id="southGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="rgba(244,63,142,0.25)" />
+                  <stop offset="100%" stop-color="rgba(244,63,142,0.02)" />
+                </radialGradient>
+                <pattern id="starGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+                  <path d="M 48 0 L 0 0 0 48" fill="none" stroke="rgba(212,175,55,0.045)" stroke-width="1" />
+                </pattern>
+              </defs>
+
+              <!-- 离线矢量海图兜底层（当外置高清精绘海图加载成功后自动平滑隐退） -->
+              <g class="vec-fallback">
+                <rect x="0" y="0" width="1000" height="563" fill="#0d1124" rx="6" />
+                <rect x="0" y="0" width="1000" height="563" fill="url(#starGrid)" rx="6" />
+                <circle cx="478" cy="148" r="205" fill="none" stroke="rgba(212,175,55,0.12)" stroke-dasharray="4 6" />
+                <circle cx="478" cy="148" r="325" fill="none" stroke="rgba(181,110,255,0.09)" stroke-dasharray="3 5" />
+                <path d="M 135,112 Q 245,42 395,48 Q 560,46 680,108 L 735,88 Q 880,82 955,165 Q 972,275 910,382 Q 795,425 695,405 Q 635,515 505,528 Q 345,518 265,425 Q 165,388 135,288 Q 105,188 135,112 Z"
+                      fill="#19162e" stroke="rgba(212,175,55,0.45)" stroke-width="2" />
+                <ellipse cx="126" cy="352" rx="62" ry="44" fill="#1b1b36" stroke="rgba(52,211,153,0.45)" stroke-width="1.6" />
+                <ellipse cx="468" cy="216" rx="215" ry="138" fill="url(#impGlow)" />
+                <ellipse cx="848" cy="188" rx="125" ry="118" fill="url(#eastGlow)" />
+                <ellipse cx="526" cy="420" rx="165" ry="78" fill="url(#southGlow)" />
+                <path d="M 678,86 L 698,136 L 682,188 L 704,242 L 684,298 L 702,358"
+                      fill="none" stroke="rgba(226,232,240,0.48)" stroke-width="3" stroke-dasharray="6 4" />
+                <text x="395" y="112" fill="rgba(253,230,138,0.24)" font-size="15" font-weight="bold" letter-spacing="4">神授妄星帝国</text>
+                <text x="770" y="118" fill="rgba(125,211,252,0.32)" font-size="14" font-weight="bold" letter-spacing="3">瑶华神州·大瑶圣朝</text>
+                <text x="435" y="516" fill="rgba(251,113,133,0.34)" font-size="14" font-weight="bold" letter-spacing="3">妖灵大树海·魔物娘联邦</text>
+                <text x="48" y="286" fill="rgba(52,211,153,0.36)" font-size="13" font-weight="bold">翡翠潮汐商盟</text>
+              </g>
+
+              <!-- 高清精绘星盘海图底图挂载层（1000x563 1:1 比例零裁切对齐四角星盘） -->
+              <image id="map-bg-image" width="1000" height="563" preserveAspectRatio="xMidYMid slice" style="display:none;" />
+
+              <!-- 柔和流线型魔导星轨与跨海航路弧线 -->
+              <g class="map-routes" stroke="rgba(253,224,71,0.68)" stroke-width="1.8" stroke-dasharray="5 5" fill="none">
+                <path d="M 478,148 Q 412,98 334,76" />
+                <path d="M 478,148 Q 342,152 212,190" />
+                <path d="M 478,148 Q 396,204 342,268" />
+                <path d="M 478,148 Q 542,192 584,248" />
+                <path d="M 478,148 Q 592,138 706,162" />
+                <path d="M 706,162 Q 782,148 856,162" stroke="rgba(125,211,252,0.78)" />
+                <path d="M 584,248 Q 568,332 526,412" stroke="rgba(249,168,212,0.75)" />
+                <path d="M 342,268 Q 228,334 126,352" stroke="rgba(110,231,183,0.75)" />
+              </g>
+
+              <!-- V3.0 母晶神香辐射圈与四方反制力场层 -->
+              <g id="v3-pheromone-layer" style="pointer-events:none;"></g>
+              <!-- V3.3 近期行军巡幸星轨记忆层 & 域外黑雾层 -->
+              <g id="v3-trail-layer" style="pointer-events:none;"></g>
+              <g id="v3-fog-layer" style="pointer-events:none;"></g>
+
+              <!-- 动态可交互地标双环宝石锚点与暗金铭牌层 -->
+              <g id="map-nodes-layer"></g>
+
+              <!-- V3.0 城域微观子据点与27角色实时圆框头像锚点层 -->
+              <g id="v3-subnodes-layer"></g>
+              <g id="v3-avatars-layer"></g>
+              <!-- V3.3 实时昼夜天象光影染色层 -->
+              <g id="v3-lighting-layer" style="pointer-events:none;"></g>
+            </svg>
+            <div style="display:flex;justify-content:space-between;font-size:10.8px;color:var(--muted);padding:3px 4px 1px;">
+              <span>💡 点「🏰 城域 2.2x」或按 Ctrl+滚轮 缩放显影 28 处微观秘境与实时头像</span>
+              <span id="v3-cam-hint">视角：泛大陆总览</span>
+            </div>
+          </div>
+
+          <!-- 窄屏底部快速摘要条 -->
+          <div class="mob-map-bar" id="mob-map-bar">
+            <span>选中：<strong style="color:var(--gold-light);" id="mob-sel-name">帝都·神陨大皇宫</strong></span>
+            <span style="color:var(--cyan);font-size:11.5px;">点地标或此处展开神行 ▸</span>
+          </div>
+
+          <!-- 右侧地标详情与神行面板 -->
+          <div class="map-dossier" id="map-dossier">
+            <div>
+              <div class="dos-banner" id="dos-banner"><img class="dos-banner-img" id="dos-banner-img" referrerpolicy="no-referrer" alt=""><span class="dos-banner-badge" id="dos-light-badge">☀️ 曜金晴昼</span></div>
+              <div class="dos-head-row">
+                <div class="dos-title" id="dos-name">📍 帝都·神陨大皇宫</div>
+                <button type="button" class="dos-close-btn" id="btn-dos-close">✕ 返回地图</button>
+              </div>
+              <div class="dos-meta" id="dos-tags"></div>
+              <div class="v3-sub-chips" id="v3-sub-chips"></div>
+              <div class="dos-desc" id="dos-desc">-</div>
+              <div class="v3-cost-strip" id="v3-cost-strip"></div>
+              <div class="outfit-box" style="margin-top:6px;">
+                <strong>👥 区域人物态势（点击锁定交互对象）：</strong><span id="dos-npcs">暂无</span>
+                <div class="v3-cast-chips" id="v3-cast-chips"></div>
+              </div>
+            </div>
+            <div>
+              <div class="dos-actions">
+                <button type="button" class="cmd-btn" id="btn-map-go">⚡ 真身驾临此处</button>
+                <button type="button" class="cmd-btn" id="btn-map-avatar">👁️ 投射神使分身</button>
+              </div>
+              <div class="v3-erotic-actions">
+                <button type="button" class="cmd-btn" id="btn-v3-scout" style="display:none;border-color:#38bdf8;color:#bae6fd;" title="派遣神念斥候探明此域外秘境黑雾，解锁高清实景与暗线机缘">🔭 神念揭雾探明</button>
+                <button type="button" class="cmd-btn" id="btn-v3-dual" title="在当前秘境与锁定对象温床灵泉双修洗刷负荷">🕯️ 温床双修</button>
+                <button type="button" class="cmd-btn" id="btn-v3-bg3check" title="发起博德之门3式二十面神陨星骰话术/威压检定">🎲 星骰攻心</button>
+                <button type="button" class="cmd-btn v3-pink" id="btn-v3-clash" title="召唤 2.5D 破衣攻心战棋与二十面星骰交锋舞台">⚔️ 2.5D破阵</button>
+              </div>
+              <button type="button" class="cmd-btn" id="btn-map-edit" style="width:100%;margin-top:6px;">✎ 拟定前往此地的自定义神谕</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 视图 3：主角神权与圣物库 -->
+      <div class="tab-view" id="v-god">
+        <div class="box gold" style="margin-bottom:10px;">
+          <div class="box-title"><span>🎯 当前核心神谕目标</span></div>
+          <div style="color:var(--gold-light);font-size:13px;" id="g-quest">-</div>
+        </div>
+
+        <div class="two-col">
+          <div>
+            <div class="box">
+              <div class="box-title"><span>👑 至高神躯与权柄</span></div>
+              <div class="kv-row"><span class="lbl">神祇尊号</span><span class="val" id="g-title">-</span></div>
+              <div class="kv-row"><span class="lbl">当前形态</span><span class="val" style="color:var(--cyan)" id="g-form">-</span></div>
+              <div class="kv-row"><span class="lbl">神躯状态</span><span class="val" id="g-body">-</span></div>
+              <div class="kv-row"><span class="lbl">圣服衣着</span><span class="val" id="g-outfit">-</span></div>
+              <div class="kv-row"><span class="lbl">神国财力</span><span class="val" style="color:var(--gold-light)" id="g-money">-</span></div>
+              <div class="prog" style="margin-top:8px;">
+                <div class="prog-top"><span class="lbl">⚡ 神力充盈度 (出境远征自然损耗)</span><span id="g-pwr-txt">100/100</span></div>
+                <div class="prog-bg"><div class="prog-fill fill-cyan" id="g-pwr-bar" style="width:100%"></div></div>
+              </div>
+              <div class="prog">
+                <div class="prog-top"><span class="lbl">🔥 神权精神负荷 (≥85%强改反噬)</span><span id="g-load-txt">0/100</span></div>
+                <div class="prog-bg"><div class="prog-fill fill-pink" id="g-load-bar" style="width:0%"></div></div>
+              </div>
+              <div style="margin-top:8px;">
+                <div style="font-size:11.5px;color:var(--muted);margin-bottom:4px;">✨ 执掌神权技能：</div>
+                <div class="tags-wrap" id="g-skills"></div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="box gold">
+              <div class="box-title"><span>🏺 随身圣物与道具栏</span><small style="color:var(--muted);font-weight:normal;">点击查看详情</small></div>
+              <div class="tags-wrap" id="relic-tags"></div>
+              <div class="relic-detail" id="relic-detail">
+                <div style="display:flex;align-items:center;gap:10px;margin-bottom:6px;">
+                  <img class="rel-big-ico" id="rel-thumb" alt="" referrerpolicy="no-referrer" style="display:none;">
+                  <div><strong style="color:var(--gold-light)" id="rel-name"></strong>：<span id="rel-desc"></span></div>
+                </div>
+                <button type="button" class="cmd-btn" id="btn-use-relic" style="padding:4px 10px;">✨ 催动/使用此圣物</button>
+              </div>
+              <details style="margin-top:8px;font-size:11.5px;color:var(--muted);">
+                <summary style="cursor:pointer;color:var(--gold-light);user-select:none;">💎 八大神权圣物图鉴速览（已轻量化随卡内嵌）</summary>
+                <div class="relic-codex-grid" id="relic-codex-grid"></div>
+              </details>
+            </div>
+
+            <div class="box">
+              <div class="box-title"><span>⚡ 神权快捷指令台</span></div>
+              <div class="cmd-grid">
+                <button type="button" class="cmd-btn" data-qmode="rewrite">👑 发动常识篡改</button>
+                <button type="button" class="cmd-btn" data-qmode="crest">🔮 赐下圣眷烙印</button>
+                <button type="button" class="cmd-btn" data-qmode="intel">🕊️ 传召四方密奏</button>
+                <button type="button" class="cmd-btn" data-qmode="rest">🛌 樱院灵泉泄压</button>
+              </div>
+              <div class="cmd-input-row" id="qcmd-row">
+                <input type="text" class="cmd-input" id="qcmd-input" aria-label="输入神谕内容">
+                <button type="button" class="cmd-send" id="qcmd-send">降谕</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 视图 4：四方文明态势 -->
+      <div class="tab-view" id="v-world">
+        <div class="two-col" id="world-factions"></div>
+        <div class="box gold" style="margin-top:4px;margin-bottom:0;">
+          <div class="box-title"><span>📜 泛大陆最新动态与危机简报</span></div>
+          <div id="world-news" style="font-size:12.8px;line-height:1.6;">-</div>
+        </div>
+      </div>
+
+      <div class="toast-bar" id="toast-bar" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <script type="module">
+    // ====== 图床 URL 挂载槽（V1.0正式版：精绘泛大陆星盘底图 + 九大地标 16:9 实景横幅，断网自动回退内置矢量层） ======
+    const MAP_BG_URL = 'https://pic.imoe.pw/2026/11/18/9d30a551b2587.png';
+    const SCENE_BANNER_URLS = {
+      '帝都·神陨大皇宫': 'https://pic.imoe.pw/2026/11/18/1f4d7e7072002.png',
+      '帝都·祈育大神殿': 'https://pic.imoe.pw/2026/11/18/857245c23c547.png',
+      '帝都·阿斯托利亚工坊': 'https://pic.imoe.pw/2026/11/18/424ef863d2645.png',
+      '北境·阿兹拉特平原': 'https://pic.imoe.pw/2026/11/18/931add48dc7eb.png',
+      '西境·神恩村': 'https://pic.imoe.pw/2026/11/18/1acce9ee9c22c.png',
+      '东境·万云关要塞': 'https://pic.imoe.pw/2026/11/18/8abba12e4f1b9.png',
+      '东方·大瑶圣朝': 'https://pic.imoe.pw/2026/11/18/8c47d9ae3fbca.png',
+      '南境·妖灵大树海': 'https://pic.imoe.pw/2026/11/18/1579e2315fee5.png',
+      '西海岸·翡翠潮汐港': 'https://pic.imoe.pw/2026/11/18/1f2e4a478d051.png',
+    };
+
+    const VALID_STYLES = ['皇廷金卷', '熔炉赤卷', '灵樱翠卷', '田园封印', '黑金圣谕', '暗曜星冕', '纯净原生态'];
+    const STYLE_CREST_MAP = {
+      皇廷金卷: '⚜️',
+      熔炉赤卷: '🔥',
+      灵樱翠卷: '🌸',
+      田园封印: '🏮',
+      黑金圣谕: '◈',
+      暗曜星冕: '🌙',
+      纯净原生态: '🍃',
+    };
+
+    const BUILTIN_8_RELICS_META = [
+      { key: 'relic_至高神权法杖', name: '至高神权法杖', way: '至高神本命权器 · 破甲威压' },
+      { key: 'relic_便携谐振拘束锚', name: '便携谐振拘束锚', way: '零号试作室双修锻造 · 铺神香获优势' },
+      { key: 'relic_锁灵黄铜项圈', name: '锁灵黄铜项圈', way: '魔导产线批量精铸 · 定身增欲' },
+      { key: 'relic_神恩融雪丹', name: '神恩融雪丹', way: '神造樱院/丹霞鼎庐凝练 · 冻结燃魂' },
+      { key: 'relic_秘银缚灵蛛丝', name: '秘银缚灵蛛丝', way: '千丝织命坊采集 · 远距拽缚破甲' },
+      { key: 'relic_催情圣香炉', name: '催情圣香炉', way: '祈育神殿秘传圣器 · 全场催情浸润' },
+      { key: 'relic_退魔破障匣', name: '退魔破障匣', way: '金麦酒窖/黑礁船坞截获 · 驱散异域护阵' },
+      { key: 'relic_古星髓核心', name: '古星髓核心', way: '北境坠星裂隙净灭提纯 · 大幅回神力' },
+    ];
+
+    let v3LightOverride = 'auto';
+    const LIGHT_MODES = ['auto', 'dawn', 'day', 'dusk', 'night'];
+    const LIGHT_PRESETS = {
+      dawn: { label: '🌅 晨曦玫瑰金', svgFill: 'rgba(251, 146, 60, 0.13)', imgFilter: 'sepia(0.14) saturate(1.12) brightness(1.03)' },
+      day: { label: '☀️ 曜金晴昼', svgFill: 'rgba(254, 240, 138, 0.03)', imgFilter: 'none' },
+      dusk: { label: '🌇 落日绯琥珀', svgFill: 'rgba(234, 88, 12, 0.19)', imgFilter: 'sepia(0.24) hue-rotate(-8deg) saturate(1.22) brightness(0.95)' },
+      night: { label: '🌙 极夜蓝月烛火', svgFill: 'rgba(23, 37, 84, 0.32)', imgFilter: 'brightness(0.8) contrast(1.08) saturate(1.08) hue-rotate(10deg)' },
+    };
+
+    function resolveTimeLightKey(periodStr) {
+      if (v3LightOverride !== 'auto' && LIGHT_PRESETS[v3LightOverride]) return v3LightOverride;
+      const p = String(periodStr || '');
+      if (/黎明|破晓|清晨|拂晓|寅|卯/.test(p)) return 'dawn';
+      if (/黄昏|傍晚|暮|夕|酉|戌初/.test(p)) return 'dusk';
+      if (/夜|子|丑|亥|更/.test(p)) return 'night';
+      return 'day';
+    }
+
+    function getHostChatKey() {
+      try {
+        const cid = window.parent?.SillyTavern?.getContext?.()?.chatId;
+        if (cid) return String(cid);
+      } catch (e) {}
+      return 'default';
+    }
+
+    function loadUnveiledSubs() {
+      try {
+        const raw = localStorage.getItem('ag_v33_unveiled::' + getHostChatKey());
+        const arr = raw ? JSON.parse(raw) : [];
+        return new Set(Array.isArray(arr) ? arr : []);
+      } catch (e) {
+        return new Set();
+      }
+    }
+
+    function markSubUnveiled(subId) {
+      if (!subId) return;
+      const set = loadUnveiledSubs();
+      set.add(subId);
+      try {
+        localStorage.setItem('ag_v33_unveiled::' + getHostChatKey(), JSON.stringify(Array.from(set)));
+      } catch (e) {}
+    }
+
+    function updateAndLoadTravelTrail(curRegionId) {
+      const key = 'ag_v33_trail::' + getHostChatKey();
+      let arr = [];
+      try {
+        const raw = localStorage.getItem(key);
+        arr = raw ? JSON.parse(raw) : [];
+        if (!Array.isArray(arr)) arr = [];
+      } catch (e) { arr = []; }
+      if (curRegionId && curRegionId !== '远征未知异域' && arr[arr.length - 1] !== curRegionId) {
+        arr.push(curRegionId);
+        if (arr.length > 6) arr = arr.slice(-6);
+        try { localStorage.setItem(key, JSON.stringify(arr)); } catch (e) {}
+      }
+      return arr;
+    }
+
+    function isOuterSubVeiled(subObj, stat, effectivePlayerNodeId, unveiledSet) {
+      if (!subObj) return false;
+      const isOuter = ['东方·大瑶圣朝', '南境·妖灵大树海', '西海岸·翡翠潮汐港'].includes(subObj.region) || subObj.id === 'sub_坠星裂隙';
+      if (!isOuter) return false;
+      if (unveiledSet.has(subObj.id)) return false;
+      const curSubTxt = String(getVal(stat, '世界.具体位置', ''));
+      if (effectivePlayerNodeId === subObj.region && (!curSubTxt || curSubTxt.includes(subObj.name.slice(0, 2)))) return false;
+      const fronts = getVal(stat, '四方战线', {});
+      if (subObj.region === '东方·大瑶圣朝' && Number(getVal(fronts, '东州破阵.当前阶段', 1)) >= 2) return false;
+      if (subObj.region === '南境·妖灵大树海' && Number(getVal(fronts, '南境噬神.当前阶段', 1)) >= 2) return false;
+      if (subObj.region === '西海岸·翡翠潮汐港' && Number(getVal(fronts, '西海断航.当前阶段', 1)) >= 2) return false;
+      const leadNpc = subObj.lead ? getVal(stat, ['NPC状态', subObj.lead], null) : null;
+      if (leadNpc && (leadNpc.在场状态 === '在场' || leadNpc.是否彻底臣服 === '是' || Number(leadNpc.堕落值 || 0) >= 25)) return false;
+      return true;
+    }
+
+    const MAP_REGIONS = [
+      {
+        id: '帝都·神陨大皇宫',
+        short: '神陨皇宫',
+        x: 478, y: 148, lblPos: 'below', color: '#fde047',
+        faction: '神授妄星帝国 · 母晶中枢',
+        hazard: '⚖️ 教工预算暗斗 · 灰烬余火渗透',
+        desc: '帝国权力核心与地底「神陨母晶」所在，真身坐镇于此可自动回补神力；但若真身离京超3轮，皇城神香失压易诱发内政摩擦与反抗网破坏。',
+        defaultCast: ['阿斯特蕾亚', '赛拉菲娜', '卡蜜拉', '斯凯']
+      },
+      {
+        id: '帝都·祈育大神殿',
+        short: '祈育神殿',
+        x: 584, y: 248, lblPos: 'below', color: '#f9a8d4',
+        faction: '神授妄星帝国 · 中央教会',
+        hazard: '🌸 樱院灵泉双倍泄压 · 前殿易混暗探',
+        desc: '帝国宗教心脏，前殿万民公开朝拜，后山至高禁区【神造樱院】灵樱暖泉可高效洗刷神权负荷，由最高精灵圣女伊芙琳执掌。',
+        defaultCast: ['伊芙琳']
+      },
+      {
+        id: '帝都·阿斯托利亚工坊',
+        short: '魔导工坊',
+        x: 342, y: 268, lblPos: 'below', color: '#c084fc',
+        faction: '神授妄星帝国 · 财阀重工',
+        hazard: '⚙️ 蒸汽祈祷舱争端 · 谐振件防泄密',
+        desc: '垄断魔法机车与锁灵黄铜项圈的核心产线，白狐女爵莉莉娅正力推全自动祈祷舱扩产，与传统教会围绕圣晶配额针锋相对。',
+        defaultCast: ['莉莉娅']
+      },
+      {
+        id: '北境·阿兹拉特平原',
+        short: '阿兹拉特焦土',
+        x: 334, y: 76, lblPos: 'below', color: '#fb7185',
+        faction: '帝国远征前线 · 坠星禁地',
+        hazard: '💀 古星骸100%免疫神香与洗脑',
+        desc: '熔炉军团踏平的极北焦土，浮空祭坛下「坠星裂隙」涌出的古纪元死物完全免疫催情神香与常识篡改，唯靠重炮与毁灭神威硬仗镇压。',
+        defaultCast: ['伊格尼丝']
+      },
+      {
+        id: '西境·神恩村',
+        short: '神恩村',
+        x: 212, y: 190, lblPos: 'below', color: '#fcd34d',
+        faction: '神授妄星帝国 · 边陲麦谷',
+        hazard: '🏮 老旧单塔薄弱 · 走私车队夹层隐患',
+        desc: '金色麦浪与金麦皇家酒庄环抱的边陲富庶之地，女庄主塞西莉亚与圣礼修道院赫拉、莉莉安、克拉拉云集于此；地窖西海商队橡木桶暗藏破障弹流入风险。',
+        defaultCast: ['塞西莉亚', '赫拉', '莉莉安', '克拉拉']
+      },
+      {
+        id: '东境·万云关要塞',
+        short: '万云关要塞',
+        x: 706, y: 162, lblPos: 'above', color: '#f87171',
+        faction: '东西天险分界 · 军事泥潭',
+        hazard: '⚔️ 锁龙剑阵对轰 · 除邪暗剑夜袭劫营',
+        desc: '十二座力场塔日夜燃烧巨量圣晶抵御关东剑气，内设转化战俘的【圣恩感化营】；镇关剑首沈清霜与少将顾红袖正陈兵关外伺机劫营。',
+        defaultCast: ['沈清霜', '顾红袖']
+      },
+      {
+        id: '东方·大瑶圣朝',
+        short: '瑶华神州',
+        x: 856, y: 162, lblPos: 'below', color: '#38bdf8',
+        faction: '大瑶圣朝 · 绝对敌对（无中继塔）',
+        hazard: '🛡️ 识海燃魂禁制 · 真身滞留掉神力',
+        desc: '白玉京圣女殿、净世剑阁与钦天监三枢共治。高阶女修刻有「宁玉碎·燃魂禁制」（未破防强改将反弹负荷并假死冰封），须借元阴秘辛与药考把柄攻心破局。',
+        defaultCast: ['洛璃月', '云知微', '沈清霜', '顾红袖']
+      },
+      {
+        id: '南境·妖灵大树海',
+        short: '妖灵大树海',
+        x: 526, y: 412, lblPos: 'below', color: '#f472b6',
+        faction: '魔物娘联邦 · 危险盟友（无中继塔）',
+        hazard: '🌺 免疫机械洗脑 · 万花逆向榨精阵',
+        desc: '世界树魔网排斥一切常识洗脑，高阶魔物娘具备「逆向汲精」天赋——分身轻敌赴绯月宴若检定落败，反会被榨干神力拿去喂养母树。',
+        defaultCast: ['摩拉格丝', '莎赫拉', '维尔薇特', '蜜丝缇', '芙萝拉', '莉莉丝']
+      },
+      {
+        id: '西海岸·翡翠潮汐港',
+        short: '翡翠潮汐港',
+        x: 126, y: 352, lblPos: 'below', color: '#34d399',
+        faction: '海洋商贸联盟 · 武装中立',
+        hazard: '⚓ 违约动武触发七海断航与资敌制裁',
+        desc: '七海议会与「快乐商栈」总舵。港内严禁强抢，违者触发联合断航令切断帝国海贸并武装东州；宜在黑潮暗拍会以金融对赌与圣晶技术收服群芳。',
+        defaultCast: ['瓦伦蒂娜', '温莎', '秦晚舟', '诺拉', '塞壬', '苏砚雪']
+      }
+    ];
+
+    const EXPEDITION_ID = '__expedition__';
+
+    let currentFilter = 'all';
+    let selectedMapId = '帝都·神陨大皇宫';
+    let selectedRelicKey = '';
+    let qcmdPrefix = '';
+    let latestStat = {};
+    let toastTimer = null;
+    const foldedNpcs = new Set();
+
+    const byId = (id) => document.getElementById(id);
+    const setTxt = (id, val) => { const el = byId(id); if (el) el.textContent = String(val ?? ''); };
+    const setHtml = (id, val) => { const el = byId(id); if (el) el.innerHTML = String(val ?? ''); };
+
+    function getVal(obj, path, fallback) {
+      if (!obj || typeof obj !== 'object') return fallback;
+      const parts = Array.isArray(path) ? path : String(path).split('.');
+      let cur = obj;
+      for (const k of parts) {
+        if (cur == null || typeof cur !== 'object' || !(k in cur)) return fallback;
+        cur = cur[k];
+      }
+      return cur === undefined ? fallback : cur;
+    }
+
+    function cloneJson(obj) {
+      try { return JSON.parse(JSON.stringify(obj ?? {})); } catch (e) { return {}; }
+    }
+
+    // ======================================================================
+    // V2.0 升级层（桌面/手机共用）：开场白象征装饰 · 四段衣着 · 表里心声 · 四方战线三幕勋章 · 凡尘问心梦
+    // 装饰全部为本地矢量与 CSS，不请求任何外部资源；动态数据一律经 esc() 转义后再拼接
+    // ======================================================================
+    const V2_EMBLEM_WRAP = (inner) => `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${inner}</svg>`;
+
+    const V2_ROUTES = {
+      // 群龙失首·皇廷朝议线：黄铜齿轮环 + 帝王冠冕
+      court: {
+        emblem: V2_EMBLEM_WRAP('<circle cx="24" cy="24" r="18.5" stroke-width="3.4" stroke-dasharray="2.6 3.2"/><circle cx="24" cy="24" r="13.5"/><path d="M15 29.5 L16.8 18.5 L20.8 23.5 L24 15.5 L27.2 23.5 L31.2 18.5 L33 29.5 Z" fill="currentColor" fill-opacity="0.22"/><path d="M15 32 H33"/><circle cx="24" cy="15.5" r="1.3" fill="currentColor"/><circle cx="16.8" cy="18.5" r="1.1" fill="currentColor"/><circle cx="31.2" cy="18.5" r="1.1" fill="currentColor"/>'),
+        band: "<svg xmlns='http://www.w3.org/2000/svg' width='28' height='12'><path d='M0 6h8M20 6h8' stroke='black' stroke-width='1'/><circle cx='14' cy='6' r='3.6' fill='none' stroke='black' stroke-width='1.6' stroke-dasharray='1.5 1.3'/><circle cx='14' cy='6' r='1.2'/></svg>",
+        motif: () => '<i class="v2-gear"></i>',
+      },
+      // 神祭焦土·熔炉复命线：交叉战刃 + 祭坛烈焰 + 雷暴
+      forge: {
+        emblem: V2_EMBLEM_WRAP('<path d="M13 35 L33 13 M35 35 L15 13"/><path d="M15.5 28.5 L19.5 32.5 M32.5 28.5 L28.5 32.5"/><circle cx="12" cy="36" r="1.4" fill="currentColor"/><circle cx="36" cy="36" r="1.4" fill="currentColor"/><path d="M24 36 C18.5 32 20 26 24 20.5 C24 25 27.5 25.5 27 29 C28.8 28 29.4 26 29 24 C32 28.5 30.5 34.5 24 36 Z" fill="currentColor" fill-opacity="0.3"/><path d="M25 6 L22 12 H26 L23.5 17"/>'),
+        band: "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='12'><path d='M0 9 L4 4 L7 7 L12 2 L17 7 L20 4 L24 9' fill='none' stroke='black' stroke-width='1.3' stroke-linejoin='round'/></svg>",
+        motif: () => v2Particles('v2-ember', 7, 3, false),
+      },
+      // 神造樱院·静光午后线：五瓣灵樱
+      sakura: {
+        emblem: V2_EMBLEM_WRAP([0, 72, 144, 216, 288].map((a) => `<path transform="rotate(${a} 24 24)" d="M24 23 C19.8 18 19.8 11.6 22.6 9.2 L24 11 L25.4 9.2 C28.2 11.6 28.2 18 24 23 Z" fill="currentColor" fill-opacity="0.2"/>`).join('') + '<circle cx="24" cy="24" r="2.4" fill="currentColor"/><circle cx="24" cy="24" r="19.5" stroke-width="0.9" stroke-dasharray="1 3"/>'),
+        band: "<svg xmlns='http://www.w3.org/2000/svg' width='30' height='12'><path d='M0 6 Q7.5 1.5 15 6 T30 6' fill='none' stroke='black' stroke-width='0.9'/><g transform='translate(15 6)'><circle r='1.5' cy='-2.3'/><circle r='1.5' cx='2.2' cy='-0.7'/><circle r='1.5' cx='1.35' cy='1.9'/><circle r='1.5' cx='-1.35' cy='1.9'/><circle r='1.5' cx='-2.2' cy='-0.7'/></g></svg>",
+        motif: () => v2Particles('v2-petal', 6, 5, false),
+      },
+      // 金麦之月·酒庄圣礼夜宴线：金麦之月 + 麦穗 + 葡萄
+      wheat: {
+        emblem: V2_EMBLEM_WRAP('<path d="M31 7.5 A13 13 0 1 0 40.5 27 A10 10 0 1 1 31 7.5 Z" fill="currentColor" fill-opacity="0.22"/><path d="M15 41 L23 15"/>' + [[22.4, 17], [21.2, 21], [20, 25], [18.8, 29]].map(([x, y]) => `<ellipse cx="${x - 2.6}" cy="${y}" rx="2.6" ry="1.2" transform="rotate(-40 ${x - 2.6} ${y})" fill="currentColor" fill-opacity="0.35"/><ellipse cx="${x + 2.2}" cy="${y - 1}" rx="2.6" ry="1.2" transform="rotate(-75 ${x + 2.2} ${y - 1})" fill="currentColor" fill-opacity="0.35"/>`).join('') + '<circle cx="31" cy="35" r="2"/><circle cx="35" cy="35" r="2"/><circle cx="33" cy="38.6" r="2"/>'),
+        band: "<svg xmlns='http://www.w3.org/2000/svg' width='24' height='12'><path d='M0 6h24' stroke='black' stroke-width='0.7'/><ellipse cx='5' cy='3.7' rx='2.4' ry='1.15' transform='rotate(-32 5 3.7)'/><ellipse cx='5' cy='8.3' rx='2.4' ry='1.15' transform='rotate(32 5 8.3)'/><ellipse cx='11' cy='3.7' rx='2.4' ry='1.15' transform='rotate(-32 11 3.7)'/><ellipse cx='11' cy='8.3' rx='2.4' ry='1.15' transform='rotate(32 11 8.3)'/><ellipse cx='16.6' cy='6' rx='2.2' ry='1.1'/><circle cx='21.5' cy='6' r='0.8'/></svg>",
+        motif: () => v2Particles('v2-mote', 6, 7, true),
+      },
+      // 万云关急报·大陆战略线：星盘罗经 + 四方方位
+      strategy: {
+        emblem: V2_EMBLEM_WRAP('<circle cx="24" cy="24" r="17"/><circle cx="24" cy="24" r="12" stroke-width="1" stroke-dasharray="1 2.6"/><path d="M24 6.5 L26.6 21.4 L41.5 24 L26.6 26.6 L24 41.5 L21.4 26.6 L6.5 24 L21.4 21.4 Z" fill="currentColor" fill-opacity="0.2"/><path d="M24 24 L30 18 M24 24 L18 30 M24 24 L30 30 M24 24 L18 18" stroke-width="1"/><circle cx="24" cy="24" r="1.8" fill="currentColor"/>'),
+        band: "<svg xmlns='http://www.w3.org/2000/svg' width='16' height='12'><path d='M0 10 H10 V2 H3 V7 H7' fill='none' stroke='black' stroke-width='1.3'/><path d='M10 10 H16' stroke='black' stroke-width='1.3'/></svg>",
+        motif: () => '<i class="v2-compass"></i>',
+      },
+      // 自由神降·星陆沙盒线：星冠 + 交错星轨
+      stars: {
+        emblem: V2_EMBLEM_WRAP('<ellipse cx="24" cy="24" rx="19" ry="7" transform="rotate(-22 24 24)" stroke-width="1.1"/><ellipse cx="24" cy="24" rx="19" ry="7" transform="rotate(32 24 24)" stroke-width="1.1"/><path d="M24 13 L26.6 20.4 L34.5 20.6 L28.2 25.4 L30.5 33 L24 28.5 L17.5 33 L19.8 25.4 L13.5 20.6 L21.4 20.4 Z" fill="currentColor" fill-opacity="0.3"/><circle cx="8" cy="30" r="1.4" fill="currentColor"/><circle cx="40" cy="13" r="1.2" fill="currentColor"/>'),
+        band: "<svg xmlns='http://www.w3.org/2000/svg' width='26' height='12'><path d='M13 1 L14.2 4.8 L18 6 L14.2 7.2 L13 11 L11.8 7.2 L8 6 L11.8 4.8Z'/><circle cx='3' cy='6' r='0.9'/><circle cx='23' cy='6' r='0.9'/></svg>",
+        motif: () => v2Particles('v2-star', 9, 11, true),
+      },
+      // 零号试作室·白狐校准线：齿轮表盘中的白狐
+      fox: {
+        emblem: V2_EMBLEM_WRAP('<circle cx="24" cy="24" r="18.5" stroke-width="3.2" stroke-dasharray="2.4 3"/><circle cx="24" cy="24" r="13.5"/><path d="M17 19 L19.3 12.5 L22.6 17.2 H25.4 L28.7 12.5 L31 19 C31.6 24.5 28.5 29.5 24 31 C19.5 29.5 16.4 24.5 17 19 Z" fill="currentColor" fill-opacity="0.22"/><circle cx="21.3" cy="22" r="0.9" fill="currentColor"/><circle cx="26.7" cy="22" r="0.9" fill="currentColor"/><path d="M24 26.5 V28 M24 8.5 V10.5 M24 37.5 V39.5 M8.5 24 H10.5 M37.5 24 H39.5"/>'),
+        band: "<svg xmlns='http://www.w3.org/2000/svg' width='20' height='12'><path d='M0 1v10M5 4v4M10 2.5v7M15 4v4' stroke='black' stroke-width='1.1'/></svg>",
+        motif: () => '<i class="v2-gear"></i><i class="v2-gear sm"></i>',
+      },
+    };
+
+    const V2_ROUTE_RULES = [
+      ['fox', /零号|白狐|试作室/],
+      ['court', /皇廷朝议|群龙失首/],
+      ['forge', /熔炉|神祭焦土/],
+      ['sakura', /樱院|静光/],
+      ['wheat', /金麦|酒庄/],
+      ['strategy', /万云关急报|大陆战略/],
+      ['stars', /星陆|沙盒|自由神降/],
+    ];
+    // 四方密折等非固定路线：按其开局绑定的古卷风格挑选象征
+    const V2_STYLE_ROUTE = { 皇廷金卷: 'court', 熔炉赤卷: 'forge', 灵樱翠卷: 'sakura', 田园封印: 'wheat', 黑金圣谕: 'strategy', 暗曜星冕: 'stars' };
+
+    const V2_FRONTS = [
+      { key: '帝国内政', icon: '⚙️', color: '#eab308' },
+      { key: '东州破阵', icon: '🗡️', color: '#7dd3fc' },
+      { key: '南境噬神', icon: '🌺', color: '#f472b6' },
+      { key: '西海断航', icon: '⚓', color: '#34d399' },
+    ];
+    const V2_FRONT_LABELS = {
+      帝国内政: { 1: '第一幕·教工争端与灰烬暗影', 2: '第二幕·圣晶税改与内鬼肃清', 3: '第三幕·万炉同辉·神国永固' },
+      东州破阵: { 1: '第一幕·万云剑封与感化暗棋', 2: '第二幕·锁龙裂隙与白玉京暗流', 3: '第三幕·剑阁俯首·瑶华归心' },
+      南境噬神: { 1: '第一幕·绯月请柬与逆汲杀阵', 2: '第二幕·四族博弈与母树共鸣', 3: '第三幕·万花献蜜·树海臣服' },
+      西海断航: { 1: '第一幕·黑潮暗拍与金融对赌', 2: '第二幕·七海解封与船坞易主', 3: '第三幕·潮汐归附·黄金航路' },
+    };
+    const V2_REGION_FRONT = {
+      '帝都·神陨大皇宫': '帝国内政',
+      '帝都·祈育大神殿': '帝国内政',
+      '帝都·阿斯托利亚工坊': '帝国内政',
+      '西境·神恩村': '帝国内政',
+      '东境·万云关要塞': '东州破阵',
+      '东方·大瑶圣朝': '东州破阵',
+      '南境·妖灵大树海': '南境噬神',
+      '西海岸·翡翠潮汐港': '西海断航',
+    };
+    const V2_ACT_NUM = ['壹', '贰', '叁'];
+
+    function v2Particles(cls, n, seed, withTop) {
+      let html = '';
+      for (let i = 0; i < n; i++) {
+        const left = (i * 37 + seed * 13) % 100;
+        const top = (i * 53 + seed * 7) % 90;
+        const delay = ((i * 1.7 + seed * 0.3) % 8).toFixed(1);
+        html += `<i class="${cls}" style="left:${left}%;${withTop ? `top:${top}%;` : ''}animation-delay:-${delay}s"></i>`;
+      }
+      return html;
+    }
+
+    function v2EnsureDom() {
+      const wrap = byId('term-wrap');
+      if (!wrap) return;
+      const head = wrap.querySelector('.term-head, .mob-head');
+      const body = wrap.querySelector('.term-body, .mob-body');
+      const mk = (tag, id, cls) => {
+        const el = document.createElement(tag);
+        if (id) el.id = id;
+        if (cls) el.className = cls;
+        return el;
+      };
+      const crest = byId('hd-crest');
+      if (crest && !byId('v2-emblem')) {
+        const em = mk('span', 'v2-emblem', 'v2-emblem');
+        em.setAttribute('aria-hidden', 'true');
+        crest.parentNode.insertBefore(em, crest);
+      }
+      if (head && !byId('v2-motif')) {
+        const motif = mk('div', 'v2-motif', 'v2-motif');
+        motif.setAttribute('aria-hidden', 'true');
+        head.insertBefore(motif, head.firstChild);
+      }
+      if (head && !byId('v2-band')) {
+        const band = mk('div', 'v2-band', 'v2-band');
+        band.setAttribute('aria-hidden', 'true');
+        const dream = mk('div', 'v2-dream', 'v2-dream');
+        dream.setAttribute('role', 'status');
+        dream.hidden = true;
+        head.after(band, dream);
+      }
+      if (body && !byId('v2-watermark')) {
+        const wm = mk('div', 'v2-watermark', 'v2-watermark');
+        wm.setAttribute('aria-hidden', 'true');
+        body.insertBefore(wm, body.firstChild);
+        const foot = mk('div', 'v2-foot', 'v2-foot');
+        foot.setAttribute('aria-hidden', 'true');
+        body.appendChild(foot);
+      }
+      const factions = byId('world-factions');
+      if (factions && !byId('v2-fronts')) factions.before(mk('div', 'v2-fronts', 'v2-fronts'));
+      const desc = byId('dos-desc');
+      if (desc && !byId('v2-dos-front')) desc.after(mk('div', 'v2-dos-front', 'v2-dos-front'));
+      const grid = document.querySelector('.cmd-grid');
+      if (grid && !byId('v2-dream-btn')) {
+        const btn = mk('button', 'v2-dream-btn', 'cmd-btn v2-dream-btn');
+        btn.type = 'button';
+        btn.setAttribute('data-qmode', 'dream');
+        btn.textContent = '🌙 开启太清问心幻梦';
+        grid.appendChild(btn);
+      }
+    }
+
+    function v2ResolveRoute(stat, theme) {
+      const name = String(getVal(stat, '开局.路线名称', '') || '');
+      for (const [key, re] of V2_ROUTE_RULES) {
+        if (re.test(name)) return key;
+      }
+      const ownStyle = getVal(stat, '开局.界面风格', '');
+      return V2_STYLE_ROUTE[ownStyle] || V2_STYLE_ROUTE[theme] || 'court';
+    }
+
+    function v2ApplyRoute(stat, theme) {
+      const wrap = byId('term-wrap');
+      if (!wrap) return;
+      const key = v2ResolveRoute(stat, theme);
+      if (wrap.getAttribute('data-route') === key) return;
+      const route = V2_ROUTES[key];
+      wrap.setAttribute('data-route', key);
+      wrap.style.setProperty('--v2-band', `url("data:image/svg+xml,${encodeURIComponent(route.band)}")`);
+      const em = byId('v2-emblem');
+      if (em) em.innerHTML = route.emblem;
+      const wm = byId('v2-watermark');
+      if (wm) wm.innerHTML = route.emblem;
+      const motif = byId('v2-motif');
+      if (motif) {
+        motif.setAttribute('data-m', key);
+        motif.innerHTML = route.motif();
+      }
+    }
+
+    // 四段式衣着：外装：…｜内衬：…｜配饰：…｜状态：…；单句旧存档平滑回退
+    function v2OutfitHtml(raw) {
+      const s = String(raw ?? '').trim();
+      if (!s) return '<div class="outfit-box"><strong>👗 衣着：</strong>常服</div>';
+      const parts = s.split(/[｜|]/).map((x) => x.trim()).filter(Boolean);
+      if (parts.length < 2) return `<div class="outfit-box"><strong>👗 衣着：</strong>${esc(s)}</div>`;
+      const rows = [];
+      let state = '';
+      for (const p of parts) {
+        const m = p.match(/^([^：:]{1,6})[：:]\s*([\s\S]*)$/);
+        const label = m ? m[1].trim() : '';
+        const val = m ? m[2].trim() : p;
+        if (label === '状态') {
+          state = val;
+          continue;
+        }
+        rows.push({ label: label || '衣着', val });
+      }
+      const rowHtml = rows
+        .map((r) => `<div class="v2-outfit-row" data-part="${esc(r.label)}"><span class="v2-ol">${esc(r.label)}</span><span class="v2-ov">${esc(r.val || '—')}</span></div>`)
+        .join('');
+      const stateHtml = state ? `<div class="v2-outfit-state"><span class="v2-ol">状态</span><span class="v2-ov">${esc(state)}</span></div>` : '';
+      return `<div class="v2-outfit">${rowHtml}${stateHtml}</div>`;
+    }
+
+    function v2ThoughtHtml(raw) {
+      const s = String(raw ?? '').trim().replace(/^[「“"]+|[」”"]+$/g, '');
+      return `<div class="v2-thought"><span class="v2-thought-lbl">心声</span><p>${esc(s || '……')}</p></div>`;
+    }
+
+    function v2FrontInfo(fronts, key) {
+      const raw = fronts && typeof fronts === 'object' ? fronts[key] : null;
+      const n = Number(raw && raw.当前阶段);
+      const stage = Number.isFinite(n) ? Math.max(1, Math.min(3, Math.round(n))) : 1;
+      const name = String((raw && raw.阶段名称) || V2_FRONT_LABELS[key][stage] || '');
+      return { stage, name };
+    }
+
+    function v2ActsHtml(stage) {
+      let html = '<span class="v2-acts" aria-hidden="true">';
+      for (let i = 1; i <= 3; i++) {
+        const cls = i < stage ? 'done' : i === stage ? (stage === 3 ? 'done cur' : 'cur') : '';
+        html += `<span class="v2-act ${cls}">${V2_ACT_NUM[i - 1]}</span>`;
+        if (i < 3) html += `<i class="v2-link ${i < stage ? 'done' : ''}"></i>`;
+      }
+      return `${html}</span>`;
+    }
+
+    function v2IsFocusFront(focus, key) {
+      const f = String(focus || '');
+      return Boolean(f) && (f.includes(key) || f.startsWith(key.slice(0, 2)));
+    }
+
+    function v2RenderFronts(stat) {
+      const box = byId('v2-fronts');
+      if (!box) return;
+      const fronts = getVal(stat, '四方战线', null);
+      if (!fronts || typeof fronts !== 'object') {
+        box.innerHTML = '<div class="v2-sec-title">四方战线 · 三幕进度</div><div class="empty-box">战线进度将在下一次变量同步后显示</div>';
+        return;
+      }
+      const cards = V2_FRONTS.map((f) => {
+        const info = v2FrontInfo(fronts, f.key);
+        const focus = v2IsFocusFront(fronts.当前焦点战线, f.key);
+        const label = `${f.key}：第${info.stage}幕（共3幕）${info.name}${focus ? '，当前焦点战线' : ''}`;
+        return `<div class="v2-front ${focus ? 'is-focus' : ''}" style="--fc:${f.color}" role="group" aria-label="${esc(label)}">
+            <div class="v2-front-head"><span class="v2-front-icon" aria-hidden="true">${f.icon}</span><span>${esc(f.key)}</span>${focus ? '<span class="v2-focus-tag">焦点</span>' : ''}</div>
+            ${v2ActsHtml(info.stage)}
+            <div class="v2-front-stage">${esc(info.name)}</div>
+          </div>`;
+      }).join('');
+      const ms = Array.isArray(fronts.已达成里程碑) ? fronts.已达成里程碑.map((s) => String(s ?? '').trim()).filter(Boolean) : [];
+      const prev = box.querySelector('details.v2-milestones');
+      const open = prev ? prev.open : true;
+      const list = ms.length
+        ? `<ol>${ms.slice().reverse().map((s) => `<li>${esc(s)}</li>`).join('')}</ol>`
+        : '<div class="v2-ms-empty">尚无里程碑，推进任一战线的关键事件后会记录在此</div>';
+      box.innerHTML = `<div class="v2-sec-title">四方战线 · 三幕进度</div><div class="v2-front-grid">${cards}</div><details class="v2-milestones"${open ? ' open' : ''}><summary>📜 已达成里程碑 · ${ms.length}</summary>${list}</details>`;
+    }
+
+    function v2RenderDossierFront(stat, regionId) {
+      const el = byId('v2-dos-front');
+      if (!el) return;
+      const key = V2_REGION_FRONT[regionId];
+      const fronts = getVal(stat, '四方战线', null);
+      if (!key || !fronts || typeof fronts !== 'object') {
+        el.innerHTML = '';
+        return;
+      }
+      const f = V2_FRONTS.find((x) => x.key === key);
+      const info = v2FrontInfo(fronts, key);
+      el.style.setProperty('--fc', f.color);
+      el.innerHTML = `<span>${f.icon} 关联战线 <b>${esc(key)}</b></span>${v2ActsHtml(info.stage)}<span>${esc(info.name)}</span>`;
+    }
+
+    function v2RenderDream(stat) {
+      const el = byId('v2-dream');
+      const btn = byId('v2-dream-btn');
+      const d = getVal(stat, '问心幻梦', null);
+      const active = Boolean(d && typeof d === 'object' && String(d.激活中 ?? '').trim() === '是');
+      if (btn) {
+        btn.disabled = active;
+        btn.textContent = active ? '🌙 问心幻梦进行中' : '🌙 开启太清问心幻梦';
+      }
+      if (!el) return;
+      if (!active) {
+        el.hidden = true;
+        el.innerHTML = '';
+        return;
+      }
+      const n = Number(d.当前幕次);
+      const act = Number.isFinite(n) ? Math.max(1, Math.min(4, Math.round(n))) : 1;
+      const heroine = String(d.入梦女主 ?? '').trim() || '未知';
+      const brief = String(d.幻梦设定简述 ?? '').trim();
+      const pips = [1, 2, 3, 4].map((i) => `<i class="${i <= act ? 'on' : ''}"></i>`).join('');
+      el.innerHTML = `<span class="v2-dream-moon" aria-hidden="true"></span><div class="v2-dream-main"><div class="v2-dream-title">凡尘问心梦 · 第 ${act}/4 幕</div><div class="v2-dream-sub">入梦 ${esc(heroine)}${brief ? ` · ${esc(brief)}` : ''}</div></div><div class="v2-dream-acts" aria-hidden="true">${pips}</div>`;
+      el.hidden = false;
+    }
+
+    function v2OpenDreamComposer() {
+      const inp = byId('qcmd-input');
+      const row = byId('qcmd-row');
+      qcmdPrefix = '催动【太清问心镜】开启凡尘问心幻梦，入梦女主与轮回设定：';
+      if (inp) inp.placeholder = '输入入梦女主与凡尘轮回设定';
+      if (row) row.style.display = 'flex';
+      if (typeof syncOuterFrameHeight === 'function') syncOuterFrameHeight();
+      if (inp) inp.focus();
+    }
+
+    v2EnsureDom();
+
+    function esc(s) {
+      return String(s ?? '')
+        .replace(/\x26/g, '\x26amp;')
+        .replace(/</g, '\x26lt;')
+        .replace(/>/g, '\x26gt;')
+        .replace(/"/g, '\x26quot;')
+        .replace(/'/g, '\x26#39;');
+    }
+
+    // 同步当前状态栏 iframe 与外部正文卷轴的主题皮肤
+    function resolveEffectiveTheme(stat) {
+      try {
+        const saved = localStorage.getItem('ag_style_override');
+        if (saved && saved !== 'auto' && VALID_STYLES.includes(saved)) {
+          return saved;
+        }
+      } catch (e) {}
+
+      try {
+        const hostDoc = window.parent?.document;
+        const fromChat = hostDoc?.getElementById('chat')?.getAttribute('data-ag-style') || hostDoc?.documentElement?.getAttribute('data-ag-style');
+        if (fromChat && VALID_STYLES.includes(fromChat)) {
+          return fromChat;
+        }
+      } catch (e) {}
+
+      const fromStat = getVal(stat, '开局.界面风格', '');
+      if (fromStat && VALID_STYLES.includes(fromStat)) {
+        return fromStat;
+      }
+      return '皇廷金卷';
+    }
+
+    function applyTerminalTheme(stat) {
+      const theme = resolveEffectiveTheme(stat || latestStat);
+      document.documentElement.setAttribute('data-ag-style', theme);
+      setTxt('hd-crest', STYLE_CREST_MAP[theme] || '⚜️');
+      return theme;
+    }
+
+    // ====== V3.0 神香疆域 · 28 处微观战略/欢愉子据点星图定义 ======
+    const V3_SUB_LOCATIONS = [
+      { id: 'sub_皇宫寝阁', region: '帝都·神陨大皇宫', name: '皇宫寝阁', icon: '👑', dx: -38, dy: -26, dc: 12, bonus: '银龙皇榻双修：洗刷 35 负荷 + 回补 30 神力', lead: '阿斯特蕾亚' },
+      { id: 'sub_圣枢大殿', region: '帝都·神陨大皇宫', name: '圣枢大殿', icon: '⚖️', dx: 40, dy: -24, dc: 13, bonus: '皇权神谕中枢：四方调兵与司库拨款星骰 +3', lead: '赛拉菲娜' },
+      { id: 'sub_祈育前殿', region: '帝都·祈育大神殿', name: '祈育前殿', icon: '🕯️', dx: -38, dy: -22, dc: 13, bonus: '万民公开朝圣：神香威压检定 +2（需防暗探）', lead: '伊芙琳' },
+      { id: 'sub_神造樱院', region: '帝都·祈育大神殿', name: '神造樱院', icon: '🌸', dx: 40, dy: 20, dc: 11, bonus: '灵樱暖泉秘境：双倍洗刷 48 负荷 + 凝练神恩融雪丹', lead: '伊芙琳' },
+      { id: 'sub_魔导产线', region: '帝都·阿斯托利亚工坊', name: '魔导产线', icon: '⚙️', dx: -40, dy: -20, dc: 13, bonus: '蒸汽祈祷舱产线：批量锻造锁灵黄铜项圈', lead: '莉莉娅' },
+      { id: 'sub_零号试作室', region: '帝都·阿斯托利亚工坊', name: '零号试作室', icon: '🦊', dx: 38, dy: 22, dc: 14, bonus: '私密频率调校室：破防星骰 +3 + 锻造便携谐振锚', lead: '莉莉娅' },
+      { id: 'sub_金麦酒窖', region: '西境·神恩村', name: '金麦酒窖', icon: '🍷', dx: -38, dy: -24, dc: 13, bonus: '橡木桶暗格：微醺攻心获优势，可截获破障铜雾弹', lead: '塞西莉亚' },
+      { id: 'sub_修道院忏悔室', region: '西境·神恩村', name: '修道院忏悔室', icon: '⛪', dx: 38, dy: -20, dc: 13, bonus: '隔帘私密告解：修女心防豁免 DC -2', lead: '赫拉' },
+      { id: 'sub_神恩中继塔', region: '西境·神恩村', name: '神恩中继塔', icon: '📡', dx: 2, dy: 34, dc: 14, bonus: '边陲老旧单塔：充能后本区神香覆盖升至强效(+2)', lead: '莉莉安' },
+      { id: 'sub_熔炉大营', region: '北境·阿兹拉特平原', name: '熔炉大营', icon: '🔥', dx: -40, dy: 18, dc: 14, bonus: '红龙帅帐镇热：战后双修平复沸腾星律魔纹', lead: '伊格尼丝' },
+      { id: 'sub_坠星裂隙', region: '北境·阿兹拉特平原', name: '坠星裂隙', icon: '💀', dx: 40, dy: -14, dc: 16, bonus: '无魂古星骸战场：免疫神香，唯靠神罚净灭提炼古星髓', lead: '伊格尼丝' },
+      { id: 'sub_万云力场塔', region: '东境·万云关要塞', name: '万云力场塔', icon: '⚡', dx: -38, dy: -22, dc: 15, bonus: '十二力场主塔：抵御锁龙剑气，威压检定 +2', lead: '顾红袖' },
+      { id: 'sub_圣恩感化营', region: '东境·万云关要塞', name: '圣恩感化营', icon: '⛓️', dx: -26, dy: 30, dc: 14, bonus: '战俘转化秘营：对已破甲女修铭刻神印成功率翻倍', lead: '沈清霜' },
+      { id: 'sub_万云断云峡', region: '东境·万云关要塞', name: '万云断云峡', icon: '🗡️', dx: 42, dy: 14, dc: 17, bonus: '关前剑阵锋线：高危正面破阵舞台（需防宁玉碎燃魂）', lead: '沈清霜' },
+      { id: 'sub_锁龙剑坪', region: '东方·大瑶圣朝', name: '锁龙剑坪', icon: '❄️', dx: -40, dy: -26, dc: 18, bonus: '净世剑阁总坛：剑障森严，未破防强改易触燃魂反扑', lead: '沈清霜' },
+      { id: 'sub_太清莲台', region: '东方·大瑶圣朝', name: '太清莲台', icon: '🪷', dx: 38, dy: -24, dc: 18, bonus: '护国圣女禁苑：宜借问心幻梦或元阴共鸣软化道心', lead: '洛璃月' },
+      { id: 'sub_钦天暗阁', region: '东方·大瑶圣朝', name: '钦天暗阁', icon: '🔭', dx: 40, dy: 24, dc: 16, bonus: '星象推演密阁：秘辛攻心与筹码检定 DC -2', lead: '苏砚雪' },
+      { id: 'sub_丹霞鼎庐', region: '东方·大瑶圣朝', name: '丹霞鼎庐', icon: '🌿', dx: -36, dy: 26, dc: 15, bonus: '灵药暖炉丹房：可炼制冻结燃魂禁制的融雪奇丹', lead: '云知微' },
+      { id: 'sub_荆棘花障', region: '南境·妖灵大树海', name: '荆棘花障', icon: '🌿', dx: -48, dy: -22, dc: 15, bonus: '树海排斥边障：屏蔽机械洗脑，唯至高阳炎可通行', lead: '芙萝拉' },
+      { id: 'sub_千丝织命坊', region: '南境·妖灵大树海', name: '千丝织命坊', icon: '🕸️', dx: 48, dy: -22, dc: 16, bonus: '魔蛛缚灵丝坊：可采集炼制「秘银缚灵蛛丝」', lead: '维尔薇特' },
+      { id: 'sub_蜕鳞暖泉', region: '南境·妖灵大树海', name: '蜕鳞暖泉', icon: '🐍', dx: -44, dy: 26, dc: 16, bonus: '黄金蛇巢温泉：蜕皮期逆鳞敏感，上位阳炎获优势', lead: '莎赫拉' },
+      { id: 'sub_蜜露温床', region: '南境·妖灵大树海', name: '蜜露温床', icon: '🍯', dx: 44, dy: 26, dc: 17, bonus: '万花逆汲陷阱：失手反被榨取神力，胜则彻底驯服', lead: '蜜丝缇' },
+      { id: 'sub_深红王庭', region: '南境·妖灵大树海', name: '深红王庭', icon: '🌺', dx: 0, dy: -38, dc: 18, bonus: '始祖绯月王座：树海最高博弈舞台，征服享母树共鸣', lead: '摩拉格丝' },
+      { id: 'sub_潮汐议事厅', region: '西海岸·翡翠潮汐港', name: '潮汐议事厅', icon: '📜', dx: -40, dy: -28, dc: 16, bonus: '七海中立公堂：违约强攻触发断航令，宜用契约施压', lead: '秦晚舟' },
+      { id: 'sub_黑潮暗拍场', region: '西海岸·翡翠潮汐港', name: '黑潮暗拍场', icon: '🎭', dx: 42, dy: -24, dc: 16, bonus: '地下秘宝竞拍：金权筹码与圣晶配额博弈 DC -2', lead: '温莎' },
+      { id: 'sub_金库暗室', region: '西海岸·翡翠潮汐港', name: '金库暗室', icon: '🪙', dx: 44, dy: 22, dc: 15, bonus: '快乐商栈私密金库：隔音结界内肉身抵债调教不外泄', lead: '温莎' },
+      { id: 'sub_黑珍珠寝舱', region: '西海岸·翡翠潮汐港', name: '黑珍珠寝舱', icon: '🏴‍☠️', dx: -42, dy: 24, dc: 17, bonus: '海盗旗舰船长室：豪赌拼酒与贴身征服舞台', lead: '瓦伦蒂娜' },
+      { id: 'sub_黑礁船坞', region: '西海岸·翡翠潮汐港', name: '黑礁船坞', icon: '⚓', dx: 0, dy: 38, dc: 15, bonus: '叛逃魔导改装坞：追查破障铜雾弹源头与技术收编', lead: '诺拉' },
+    ];
+
+    const v3MapCam = { scale: 1, cx: 500, cy: 281.5 };
+    let selectedSubId = '';
+    let selectedTargetNpc = '';
+    let v3DraggedRecently = false;
+
+    function v3ApplyViewBox() {
+      const svg = byId('continent-svg');
+      if (!svg) return;
+      const s = Math.max(1, Math.min(3.2, Number(v3MapCam.scale) || 1));
+      v3MapCam.scale = s;
+      const vw = 1000 / s;
+      const vh = 563 / s;
+      v3MapCam.cx = Math.max(vw / 2, Math.min(1000 - vw / 2, v3MapCam.cx));
+      v3MapCam.cy = Math.max(vh / 2, Math.min(563 - vh / 2, v3MapCam.cy));
+      const x0 = (v3MapCam.cx - vw / 2).toFixed(1);
+      const y0 = (v3MapCam.cy - vh / 2).toFixed(1);
+      svg.setAttribute('viewBox', `${x0} ${y0} ${vw.toFixed(1)} ${vh.toFixed(1)}`);
+      svg.classList.toggle('is-zoomed', s > 1.05);
+      setTxt('v3-zoom-readout', `${s.toFixed(1)}x`);
+      setTxt('v3-cam-hint', s >= 1.55 ? '视角：城域微观层（已显影 28 据点与实时头像）' : '视角：泛大陆战略总览');
+      document.querySelectorAll('[data-v3-zoom]').forEach((b) => {
+        const bz = Number(b.getAttribute('data-v3-zoom'));
+        b.classList.toggle('active', (bz === 1 && s < 1.55) || (bz > 1 && s >= 1.55));
+      });
+    }
+
+    function v3ZoomTo(nextScale, focusX, focusY) {
+      v3MapCam.scale = Math.max(1, Math.min(3.2, nextScale));
+      if (typeof focusX === 'number' && typeof focusY === 'number') {
+        v3MapCam.cx = focusX;
+        v3MapCam.cy = focusY;
+      } else if (v3MapCam.scale <= 1.02) {
+        v3MapCam.cx = 500;
+        v3MapCam.cy = 281.5;
+      }
+      v3ApplyViewBox();
+      renderMap(latestStat);
+    }
+
+    function v3BindMapCameraGestures() {
+      const svg = byId('continent-svg');
+      if (!svg) return;
+      let dragging = false;
+      let startX = 0, startY = 0, origCx = 500, origCy = 281.5;
+
+      svg.addEventListener('wheel', (e) => {
+        if (!e.ctrlKey && !e.metaKey && v3MapCam.scale <= 1.05) return;
+        e.preventDefault();
+        const factor = e.deltaY < 0 ? 1.18 : 0.85;
+        const rect = svg.getBoundingClientRect();
+        const rx = (e.clientX - rect.left) / Math.max(1, rect.width);
+        const ry = (e.clientY - rect.top) / Math.max(1, rect.height);
+        const curW = 1000 / v3MapCam.scale;
+        const curH = 563 / v3MapCam.scale;
+        const worldX = (v3MapCam.cx - curW / 2) + rx * curW;
+        const worldY = (v3MapCam.cy - curH / 2) + ry * curH;
+        const nextS = Math.max(1, Math.min(3.2, v3MapCam.scale * factor));
+        v3ZoomTo(nextS, v3MapCam.cx + (worldX - v3MapCam.cx) * 0.25, v3MapCam.cy + (worldY - v3MapCam.cy) * 0.25);
+      }, { passive: false });
+
+      svg.addEventListener('pointerdown', (e) => {
+        if (v3MapCam.scale <= 1.05 || e.pointerType === 'touch') return;
+        dragging = true;
+        v3DraggedRecently = false;
+        startX = e.clientX;
+        startY = e.clientY;
+        origCx = v3MapCam.cx;
+        origCy = v3MapCam.cy;
+        svg.classList.add('is-panning');
+        svg.setPointerCapture?.(e.pointerId);
+      });
+      svg.addEventListener('pointermove', (e) => {
+        if (!dragging) return;
+        const dx = e.clientX - startX;
+        const dy = e.clientY - startY;
+        if (Math.abs(dx) > 5 || Math.abs(dy) > 5) v3DraggedRecently = true;
+        const rect = svg.getBoundingClientRect();
+        const worldPerPxX = (1000 / v3MapCam.scale) / Math.max(1, rect.width);
+        const worldPerPxY = (563 / v3MapCam.scale) / Math.max(1, rect.height);
+        v3MapCam.cx = origCx - dx * worldPerPxX;
+        v3MapCam.cy = origCy - dy * worldPerPxY;
+        v3ApplyViewBox();
+      });
+      const stopDrag = (e) => {
+        if (!dragging) return;
+        dragging = false;
+        svg.classList.remove('is-panning');
+        if (e && svg.hasPointerCapture?.(e.pointerId)) svg.releasePointerCapture(e.pointerId);
+        setTimeout(() => { v3DraggedRecently = false; }, 60);
+      };
+      svg.addEventListener('pointerup', stopDrag);
+      svg.addEventListener('pointercancel', stopDrag);
+    }
+
+    function initMapBackgroundArt() {
+      const svgEl = byId('continent-svg');
+      const imgEl = byId('map-bg-image');
+      if (!svgEl || !imgEl) return;
+      const eye = getDivineEyeApi();
+      const customBg = eye?.getV3Media?.('map_continent') || '';
+      // 原图床海图已与 9 大坐标点像素级校准，以原图床图为准
+      const targetUrl = MAP_BG_URL || customBg;
+      if (!targetUrl) return;
+      const probe = new Image();
+      probe.referrerPolicy = 'no-referrer';
+      probe.onload = () => {
+        imgEl.setAttribute('href', targetUrl);
+        imgEl.style.display = '';
+        svgEl.classList.add('has-bg-art');
+      };
+      probe.onerror = () => {
+        if (customBg && MAP_BG_URL) {
+          imgEl.setAttribute('href', MAP_BG_URL);
+          imgEl.style.display = '';
+          svgEl.classList.add('has-bg-art');
+        } else {
+          imgEl.style.display = 'none';
+          svgEl.classList.remove('has-bg-art');
+        }
+      };
+      probe.src = targetUrl;
+    }
+
+    function showToast(txt) {
+      const bar = byId('toast-bar');
+      if (!bar) return;
+      bar.textContent = txt;
+      bar.style.display = 'block';
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => { bar.style.display = 'none'; }, 2400);
+    }
+
+    async function sendSlash(txt) {
+      const safe = String(txt || '').replace(/\|/g, '｜').trim();
+      if (!safe) return;
+      if (typeof triggerSlash === 'function') {
+        showToast('✦ 神谕已降下，正在推演世界因果...');
+        await triggerSlash(`/send ${safe} | /trigger`);
+      }
+    }
+
+    async function fillSlash(txt) {
+      const safe = String(txt || '').replace(/\|/g, '｜').trim();
+      if (!safe) return;
+      if (typeof triggerSlash === 'function') {
+        await triggerSlash(`/setinput ${safe}`);
+        showToast('✎ 已填入下方聊天输入框，可补充细节后发送');
+      }
+    }
+
+    function getDefaultStatBase() {
+      return {
+        开局: { 路线名称: '群龙失首·皇廷朝议线', 界面风格: '皇廷金卷' },
+        世界: {
+          当前纪元日期: '帝国纪元427年·盛夏·初七',
+          当前时段: '正午',
+          当前区域: '帝都·神陨大皇宫',
+          具体位置: '第七重内核阁',
+          环境氛围: '黄铜齿轮轰鸣·神威笼罩',
+          核心神谕目标: '执掌帝国神权，开拓泛大陆信仰版图',
+          势力局势: {
+            神授妄星帝国: '绝对主导 · 蒸汽魔导与神权鼎盛',
+            大瑶圣朝: '敌对 · 万云关严密军事对峙',
+            魔物娘联邦: '友好半臣服 · 亲善使团驻留',
+            海洋商贸联盟: '中立逐利 · 双向情报与物资贸易',
+            最新情报: '泛大陆四方暗流涌动，静待最高神明降下神谕。',
+          },
+        },
+        主角: {
+          基本信息: {
+            尊号: '帝国最高神',
+            化身形态: '至高神躯真身',
+            衣着: '至高神冠、神陨圣袍、手执神权法杖',
+            权柄技能: '常识篡改, 神威降临, 圣眷烙印, 信仰汲取, 分身投射',
+          },
+          状态: {
+            神力值: 100,
+            神权负荷: 0,
+            身体状态: '神躯完满·精力充沛',
+            帝国金币: 500000,
+            神力结晶: 1000,
+          },
+          圣物栏: {
+            至高神权法杖: { 数量: 1, 描述: '象征神授妄星帝国至高神权的权杖，可增幅大范围常识篡改与神威压制。' },
+          },
+        },
+        NPC状态: {},
+      };
+    }
+
+    function applyPatchFallback(baseObj, patches) {
+      const out = cloneJson(baseObj);
+      if (!Array.isArray(patches)) return out;
+      for (const p of patches) {
+        if (!p || typeof p.path !== 'string') continue;
+        const parts = p.path.split('/').filter(Boolean).map((x) => x.replace(/~1/g, '/').replace(/~0/g, '~'));
+        if (!parts.length) continue;
+        let cur = out;
+        for (let i = 0; i < parts.length - 1; i++) {
+          if (!cur[parts[i]] || typeof cur[parts[i]] !== 'object') cur[parts[i]] = {};
+          cur = cur[parts[i]];
+        }
+        const last = parts[parts.length - 1];
+        if (p.op === 'replace' || p.op === 'add' || p.op === 'insert') {
+          if (Array.isArray(cur) && last === '-') cur.push(p.value);
+          else cur[last] = p.value;
+        } else if (p.op === 'delta') {
+          cur[last] = (Number(cur[last]) || 0) + (Number(p.value) || 0);
+        } else if (p.op === 'remove') {
+          delete cur[last];
+        }
+      }
+      return out;
+    }
+
+    function resolveStatData(passedVars) {
+      let stat = null;
+      try {
+        const vars = passedVars || (typeof getAllVariables === 'function' ? getAllVariables() : {});
+        stat = getVal(vars, 'stat_data', null);
+      } catch (e) {}
+
+      try {
+        if (typeof getLastMessageId === 'function' && getLastMessageId() === 0 && typeof getChatMessages === 'function') {
+          const msg0 = getChatMessages(0)?.[0]?.message || '';
+          const m = msg0.match(/<JSONPatch>\s*([\s\S]*?)\s*<\/JSONPatch>/i);
+          if (m && m[1]) {
+            const patches = JSON.parse(m[1]);
+            const patchRouteOp = Array.isArray(patches) ? patches.find((op) => op && op.path === '/开局/路线名称') : null;
+            const curRoute = getVal(stat, '开局.路线名称', '');
+            const hasNpc = stat && stat.NPC状态 && Object.keys(stat.NPC状态).length > 0;
+            if (!stat || !hasNpc || (patchRouteOp && patchRouteOp.value && patchRouteOp.value !== curRoute)) {
+              stat = applyPatchFallback(getDefaultStatBase(), patches);
+            }
+          }
+        }
+      } catch (e) {}
+
+      if (!stat || typeof stat !== 'object' || Object.keys(stat).length === 0) {
+        return getDefaultStatBase();
+      }
+      return stat;
+    }
+
+    function matchRegionId(locText) {
+      const s = String(locText || '').trim();
+      if (!s || s === '未知') return null;
+      for (const r of MAP_REGIONS) {
+        if (s.includes(r.id) || s.includes(r.short.split('/')[0])) return r.id;
+      }
+      if (s.includes('皇宫') || s.includes('内核阁') || s.includes('宝座') || s.includes('观星圣穹') || s.includes('万轮殿')) return '帝都·神陨大皇宫';
+      if (s.includes('樱院') || s.includes('祈育') || s.includes('中央教会')) return '帝都·祈育大神殿';
+      if (s.includes('阿斯托利亚') || s.includes('工坊') || s.includes('零号')) return '帝都·阿斯托利亚工坊';
+      if (s.includes('阿兹拉特') || s.includes('熔炉') || s.includes('浮空祭坛') || s.includes('坠星')) return '北境·阿兹拉特平原';
+      if (s.includes('神恩村') || s.includes('金麦皇家酒庄')) return '西境·神恩村';
+      if (s.includes('万云关') || s.includes('感化营') || s.includes('断云峡') || s.includes('锁龙剑坪')) return '东境·万云关要塞';
+      if (s.includes('圣朝') || s.includes('瑶华') || s.includes('白玉京') || s.includes('丹霞谷') || s.includes('圣女殿') || s.includes('钦天监')) return '东方·大瑶圣朝';
+      if (s.includes('树海') || s.includes('魔物') || s.includes('世界树') || s.includes('王庭') || s.includes('织命坊')) return '南境·妖灵大树海';
+      if (s.includes('翡翠') || s.includes('自由港') || s.includes('黑礁') || s.includes('潮音') || s.includes('商栈') || s.includes('沧溟')) return '西海岸·翡翠潮汐港';
+      return null;
+    }
+
+    let npcViewMode = 'cards';
+
+    function getDivineEyeApi() {
+      try {
+        if (window.AGDivineEye) return window.AGDivineEye;
+        if (window.parent && window.parent !== window && window.parent.AGDivineEye) return window.parent.AGDivineEye;
+        if (window.top && window.top !== window && window.top.AGDivineEye) return window.top.AGDivineEye;
+      } catch (e) {}
+      return null;
+    }
+
+    function syncEyeInlineView(opts = {}) {
+      const classicWrap = byId('npc-classic-wrap');
+      const mount = byId('eye-inline-mount');
+      if (!classicWrap || !mount) return;
+      document.querySelectorAll('[data-npc-view]').forEach((b) => {
+        b.classList.toggle('active', b.getAttribute('data-npc-view') === npcViewMode);
+      });
+      if (npcViewMode === 'eye') {
+        classicWrap.style.display = 'none';
+        mount.style.display = 'block';
+        const eye = getDivineEyeApi();
+        if (eye && typeof eye.renderInlineInto === 'function') {
+          eye.renderInlineInto(mount, latestStat, opts);
+        } else {
+          mount.innerHTML = '<div class="empty-box">未检测到「神权·全知圣眸与圣躯秘录引擎」助手脚本（离线单独打开 HTML 时属于正常现象；导入 SillyTavern 并开启酒馆助手脚本后即可在此直接交互双栏视界与圣躯秘录）。</div>';
+        }
+      } else {
+        classicWrap.style.display = 'block';
+        mount.style.display = 'none';
+      }
+    }
+
+    function renderNpcs(npcsObj) {
+      const entries = Object.entries(npcsObj || {});
+      const presentCnt = entries.filter(([, d]) => d && d.在场状态 === '在场').length;
+      const doneCnt = entries.filter(([, d]) => d && (d.是否彻底臣服 === '是' || Number(d.堕落值 || 0) >= 80)).length;
+      setTxt('cnt-npcs', entries.length);
+      setTxt('npc-stat-summary', `在场 ${presentCnt} 人 · 已臣服 ${doneCnt}/${entries.length} 人`);
+      const eyeApi = getDivineEyeApi();
+
+      const filtered = entries.filter(([, d]) => {
+        if (!d) return false;
+        const isPres = d.在场状态 === '在场';
+        const isDone = d.是否彻底臣服 === '是' || Number(d.堕落值 || 0) >= 80;
+        if (currentFilter === 'present') return isPres;
+        if (currentFilter === 'done') return isDone;
+        if (currentFilter === 'resist') return !isDone;
+        return true;
+      });
+
+      if (!filtered.length) {
+        setHtml('npc-grid', '<div class="empty-box" style="grid-column:1/-1;">当前筛选条件下暂无人物记录</div>');
+        if (npcViewMode === 'eye') syncEyeInlineView();
+        return;
+      }
+
+      const html = filtered
+        .map(([name, d]) => {
+          const present = d.在场状态 === '在场';
+          const corr = Math.max(0, Math.min(100, Math.round(Number(d.堕落值 ?? 0) || 0)));
+          const lust = Math.max(0, Math.min(100, Math.round(Number(d.情欲值 ?? 0) || 0)));
+          const faith = Math.max(0, Math.min(500, Math.round(Number(d.信仰值 ?? 0) || 0)));
+          const obey = Math.max(0, Math.min(100, Math.round(Number(d.顺从度 ?? 0) || 0)));
+          const done = d.是否彻底臣服 === '是' || corr >= 80;
+          const isFolded = foldedNpcs.has(name);
+          const avaInfo = eyeApi && typeof eyeApi.getAvatarInfo === 'function' ? eyeApi.getAvatarInfo(name, d) : null;
+          const pInfo = eyeApi && typeof eyeApi.getPortraitInfo === 'function' ? eyeApi.getPortraitInfo(name, d) : null;
+          const showAvaUrl = (avaInfo && avaInfo.useAvatar && avaInfo.avatarUrl) || (pInfo && !pInfo.isSvgFallback ? pInfo.url : '');
+          const fx = avaInfo ? avaInfo.focusX ?? 50 : pInfo?.focusX ?? 50;
+          const fy = avaInfo ? avaInfo.focusY ?? 18 : pInfo?.focusY ?? 18;
+          const miniAva = showAvaUrl
+            ? `<img class="npc-mini-ava" src="${esc(showAvaUrl)}" alt="${esc(name)}" data-eye-zoom="${esc(name)}" title="点击放大查看「${esc(name)}」完整立绘" style="object-position:${fx}% ${fy}%;cursor:zoom-in;" referrerpolicy="no-referrer">`
+            : '';
+
+          return `
+            <div class="npc-card ${done ? 'done' : present ? 'present' : ''} ${isFolded ? 'folded' : ''}" data-npc="${esc(name)}">
+              <div class="npc-head">
+                <div>
+                  <div class="npc-name">
+                    ${miniAva}
+                    <span>${esc(name)}</span>
+                    <span class="track-tag ${done ? 'track-done' : 'track-norm'}">${done ? '彻底臣服轨' : '未臣服博弈轨'}</span>
+                    <span class="track-tag" style="background:rgba(234,179,8,0.18);color:var(--gold-light);">${esc(d.堕落阶段 || '迷茫之种')}</span>
+                  </div>
+                  <div class="npc-sub">
+                    <span style="color:${present ? 'var(--cyan)' : 'var(--muted)'}">${present ? '🟢 在场' : '🔮 离场动向'}</span>
+                    <span>📍 ${esc(d.当前位置 || '未知')}</span>
+                    <span>🏷️ ${esc(d.当前状态 || '正常戒备')}</span>
+                  </div>
+                </div>
+                <div class="npc-head-acts">
+                  <button type="button" class="npc-eye-btn" data-eye-jump="${esc(name)}" title="在全知圣眸中查看圣躯秘录与洞察">📜 秘录</button>
+                  <span style="color:var(--muted);font-size:12px;">${isFolded ? '▸' : '▾'}</span>
+                </div>
+              </div>
+              <div class="npc-det">
+                <div class="kv-row"><span class="lbl">身份位阶</span><span class="val" style="color:var(--cyan)">${esc(d.身份位阶 || '未知')}</span></div>
+                ${v2OutfitHtml(d.衣着)}
+                <div class="prog">
+                  <div class="prog-top"><span class="lbl">💜 堕落/攻心度 (不可逆)</span><span style="color:#e9d5ff;font-weight:700;">${corr}%</span></div>
+                  <div class="prog-bg"><div class="prog-fill fill-purple" style="width:${corr}%"></div></div>
+                </div>
+                <div class="prog">
+                  <div class="prog-top"><span class="lbl">💗 实时情欲值</span><span style="color:#fda4af;font-weight:700;">${lust}%</span></div>
+                  <div class="prog-bg"><div class="prog-fill fill-pink" style="width:${lust}%"></div></div>
+                </div>
+                <div class="prog">
+                  <div class="prog-top"><span class="lbl">💛 信仰 (${faith}/500) · 顺从 (${obey}%)</span><span style="color:var(--gold-light);font-weight:700;">${obey}%</span></div>
+                  <div class="prog-bg"><div class="prog-fill fill-gold" style="width:${obey}%"></div></div>
+                </div>
+                <div class="kv-row"><span class="lbl">破防/感化手段</span><span class="val">${esc(d.感化手段 || '尚无')}</span></div>
+                <div class="kv-row"><span class="lbl">神恩烙印</span><span class="val" style="color:var(--pink)">${esc(d.神恩烙印 || '无印记')}</span></div>
+                ${v2ThoughtHtml(d.心里话)}
+                ${!present && d.后台动态 ? `<div class="thought-box" style="border-left-color:var(--gold);margin-top:5px;">🔮 ${esc(d.后台动态)}</div>` : ''}
+              </div>
+            </div>
+          `;
+        })
+        .join('');
+
+      setHtml('npc-grid', html);
+      if (npcViewMode === 'eye') syncEyeInlineView();
+    }
+
+    function renderMap(stat) {
+      const rawRegion = getVal(stat, '世界.当前区域', '帝都·神陨大皇宫');
+      const rawSubLoc = getVal(stat, '世界.具体位置', '');
+      const matchedPlayerRegion = matchRegionId(`${rawRegion} ${rawSubLoc}`);
+      const isExpedition = !matchedPlayerRegion && Boolean(String(rawRegion || '').trim());
+      const effectivePlayerNodeId = matchedPlayerRegion || (isExpedition ? EXPEDITION_ID : '帝都·神陨大皇宫');
+
+      const npcsObj = getVal(stat, 'NPC状态', {});
+      const regionPresent = {};
+      const regionOffscreen = {};
+      for (const r of MAP_REGIONS) {
+        regionPresent[r.id] = [];
+        regionOffscreen[r.id] = [];
+      }
+      regionPresent[EXPEDITION_ID] = [];
+      regionOffscreen[EXPEDITION_ID] = [];
+
+      for (const [name, d] of Object.entries(npcsObj || {})) {
+        if (!d) continue;
+        const pres = d.在场状态 === '在场';
+        const npcMatched = matchRegionId(d.当前位置);
+        const targetRid = npcMatched || (pres ? effectivePlayerNodeId : null);
+        if (!targetRid || !regionPresent[targetRid]) continue;
+        if (pres) regionPresent[targetRid].push(name);
+        else regionOffscreen[targetRid].push(name);
+      }
+
+      const nodesToDraw = [...MAP_REGIONS];
+      if (isExpedition) {
+        const shortCustom = String(rawRegion).slice(0, 8);
+        nodesToDraw.push({
+          id: EXPEDITION_ID,
+          realName: rawSubLoc ? `${rawRegion}·${rawSubLoc}` : rawRegion,
+          short: `域外·${shortCustom}`,
+          x: 912,
+          y: 58,
+          lblPos: 'below',
+          color: '#a78bfa',
+          faction: '未标注域外秘境 · 无中继塔覆盖',
+          hazard: '⚠️ 母晶供能断绝 · 未知法则风险',
+          desc: `当前正处于星盘常规九大疆域之外的开拓地点「${rawRegion}${rawSubLoc ? '·' + rawSubLoc : ''}」。真身在此滞留将持续消耗神力，可随时点击其他星盘地标班师回朝。`,
+          defaultCast: []
+        });
+      } else if (selectedMapId === EXPEDITION_ID) {
+        selectedMapId = effectivePlayerNodeId;
+      }
+
+      const measurePillW = (str, fs) => {
+        let units = 0;
+        for (const ch of String(str)) {
+          units += ch.charCodeAt(0) > 255 ? 1.04 : 0.62;
+        }
+        return Math.round(units * fs + 20);
+      };
+
+      const svgHtml = nodesToDraw.map((r) => {
+        const isHere = r.id === effectivePlayerNodeId;
+        const isSel = r.id === selectedMapId;
+        const presCnt = (regionPresent[r.id] || []).length;
+        const offCnt = (regionOffscreen[r.id] || []).length;
+        const totalCnt = presCnt + offCnt;
+        const mainText = `${isHere ? '✦ ' : ''}${r.short}`;
+        const cntSuffix = totalCnt > 0 ? ` · ${presCnt > 0 ? `在场${presCnt}` : `驻${offCnt}`}` : '';
+        const pillW = measurePillW(mainText + cntSuffix, 12.6);
+        const pillH = 22;
+        const pillCy = r.lblPos === 'above' ? r.y - 28 : r.y + 27;
+
+        return `
+          <g class="map-node ${isSel ? 'selected' : ''} ${isHere ? 'current' : ''}" data-rid="${esc(r.id)}">
+            <circle class="node-hit" cx="${r.x}" cy="${r.y}" r="38" />
+            <g class="node-mk">
+              ${isHere ? `<circle class="pulse-ring" cx="${r.x}" cy="${r.y}" r="12"><animate attributeName="r" values="10;26" dur="2.1s" repeatCount="indefinite" /><animate attributeName="opacity" values="0.95;0" dur="2.1s" repeatCount="indefinite" /></circle>` : ''}
+              <circle cx="${r.x}" cy="${r.y}" r="11.5" fill="none" stroke="${r.color}" stroke-opacity="0.85" stroke-width="${isSel || isHere ? 2.1 : 1.5}" />
+              <circle class="node-dot" cx="${r.x}" cy="${r.y}" r="${isHere ? 6.8 : 5.8}" fill="${r.color}" stroke="#0d0b1a" stroke-width="2.2" />
+              <circle cx="${r.x}" cy="${r.y}" r="2" fill="#ffffff" fill-opacity="0.9" />
+              <rect x="${Math.round(r.x - pillW / 2)}" y="${Math.round(pillCy - pillH / 2)}" width="${pillW}" height="${pillH}" rx="6"
+                    fill="rgba(8, 13, 28, 0.85)"
+                    stroke="${isHere || isSel ? '#fde047' : 'rgba(222, 179, 73, 0.72)'}"
+                    stroke-width="${isHere || isSel ? 1.8 : 1.2}" />
+              <text x="${r.x}" y="${pillCy + 4.4}" text-anchor="middle" font-size="12.5" font-weight="700">
+                <tspan fill="${isHere ? '#fde047' : '#fff8e1'}">${esc(mainText)}</tspan>${totalCnt > 0 ? `<tspan fill="${presCnt > 0 ? '#67e8f9' : '#fda4af'}">${esc(cntSuffix)}</tspan>` : ''}
+              </text>
+            </g>
+          </g>
+        `;
+      }).join('');
+
+      setHtml('map-nodes-layer', svgHtml);
+
+      // ====== V3.0 渲染母晶神香辐射光环、28微观子据点与27角色实时圆框头像 ======
+      const eyeApi = getDivineEyeApi();
+      let absenceTurns = 0;
+      try {
+        const hw = window.parent && window.parent !== window ? window.parent : window;
+        absenceTurns = Number(hw.AGDivineEngine?.getAbsenceTurns?.() || 0) || 0;
+      } catch (e) {}
+
+      const curNode = nodesToDraw.find((x) => x.id === selectedMapId) || nodesToDraw[0];
+      const isOutsideRelay = /大瑶圣朝|妖灵大树海|翡翠潮汐|__expedition__/.test(curNode.id);
+      const isWeakRelay = /神恩村|阿兹拉特/.test(curNode.id);
+      const relaySummary = isOutsideRelay
+        ? '⚠️ 选中区：域外无塔区（真身滞留 -5神力/轮 · 异域反制强）'
+        : isWeakRelay
+          ? '📡 选中区：边陲弱中继区（星骰谐振 +1 · 适合私密攻心）'
+          : '📡 选中区：母晶强中继覆盖（粉金神香加持 星骰 +2）';
+      setHtml(
+        'v3-relay-pill',
+        `<span>${esc(relaySummary)}</span>${
+          absenceTurns >= 3
+            ? `<span class="v3-abs-warn">🚨 真身已离京 ${absenceTurns} 轮：皇城神香失压预警！</span>`
+            : absenceTurns > 0
+              ? `<span style="color:var(--muted);font-size:11px;">（真身离京 ${absenceTurns}/3 轮）</span>`
+              : ''
+        }`
+      );
+
+      // 1) 神香辐射光环与四方反制边界层
+      const capColor = absenceTurns >= 3 ? '#fb7185' : '#f472b6';
+      setHtml(
+        'v3-pheromone-layer',
+        `
+        <circle cx="478" cy="148" r="132" fill="rgba(244,114,182,0.08)" stroke="${capColor}" stroke-opacity="0.46" stroke-width="1.5" stroke-dasharray="${absenceTurns >= 3 ? '4 4' : '8 4'}" />
+        <circle cx="584" cy="248" r="68" fill="rgba(244,114,182,0.07)" stroke="#f9a8d4" stroke-opacity="0.38" stroke-width="1.2" />
+        <circle cx="342" cy="268" r="66" fill="rgba(192,132,252,0.07)" stroke="#c084fc" stroke-opacity="0.38" stroke-width="1.2" />
+        <circle cx="706" cy="162" r="54" fill="rgba(248,113,113,0.07)" stroke="#fda4af" stroke-opacity="0.4" stroke-width="1.2" />
+        <circle cx="212" cy="190" r="46" fill="none" stroke="#fcd34d" stroke-opacity="0.35" stroke-width="1.1" stroke-dasharray="3 4" />
+        <circle cx="856" cy="162" r="78" fill="rgba(56,189,248,0.05)" stroke="#38bdf8" stroke-opacity="0.38" stroke-width="1.3" stroke-dasharray="5 3" />
+        <circle cx="526" cy="412" r="86" fill="rgba(236,72,153,0.06)" stroke="#ec4899" stroke-opacity="0.38" stroke-width="1.3" stroke-dasharray="2 4" />
+        <circle cx="126" cy="352" r="56" fill="rgba(52,211,153,0.05)" stroke="#34d399" stroke-opacity="0.4" stroke-width="1.2" />
+        `
+      );
+
+      // 1.5) V3.3 昼夜天象光影、近期巡幸星轨与域外黑雾层
+      const unveiledSet = loadUnveiledSubs();
+      const curSubLocStr = String(getVal(stat, '世界.具体位置', ''));
+      V3_SUB_LOCATIONS.forEach((s) => {
+        if (s.region === effectivePlayerNodeId && curSubLocStr && curSubLocStr.includes(s.name.slice(0, 2))) {
+          markSubUnveiled(s.id);
+          unveiledSet.add(s.id);
+        }
+      });
+      const lightKey = resolveTimeLightKey(getVal(stat, '世界.当前时段', '正午'));
+      const lightCfg = LIGHT_PRESETS[lightKey] || LIGHT_PRESETS.day;
+      setHtml(
+        'v3-lighting-layer',
+        `<rect x="0" y="0" width="1000" height="563" fill="${lightCfg.svgFill}" rx="6"/>` +
+          (lightKey === 'night'
+            ? `<circle cx="910" cy="64" r="22" fill="rgba(226,232,240,0.18)"/><circle cx="916" cy="58" r="18" fill="rgba(15,23,42,0.55)"/>`
+            : '')
+      );
+      const mapBgImgEl = byId('map-bg-image');
+      if (mapBgImgEl) mapBgImgEl.style.filter = lightCfg.imgFilter;
+      setTxt('dos-light-badge', lightCfg.label);
+      if (byId('btn-v3-light')) byId('btn-v3-light').textContent = v3LightOverride === 'auto' ? `🌤️ ${lightCfg.label.split(' ')[0]}随昼夜` : `${lightCfg.label}`;
+
+      const trailIds = updateAndLoadTravelTrail(effectivePlayerNodeId);
+      const trailPts = trailIds.map((rid) => MAP_REGIONS.find((r) => r.id === rid)).filter(Boolean);
+      setHtml(
+        'v3-trail-layer',
+        trailPts.length >= 2
+          ? `<polyline points="${trailPts.map((p) => `${p.x},${p.y}`).join(' ')}" fill="none" stroke="#fde047" stroke-width="2.4" stroke-dasharray="6 4" stroke-opacity="0.82"/>` +
+              trailPts
+                .slice(0, -1)
+                .map((p, idx) => `<circle cx="${p.x}" cy="${p.y}" r="${3.2 + idx * 0.4}" fill="#fde047" fill-opacity="0.72"/>`)
+                .join('')
+          : ''
+      );
+
+      const outerFogZones = [
+        { region: '东方·大瑶圣朝', cx: 856, cy: 162, rx: 92, ry: 76, color: 'rgba(15,23,42,0.56)', stroke: 'rgba(125,211,252,0.35)' },
+        { region: '南境·妖灵大树海', cx: 526, cy: 412, rx: 102, ry: 68, color: 'rgba(24,10,32,0.56)', stroke: 'rgba(244,114,182,0.35)' },
+        { region: '西海岸·翡翠潮汐港', cx: 126, cy: 352, rx: 74, ry: 58, color: 'rgba(10,25,30,0.56)', stroke: 'rgba(52,211,153,0.35)' },
+      ];
+      setHtml(
+        'v3-fog-layer',
+        outerFogZones
+          .map((fz) => {
+            const regSubs = V3_SUB_LOCATIONS.filter((s) => s.region === fz.region);
+            const veiledCnt = regSubs.filter((s) => isOuterSubVeiled(s, stat, effectivePlayerNodeId, unveiledSet)).length;
+            if (veiledCnt === 0) return '';
+            const op = (0.28 + (veiledCnt / Math.max(1, regSubs.length)) * 0.42).toFixed(2);
+            return `<g opacity="${op}">
+              <ellipse cx="${fz.cx}" cy="${fz.cy}" rx="${fz.rx}" ry="${fz.ry}" fill="${fz.color}" stroke="${fz.stroke}" stroke-dasharray="4 4" stroke-width="1.2"/>
+              <text x="${fz.cx}" y="${fz.cy - fz.ry + 14}" text-anchor="middle" font-size="9.2" fill="#cbd5e1">🌫️ 未探明秘境 ${veiledCnt}/${regSubs.length}</text>
+            </g>`;
+          })
+          .join('')
+      );
+
+      // 2) 28 处微观子据点层（城域缩放 >=1.55 全显影，全域下仅显影当前选中区域子据点）
+      const subsForSelected = V3_SUB_LOCATIONS.filter((s) => s.region === curNode.id);
+      if (selectedSubId && !subsForSelected.some((s) => s.id === selectedSubId)) {
+        selectedSubId = '';
+      }
+      const visibleSubs = V3_SUB_LOCATIONS.filter((s) => v3MapCam.scale >= 1.55 || s.region === curNode.id);
+      const subPinsHtml = visibleSubs
+        .map((s) => {
+          const parent = MAP_REGIONS.find((r) => r.id === s.region);
+          if (!parent) return '';
+          const sx = parent.x + s.dx;
+          const sy = parent.y + s.dy;
+          const isSubSel = s.id === selectedSubId;
+          const veiled = isOuterSubVeiled(s, stat, effectivePlayerNodeId, unveiledSet);
+          const pinLabel = veiled ? `🌫️${s.name}` : `${s.icon}${s.name}`;
+          const w = measurePillW(pinLabel, 9.6);
+          return `
+            <g class="v3-sub-pin" data-subid="${esc(s.id)}" data-parent="${esc(s.region)}" opacity="${veiled && !isSubSel ? '0.74' : '1'}">
+              <line x1="${parent.x}" y1="${parent.y}" x2="${sx}" y2="${sy}" stroke="rgba(253,230,138,0.32)" stroke-width="0.9" stroke-dasharray="2 2"/>
+              <rect x="${Math.round(sx - w / 2)}" y="${Math.round(sy - 8)}" width="${w}" height="16" rx="4"
+                    fill="${isSubSel ? 'rgba(190,24,93,0.9)' : veiled ? 'rgba(15,23,42,0.92)' : 'rgba(12,18,38,0.88)'}"
+                    stroke="${isSubSel ? '#fde047' : veiled ? 'rgba(148,163,184,0.55)' : 'rgba(222,179,73,0.68)'}" stroke-width="${isSubSel ? 1.6 : 1}"/>
+              <text x="${sx}" y="${sy + 3.4}" text-anchor="middle" font-size="9.4" font-weight="700" fill="${isSubSel ? '#fff' : veiled ? '#cbd5e1' : '#fde696'}">${esc(pinLabel)}</text>
+            </g>`;
+        })
+        .join('');
+      setHtml('v3-subnodes-layer', subPinsHtml);
+
+      // 3) 27 角色实时圆框头像环绕锚点层
+      let avaIdxCounter = 0;
+      const avaPinsHtml = nodesToDraw
+        .map((r) => {
+          const list = [...(regionPresent[r.id] || []), ...(regionOffscreen[r.id] || [])];
+          if (!list.length) return '';
+          const maxShow = v3MapCam.scale >= 1.55 || r.id === curNode.id ? 6 : 3;
+          return list
+            .slice(0, maxShow)
+            .map((name, idx) => {
+              const d = npcsObj?.[name] || {};
+              const isDone = d.是否彻底臣服 === '是' || Number(d.堕落值 || 0) >= 80;
+              const isHot = Number(d.情欲值 || 0) >= 60;
+              const ringColor = isDone ? '#fde047' : isHot ? '#fb7185' : '#67e8f9';
+              const angle = (-Math.PI / 2) + (idx - (Math.min(list.length, maxShow) - 1) / 2) * 0.58;
+              const distR = r.lblPos === 'above' ? 25 : -24;
+              const ax = Math.round(r.x + Math.sin(angle) * 29);
+              const ay = Math.round(r.y + distR - Math.cos(angle) * 6);
+              const ava = eyeApi?.getAvatarInfo?.(name, d);
+              const imgUrl = ava?.avatarUrl || '';
+              const cid = `mava-${avaIdxCounter++}`;
+              const isTarget = selectedTargetNpc === name;
+              return `
+                <g class="v3-ava-pin" data-npc-pin="${esc(name)}" data-parent="${esc(r.id)}">
+                  <title>${esc(name)}（堕落${Number(d.堕落值 || 0)}% · 情欲${Number(d.情欲值 || 0)}%）</title>
+                  ${imgUrl ? `<defs><clipPath id="${cid}"><circle cx="${ax}" cy="${ay}" r="8.5"/></clipPath></defs>` : ''}
+                  <circle class="ava-ring" cx="${ax}" cy="${ay}" r="${isTarget ? 10.2 : 9.2}" fill="#0f0c1d" stroke="${isTarget ? '#ffffff' : ringColor}" stroke-width="${isTarget ? 2.4 : 1.8}"/>
+                  ${
+                    imgUrl
+                      ? `<image href="${esc(imgUrl)}" x="${ax - 8.5}" y="${ay - 8.5}" width="17" height="17" preserveAspectRatio="xMidYMin slice" clip-path="url(#${cid})"/>`
+                      : `<text x="${ax}" y="${ay + 3.2}" text-anchor="middle" font-size="8.8" font-weight="700" fill="${ringColor}">${esc(name.slice(0, 1))}</text>`
+                  }
+                </g>`;
+            })
+            .join('');
+        })
+        .join('');
+      setHtml('v3-avatars-layer', avaPinsHtml);
+
+      const displayTitle = curNode.realName || curNode.id;
+      const presList = regionPresent[curNode.id] || [];
+      const offList = regionOffscreen[curNode.id] || [];
+
+      const castSegments = [];
+      if (presList.length) castSegments.push(`🟢 在场：${presList.join('、')}`);
+      if (offList.length) castSegments.push(`🔮 已登记驻留：${offList.join('、')}`);
+      const knownSet = new Set([...presList, ...offList]);
+      const unvisitedDefaults = (curNode.defaultCast || []).filter((n) => !knownSet.has(n));
+      if (unvisitedDefaults.length) {
+        castSegments.push(`📜 情报常驻：${unvisitedDefaults.join('、')}`);
+      }
+
+      const allRegionCast = [...presList, ...offList, ...unvisitedDefaults];
+      const activeSubObj = subsForSelected.find((s) => s.id === selectedSubId) || null;
+      if (!selectedTargetNpc || !allRegionCast.includes(selectedTargetNpc)) {
+        selectedTargetNpc = (activeSubObj && allRegionCast.includes(activeSubObj.lead) ? activeSubObj.lead : allRegionCast[0]) || '';
+      }
+
+      const activeSubVeiled = activeSubObj ? isOuterSubVeiled(activeSubObj, stat, effectivePlayerNodeId, unveiledSet) : false;
+
+      // 子据点速选胶囊
+      if (subsForSelected.length) {
+        setHtml(
+          'v3-sub-chips',
+          `<button type="button" class="v3-sub-chip ${!selectedSubId ? 'active' : ''}" data-sub-pick="">📍 全区概览</button>` +
+            subsForSelected
+              .map((s) => {
+                const v = isOuterSubVeiled(s, stat, effectivePlayerNodeId, unveiledSet);
+                return `<button type="button" class="v3-sub-chip ${selectedSubId === s.id ? 'active' : ''}" data-sub-pick="${esc(s.id)}">${esc(v ? '🌫️' : s.icon)} ${esc(s.name)}</button>`;
+              })
+              .join('')
+        );
+      } else {
+        setHtml('v3-sub-chips', '');
+      }
+
+      // 行军损耗与 BG3 豁免难度读数条
+      const pForm = String(getVal(stat, '主角.基本信息.化身形态', '至高神躯真身'));
+      const isTrueBody = pForm.includes('真身') && !pForm.includes('分身');
+      const baseDc = activeSubObj ? activeSubObj.dc : isOutsideRelay ? 17 : isWeakRelay ? 14 : 13;
+      const travelCostTxt = curNode.id === effectivePlayerNodeId
+        ? '当前已在此地（0 行军损耗）'
+        : isOutsideRelay
+          ? '真身驾临消耗 8 神力（滞留 -5/轮）｜分身投射 0 离京风险'
+          : '帝国母晶网内真身瞬移 0 神力损耗';
+      setHtml(
+        'v3-cost-strip',
+        `<div>🎲 <b>星骰基准豁免 DC ${baseDc}</b> ｜ 当前化身加成：<b>${isTrueBody ? '至高真身 +4' : '神使分身 +1'}</b></div>` +
+          `<div>⚡ <b>行军与场域：</b>${esc(activeSubObj ? activeSubObj.bonus : travelCostTxt)}</div>`
+      );
+
+      // 区域人物交互锁定胶囊
+      setHtml(
+        'v3-cast-chips',
+        allRegionCast
+          .map((cn) => {
+            const cd = npcsObj?.[cn];
+            const tag = cd ? `堕${Number(cd.堕落值 || 0)}%` : '待邂逅';
+            return `<button type="button" class="v3-cast-chip ${selectedTargetNpc === cn ? 'active' : ''}" data-cast-pick="${esc(cn)}">${selectedTargetNpc === cn ? '🎯' : '✦'} ${esc(cn)} <small style="opacity:0.8;">(${tag})</small></button>`;
+          })
+          .join('')
+      );
+
+      const bannerEl = byId('dos-banner');
+      const bannerImg = byId('dos-banner-img');
+      const customSubBanner = activeSubObj ? eyeApi?.getV3Media?.(activeSubObj.id) || '' : '';
+      const bannerUrl = customSubBanner || SCENE_BANNER_URLS[curNode.id] || '';
+      if (bannerEl && bannerImg) {
+        bannerEl.classList.toggle('is-veiled', activeSubVeiled);
+        bannerImg.style.filter = activeSubVeiled ? '' : lightCfg.imgFilter;
+        if (bannerUrl) {
+          if (bannerImg.getAttribute('data-url') !== bannerUrl) {
+            bannerImg.setAttribute('data-url', bannerUrl);
+            bannerImg.onload = () => bannerEl.classList.add('on');
+            bannerImg.onerror = () => bannerEl.classList.remove('on');
+            bannerImg.src = bannerUrl;
+          }
+        } else {
+          bannerImg.removeAttribute('data-url');
+          bannerImg.removeAttribute('src');
+          bannerEl.classList.remove('on');
+        }
+      }
+
+      const fullLocTitle = activeSubObj ? `${displayTitle} · ${activeSubObj.name}${activeSubVeiled ? ' [星雾未探明]' : ''}` : displayTitle;
+      setTxt('mob-sel-name', fullLocTitle);
+      setTxt('dos-name', `${curNode.id === effectivePlayerNodeId ? '👑 [当前所在] ' : '📍 '}${fullLocTitle}`);
+      setHtml('dos-tags', `
+        <span class="dos-chip">${esc(curNode.faction)}</span>
+        <span class="dos-chip hazard">${esc(activeSubVeiled ? '🌫️ 域外黑雾笼罩 · 选点仅预览不移动' : curNode.hazard)}</span>
+      `);
+      setTxt(
+        'dos-desc',
+        activeSubObj
+          ? activeSubVeiled
+            ? `【${activeSubObj.name} · 域外星雾遮蔽】传闻由「${activeSubObj.lead}」坐镇（基准豁免 DC ${activeSubObj.dc}）。当前尚未探明内部禁制与暗线把柄——点下方「🔭 神念揭雾探明」或投射分身抵近后，即可永久点亮此秘境实景大图与专属双修机缘！`
+            : `【${activeSubObj.name} · 已探明秘境】${activeSubObj.bonus}。${curNode.desc}`
+          : curNode.desc
+      );
+      if (byId('btn-v3-scout')) byId('btn-v3-scout').style.display = activeSubVeiled ? 'inline-flex' : 'none';
+      setTxt('dos-npcs', castSegments.length ? castSegments.join(' ｜ ') : '暂无具名人物情报');
+      v2RenderDossierFront(stat, curNode.id);
+
+      const disableTravel = curNode.id === EXPEDITION_ID;
+      ['btn-map-go', 'btn-map-avatar', 'btn-map-edit', 'btn-v3-dual', 'btn-v3-bg3check', 'btn-v3-clash'].forEach((btnId) => {
+        const b = byId(btnId);
+        if (b) b.disabled = disableTravel;
+      });
+    }
+
+    function renderAll(passedVars) {
+      const stat = resolveStatData(passedVars);
+      latestStat = stat;
+
+      const activeTheme = applyTerminalTheme(stat);
+      const routeName = getVal(stat, '开局.路线名称', '群龙失首·皇廷朝议线');
+      const dateStr = getVal(stat, '世界.当前纪元日期', '帝国纪元427年');
+      const periodStr = getVal(stat, '世界.当前时段', '正午');
+      const regionStr = getVal(stat, '世界.当前区域', '帝都·神陨大皇宫');
+      const subLocStr = getVal(stat, '世界.具体位置', '');
+      const questStr = getVal(stat, '世界.核心神谕目标', '开拓泛大陆信仰版图');
+
+      const pBase = getVal(stat, '主角.基本信息', {});
+      const pStat = getVal(stat, '主角.状态', {});
+      const relics = getVal(stat, '主角.圣物栏', {});
+
+      const pwr = Math.max(0, Math.min(100, Math.round(Number(pStat.神力值 ?? 100) || 0)));
+      const load = Math.max(0, Math.min(100, Math.round(Number(pStat.神权负荷 ?? 0) || 0)));
+      const gold = Math.max(0, Math.round(Number(pStat.帝国金币 ?? 0) || 0));
+      const crys = Math.max(0, Math.round(Number(pStat.神力结晶 ?? 0) || 0));
+
+      setTxt('hd-route', `${routeName} · ${activeTheme}`);
+      setTxt('hud-time', `${dateStr} ${periodStr}`);
+      setTxt('hud-loc', subLocStr ? `${regionStr}·${subLocStr}` : regionStr);
+      setTxt('hud-pwr', `${pwr}%`);
+      const loadEl = byId('hud-load');
+      if (loadEl) {
+        loadEl.textContent = load >= 85 ? `${load}% (过载!)` : `${load}%`;
+        loadEl.className = load >= 85 ? 'warn' : 'pink';
+      }
+      setTxt('hud-gold', `${gold.toLocaleString()}金`);
+      setTxt('hud-crys', `${crys.toLocaleString()}晶`);
+
+      setTxt('g-quest', questStr);
+      setTxt('g-title', pBase.尊号 || '帝国最高神');
+      setTxt('g-form', pBase.化身形态 || '至高神躯真身');
+      setTxt('g-body', pStat.身体状态 || '神躯完满');
+      setTxt('g-outfit', pBase.衣着 || '至高神冠、神陨圣袍');
+      setTxt('g-money', `${gold.toLocaleString()} 帝国金币 / ${crys.toLocaleString()} 神力结晶`);
+      setTxt('g-pwr-txt', `${pwr}/100`);
+      if (byId('g-pwr-bar')) byId('g-pwr-bar').style.width = `${pwr}%`;
+      setTxt('g-load-txt', `${load}/100`);
+      if (byId('g-load-bar')) byId('g-load-bar').style.width = `${load}%`;
+
+      const skills = String(pBase.权柄技能 || '常识篡改, 神威降临').split(/[,，、;；]/).map((x) => x.trim()).filter(Boolean);
+      setHtml('g-skills', skills.map((s) => `<span class="dos-chip" style="border-color:var(--border-gold);color:var(--gold-light);">✦ ${esc(s)}</span>`).join(''));
+
+      const eyeForRelic = getDivineEyeApi();
+      const relicEntries = Object.entries(relics || {}).filter(([, v]) => v && Number(v.数量) > 0);
+      setTxt('cnt-relics', relicEntries.length);
+      if (relicEntries.length) {
+        setHtml(
+          'relic-tags',
+          relicEntries
+            .map(([k, v]) => {
+              const rIcon = eyeForRelic?.getRelicIcon?.(k) || '';
+              const icoHtml = rIcon ? `<img class="rel-mini-ico" src="${esc(rIcon)}" alt="" referrerpolicy="no-referrer">` : '🏺 ';
+              return `<div class="relic-tag ${selectedRelicKey === k ? 'active' : ''}" data-rk="${esc(k)}">${icoHtml}${esc(k)} x${Number(v.数量) || 1}</div>`;
+            })
+            .join('')
+        );
+      } else {
+        setHtml('relic-tags', '<span style="color:var(--muted);font-size:12px;">暂无随身特殊圣物（可通过温床双修或破阵夺取凝练）</span>');
+        if (byId('relic-detail')) byId('relic-detail').style.display = 'none';
+      }
+      setHtml(
+        'relic-codex-grid',
+        BUILTIN_8_RELICS_META.map((rm) => {
+          const u = eyeForRelic?.getV3Media?.(rm.key) || eyeForRelic?.getRelicIcon?.(rm.name) || '';
+          return `<div class="relic-codex-card">${u ? `<img src="${esc(u)}" alt="${esc(rm.name)}" referrerpolicy="no-referrer">` : '<span>🏺</span>'}<div><div style="color:var(--gold-light);font-weight:700;">${esc(rm.name)}</div><div style="color:var(--muted);font-size:10.3px;">${esc(rm.way)}</div></div></div>`;
+        }).join('')
+      );
+
+      const facList = [
+        { name: '⚙️ 神授妄星帝国（中西部 · 内藏暗雷）', val: getVal(stat, '世界.势力局势.神授妄星帝国', '绝对主导'), cls: 'gold' },
+        { name: '🗡️ 瑶华神州·大瑶圣朝（东方 · 锁龙剑阵）', val: getVal(stat, '世界.势力局势.大瑶圣朝', '敌对 · 万云关对峙'), cls: '' },
+        { name: '🌺 妖灵大树海·魔物娘联邦（南方 · 逆向噬神）', val: getVal(stat, '世界.势力局势.魔物娘联邦', '友好半臣服'), cls: 'gold' },
+        { name: '⚓ 翡翠潮汐·海洋商贸联盟（西海岸 · 断航筹码）', val: getVal(stat, '世界.势力局势.海洋商贸联盟', '中立逐利'), cls: '' },
+      ];
+      setHtml(
+        'world-factions',
+        facList
+          .map(
+            (f) => `
+          <div class="box ${f.cls}" style="margin-bottom:8px;">
+            <div class="box-title"><span>${esc(f.name)}</span></div>
+            <div style="font-size:12.5px;color:var(--text);">${esc(f.val)}</div>
+          </div>`
+          )
+          .join('')
+      );
+      setTxt('world-news', getVal(stat, '世界.势力局势.最新情报', '四方暗流涌动，静待最高神谕。'));
+      v2RenderFronts(stat);
+      v2RenderDream(stat);
+      v2ApplyRoute(stat, activeTheme);
+
+      renderNpcs(getVal(stat, 'NPC状态', {}));
+      renderMap(stat);
+    }
+
+    function setupLatestFloorGuard() {
+      try {
+        if (typeof getCurrentMessageId !== 'function' || typeof getLastMessageId !== 'function' || !window.frameElement) return;
+        const floor = getCurrentMessageId();
+        const checkLatest = () => {
+          try {
+            const lastId = getLastMessageId();
+            let keep = floor === lastId;
+            if (!keep && floor < lastId && typeof getChatMessages === 'function') {
+              const newerAi = getChatMessages(`${floor + 1}-${lastId}`, { role: 'assistant' });
+              keep = !Array.isArray(newerAi) || newerAi.length === 0;
+            }
+            window.frameElement.style.display = keep ? '' : 'none';
+          } catch (e) {}
+        };
+        checkLatest();
+        if (typeof eventOn === 'function' && typeof tavern_events !== 'undefined') {
+          [tavern_events.CHARACTER_MESSAGE_RENDERED, tavern_events.MESSAGE_DELETED].forEach((ev) => {
+            if (ev) eventOn(ev, checkLatest);
+          });
+        }
+      } catch (e) {}
+    }
+
+    function setupHostThemeObserver() {
+      try {
+        const hostDoc = window.parent?.document;
+        if (!hostDoc) return;
+        const onHostAttr = () => {
+          const nextTheme = applyTerminalTheme(latestStat);
+          const routeName = getVal(latestStat, '开局.路线名称', '群龙失首·皇廷朝议线');
+          setTxt('hd-route', `${routeName} · ${nextTheme}`);
+        };
+        const chatEl = hostDoc.getElementById('chat');
+        if (chatEl) {
+          new MutationObserver(onHostAttr).observe(chatEl, { attributes: true, attributeFilter: ['data-ag-style'] });
+        }
+        if (hostDoc.documentElement) {
+          new MutationObserver(onHostAttr).observe(hostDoc.documentElement, { attributes: true, attributeFilter: ['data-ag-style'] });
+        }
+      } catch (e) {}
+    }
+
+    async function initTerminal() {
+      setupLatestFloorGuard();
+      setupHostThemeObserver();
+      initMapBackgroundArt();
+
+      const wrapEl = byId('term-wrap');
+      const foldBtn = byId('btn-fold');
+      const brandEl = byId('brand-toggle');
+      const styleSel = byId('style-select');
+      const mapLayout = byId('map-layout');
+
+      try {
+        if (localStorage.getItem('ag_term_folded') === '1' && wrapEl) {
+          wrapEl.classList.add('collapsed');
+          if (foldBtn) foldBtn.textContent = '▸ 展开';
+        }
+        const savedStyle = localStorage.getItem('ag_style_override') || 'auto';
+        if (styleSel) styleSel.value = savedStyle;
+      } catch (e) {}
+
+      const toggleFold = () => {
+        if (!wrapEl) return;
+        const folded = wrapEl.classList.toggle('collapsed');
+        if (foldBtn) foldBtn.textContent = folded ? '▸ 展开' : '▾ 收起';
+        try { localStorage.setItem('ag_term_folded', folded ? '1' : '0'); } catch (e) {}
+      };
+      if (foldBtn) foldBtn.addEventListener('click', toggleFold);
+      if (brandEl) brandEl.addEventListener('click', toggleFold);
+
+      if (styleSel) {
+        styleSel.addEventListener('change', () => {
+          const v = styleSel.value;
+          try { localStorage.setItem('ag_style_override', v); } catch (e) {}
+          // 若是手动指定风格，立即同步父窗口 #chat 与本状态栏，0延迟双端齐变
+          try {
+            if (v !== 'auto' && VALID_STYLES.includes(v) && window.parent?.document) {
+              window.parent.document.getElementById('chat')?.setAttribute('data-ag-style', v);
+              window.parent.document.documentElement?.setAttribute('data-ag-style', v);
+            }
+          } catch (e) {}
+          if (typeof eventEmit === 'function') {
+            eventEmit('ag_style_manual_change', { style: v });
+          }
+          const applied = applyTerminalTheme(latestStat);
+          const routeName = getVal(latestStat, '开局.路线名称', '群龙失首·皇廷朝议线');
+          setTxt('hd-route', `${routeName} · ${applied}`);
+          showToast(v === 'auto' ? `🎨 已恢复跟随开局专属撞色皮肤（${applied}）` : `🎨 正文与状态栏已同步切换为\u300c${v}\u300d`);
+        });
+      }
+
+      document.querySelectorAll('.nav-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const t = btn.getAttribute('data-tab');
+          document.querySelectorAll('.nav-btn').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          document.querySelectorAll('.tab-view').forEach((v) => v.classList.remove('active'));
+          const pane = byId(t);
+          if (pane) pane.classList.add('active');
+        });
+      });
+
+      document.querySelectorAll('.f-pill').forEach((pill) => {
+        pill.addEventListener('click', () => {
+          currentFilter = pill.getAttribute('data-filter') || 'all';
+          document.querySelectorAll('.f-pill').forEach((p) => p.classList.remove('active'));
+          pill.classList.add('active');
+          renderNpcs(getVal(latestStat, 'NPC状态', {}));
+        });
+      });
+
+      document.querySelectorAll('[data-npc-view]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          npcViewMode = btn.getAttribute('data-npc-view') || 'cards';
+          syncEyeInlineView();
+        });
+      });
+
+      byId('btn-eye-portraits')?.addEventListener('click', () => {
+        const eye = getDivineEyeApi();
+        if (eye && typeof eye.openPortraitManager === 'function') eye.openPortraitManager();
+        else showToast('请确认已开启酒馆助手脚本「神权·全知圣眸与圣躯秘录引擎」。');
+      });
+
+      const openV3MediaLauncher = () => {
+        const eye = getDivineEyeApi();
+        if (eye && typeof eye.openV3MediaManager === 'function') eye.openV3MediaManager();
+        else showToast('请确认已开启酒馆助手脚本「神权·全知圣眸与圣躯秘录引擎」。');
+      };
+      byId('btn-v3-media')?.addEventListener('click', openV3MediaLauncher);
+      byId('btn-v3-media-top')?.addEventListener('click', openV3MediaLauncher);
+
+      const getChronicleApi = () => {
+        try { return window.parent?.AGChroniclePhone || window.AGChroniclePhone || null; } catch (e) { return null; }
+      };
+      byId('btn-top-chronicle')?.addEventListener('click', () => {
+        const api = getChronicleApi();
+        if (api?.openChronicle) api.openChronicle();
+        else showToast('请确认已启用酒馆助手脚本「圣典编年史 · 神念玉简与四方音律引擎」。');
+      });
+      byId('btn-top-reader')?.addEventListener('click', () => {
+        const api = getChronicleApi();
+        if (api?.openNovelReader) api.openNovelReader();
+        else showToast('请确认已启用酒馆助手脚本「圣典编年史 · 神念玉简与四方音律引擎」。');
+      });
+      byId('btn-top-comm')?.addEventListener('click', () => {
+        const api = getChronicleApi();
+        if (api?.openCommunicator) api.openCommunicator(selectedTargetNpc || '');
+        else showToast('请确认已启用酒馆助手脚本「圣典编年史 · 神念玉简与四方音律引擎」。');
+      });
+      byId('btn-v3-light')?.addEventListener('click', () => {
+        v3LightOverride = LIGHT_MODES[(LIGHT_MODES.indexOf(v3LightOverride) + 1) % LIGHT_MODES.length];
+        renderMap(latestStat);
+      });
+
+      v3BindMapCameraGestures();
+
+      document.querySelectorAll('[data-v3-zoom]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const z = Number(btn.getAttribute('data-v3-zoom')) || 1;
+          const targetNode = MAP_REGIONS.find((r) => r.id === selectedMapId) || MAP_REGIONS[0];
+          v3ZoomTo(z, z > 1 ? targetNode.x : 500, z > 1 ? targetNode.y : 281.5);
+        });
+      });
+      byId('btn-v3-zin')?.addEventListener('click', () => {
+        const targetNode = MAP_REGIONS.find((r) => r.id === selectedMapId) || MAP_REGIONS[0];
+        v3ZoomTo(v3MapCam.scale + 0.45, v3MapCam.scale < 1.15 ? targetNode.x : v3MapCam.cx, v3MapCam.scale < 1.15 ? targetNode.y : v3MapCam.cy);
+      });
+      byId('btn-v3-zout')?.addEventListener('click', () => {
+        v3ZoomTo(v3MapCam.scale - 0.45, v3MapCam.cx, v3MapCam.cy);
+      });
+
+      byId('btn-eye-modal')?.addEventListener('click', () => {
+        const eye = getDivineEyeApi();
+        if (eye && typeof eye.openModal === 'function') eye.openModal();
+        else showToast('请确认已开启酒馆助手脚本「神权·全知圣眸与圣躯秘录引擎」。');
+      });
+
+      byId('npc-grid')?.addEventListener('click', (e) => {
+        const zoomImg = e.target.closest?.('[data-eye-zoom]');
+        if (zoomImg) {
+          e.stopPropagation();
+          const eye = getDivineEyeApi();
+          if (eye && typeof eye.openPortraitLightbox === 'function') eye.openPortraitLightbox(zoomImg.getAttribute('data-eye-zoom'), latestStat);
+          return;
+        }
+        const jumpBtn = e.target.closest?.('[data-eye-jump]');
+        if (jumpBtn) {
+          e.stopPropagation();
+          const targetName = jumpBtn.getAttribute('data-eye-jump');
+          npcViewMode = 'eye';
+          syncEyeInlineView({ charName: targetName, subTab: 'codex' });
+          return;
+        }
+        const head = e.target.closest?.('.npc-head');
+        if (!head) return;
+        const card = head.closest('.npc-card');
+        const name = card?.getAttribute('data-npc');
+        if (!name) return;
+        if (foldedNpcs.has(name)) foldedNpcs.delete(name);
+        else foldedNpcs.add(name);
+        renderNpcs(getVal(latestStat, 'NPC状态', {}));
+      });
+
+      byId('continent-svg')?.addEventListener('click', (e) => {
+        if (v3DraggedRecently) return;
+        const subPin = e.target.closest?.('.v3-sub-pin');
+        if (subPin) {
+          selectedMapId = subPin.getAttribute('data-parent') || selectedMapId;
+          selectedSubId = subPin.getAttribute('data-subid') || '';
+          const subObj = V3_SUB_LOCATIONS.find((s) => s.id === selectedSubId);
+          if (subObj?.lead) selectedTargetNpc = subObj.lead;
+          renderMap(latestStat);
+          if (window.innerWidth <= 720 && mapLayout) mapLayout.classList.add('mob-open');
+          return;
+        }
+        const avaPin = e.target.closest?.('.v3-ava-pin');
+        if (avaPin) {
+          selectedMapId = avaPin.getAttribute('data-parent') || selectedMapId;
+          selectedTargetNpc = avaPin.getAttribute('data-npc-pin') || '';
+          renderMap(latestStat);
+          if (window.innerWidth <= 720 && mapLayout) mapLayout.classList.add('mob-open');
+          return;
+        }
+        const node = e.target.closest?.('.map-node');
+        if (!node) return;
+        const nextRid = node.getAttribute('data-rid') || '帝都·神陨大皇宫';
+        if (nextRid !== selectedMapId) selectedSubId = '';
+        selectedMapId = nextRid;
+        if (v3MapCam.scale >= 1.55) {
+          const rObj = MAP_REGIONS.find((r) => r.id === selectedMapId);
+          if (rObj) { v3MapCam.cx = rObj.x; v3MapCam.cy = rObj.y; v3ApplyViewBox(); }
+        }
+        renderMap(latestStat);
+        if (window.innerWidth <= 720 && mapLayout) {
+          mapLayout.classList.add('mob-open');
+        }
+      });
+
+      byId('v3-sub-chips')?.addEventListener('click', (e) => {
+        const chip = e.target.closest?.('[data-sub-pick]');
+        if (!chip) return;
+        selectedSubId = chip.getAttribute('data-sub-pick') || '';
+        const subObj = V3_SUB_LOCATIONS.find((s) => s.id === selectedSubId);
+        if (subObj?.lead) selectedTargetNpc = subObj.lead;
+        renderMap(latestStat);
+      });
+
+      byId('v3-cast-chips')?.addEventListener('click', (e) => {
+        const chip = e.target.closest?.('[data-cast-pick]');
+        if (!chip) return;
+        selectedTargetNpc = chip.getAttribute('data-cast-pick') || '';
+        renderMap(latestStat);
+      });
+
+      byId('mob-map-bar')?.addEventListener('click', () => {
+        if (mapLayout) mapLayout.classList.add('mob-open');
+      });
+
+      byId('btn-dos-close')?.addEventListener('click', () => {
+        if (mapLayout) mapLayout.classList.remove('mob-open');
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && mapLayout?.classList.contains('mob-open')) {
+          mapLayout.classList.remove('mob-open');
+        }
+      });
+
+      const resolveSelectedLocLabel = () => {
+        const subObj = V3_SUB_LOCATIONS.find((s) => s.id === selectedSubId && s.region === selectedMapId);
+        return subObj ? `${selectedMapId}·${subObj.name}` : selectedMapId;
+      };
+
+      byId('btn-map-go')?.addEventListener('click', () => {
+        if (selectedMapId === EXPEDITION_ID) return;
+        if (mapLayout) mapLayout.classList.remove('mob-open');
+        const loc = resolveSelectedLocLabel();
+        const who = selectedTargetNpc ? `，重点关注【${selectedTargetNpc}】的反应与防务态势` : '，审视当地风貌、防务态势与驻留人物反应';
+        sendSlash(`动用无上空间权柄真身驾临【${loc}】${who}。`);
+      });
+      byId('btn-map-avatar')?.addEventListener('click', () => {
+        if (selectedMapId === EXPEDITION_ID) return;
+        if (mapLayout) mapLayout.classList.remove('mob-open');
+        const loc = resolveSelectedLocLabel();
+        sendSlash(`凝聚一道神使分身悄然投射至【${loc}】，暗中体察当地局势、反制阻力${selectedTargetNpc ? `与【${selectedTargetNpc}】的动向` : '与人物动向'}。`);
+      });
+      byId('btn-map-edit')?.addEventListener('click', () => {
+        if (selectedMapId === EXPEDITION_ID) return;
+        if (mapLayout) mapLayout.classList.remove('mob-open');
+        fillSlash(`前往【${resolveSelectedLocLabel()}】${selectedTargetNpc ? `寻找【${selectedTargetNpc}】，` : '，'}`);
+      });
+
+      byId('btn-v3-dual')?.addEventListener('click', () => {
+        if (selectedMapId === EXPEDITION_ID) return;
+        if (mapLayout) mapLayout.classList.remove('mob-open');
+        const loc = resolveSelectedLocLabel();
+        const who = selectedTargetNpc ? `召见【${selectedTargetNpc}】` : '在秘境暖泉中';
+        sendSlash(`在【${loc}】${who}展开温床灵泉双修与深度侍奉，借神香交融大幅洗刷神权精神负荷、回补神力充盈度，并尝试凝练随身调教圣物。`);
+      });
+
+      byId('btn-v3-scout')?.addEventListener('click', () => {
+        if (!selectedSubId) return;
+        markSubUnveiled(selectedSubId);
+        renderMap(latestStat);
+        const loc = resolveSelectedLocLabel();
+        const who = selectedTargetNpc ? `与驻守的【${selectedTargetNpc}】` : '';
+        sendSlash(`投射一缕隐秘神念斥候潜入【${loc}】拨开域外迷雾，实地探明该秘境的防御阵眼、隐藏把柄${who}的私密动向。`);
+      });
+
+      byId('btn-v3-bg3check')?.addEventListener('click', () => {
+        if (selectedMapId === EXPEDITION_ID) return;
+        if (mapLayout) mapLayout.classList.remove('mob-open');
+        const loc = resolveSelectedLocLabel();
+        const who = selectedTargetNpc || '当地驻守核心人物';
+        sendSlash(`【星骰攻心】在【${loc}】对【${who}】发起博德之门3式二十面神陨星骰（d20）话术与威压检定：结合当前真身/分身加值、母晶神香覆盖与随驾神侍助威骰判定成败，尝试击穿其心防软肋！`);
+      });
+
+      byId('btn-v3-clash')?.addEventListener('click', () => {
+        if (selectedMapId === EXPEDITION_ID) return;
+        if (mapLayout) mapLayout.classList.remove('mob-open');
+        const loc = resolveSelectedLocLabel();
+        const who = selectedTargetNpc || (selectedMapId.includes('阿兹拉特') ? '古星骸巨像' : '沈清霜');
+        sendSlash(`【发起神威交锋】在【${loc}】对【${who}】正式开启 2.5D 神威破阵与二十面星骰正面博弈舞台！`);
+      });
+
+      byId('relic-tags')?.addEventListener('click', (e) => {
+        const tag = e.target.closest?.('.relic-tag');
+        if (!tag) return;
+        const rk = tag.getAttribute('data-rk') || '';
+        const detBox = byId('relic-detail');
+        if (selectedRelicKey === rk) {
+          selectedRelicKey = '';
+          document.querySelectorAll('.relic-tag').forEach((t) => t.classList.remove('active'));
+          if (detBox) detBox.style.display = 'none';
+        } else {
+          selectedRelicKey = rk;
+          document.querySelectorAll('.relic-tag').forEach((t) => t.classList.remove('active'));
+          tag.classList.add('active');
+          const desc = getVal(latestStat, ['主角', '圣物栏', rk, '描述'], '蕴含神权之力的器物');
+          const rIcon = getDivineEyeApi()?.getRelicIcon?.(rk) || '';
+          const thumbEl = byId('rel-thumb');
+          if (thumbEl) {
+            if (rIcon) { thumbEl.src = rIcon; thumbEl.style.display = 'block'; }
+            else { thumbEl.style.display = 'none'; }
+          }
+          setTxt('rel-name', rk);
+          setTxt('rel-desc', desc);
+          if (detBox) detBox.style.display = 'block';
+        }
+      });
+
+      byId('btn-use-relic')?.addEventListener('click', () => {
+        if (!selectedRelicKey) return;
+        fillSlash(`取出并催动圣物【${selectedRelicKey}】，对`);
+      });
+
+      document.querySelectorAll('[data-qmode]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const mode = btn.getAttribute('data-qmode');
+          if (mode === 'rest') {
+            sendSlash('返回神造樱院灵泉小憩休整，平复神权负荷并恢复神力，同时审视四方势力与各地人物的后台动态。');
+            return;
+          }
+          if (mode === 'intel') {
+            sendSlash('传召卡蜜拉暗夜情报网与斯凯加急哨站呈递最新泛大陆四方密报，核查大瑶圣朝、魔物娘联邦、西海暗拍与灰烬余火的近期异动。');
+            return;
+          }
+          if (mode === 'dream') {
+            v2OpenDreamComposer();
+            return;
+          }
+          const phMap = {
+            rewrite: '输入常识篡改对象与内容（注意目标心防与神权负荷上限）',
+            crest: '输入赐予圣眷烙印的目标角色与部位',
+          };
+          const inp = byId('qcmd-input');
+          const row = byId('qcmd-row');
+          qcmdPrefix = mode === 'rewrite' ? '催动【常识篡改】权柄：' : '催动【圣眷烙印】权柄：';
+          if (inp) inp.placeholder = phMap[mode] || '输入神谕内容';
+          if (row) row.style.display = 'flex';
+          if (inp) inp.focus();
+        });
+      });
+
+      byId('qcmd-send')?.addEventListener('click', () => {
+        const inp = byId('qcmd-input');
+        const row = byId('qcmd-row');
+        const val = (inp?.value || '').trim();
+        if (!val) return;
+        sendSlash(qcmdPrefix + val);
+        if (inp) inp.value = '';
+        if (row) row.style.display = 'none';
+      });
+
+      byId('qcmd-input')?.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') byId('qcmd-send')?.click();
+      });
+
+      const syncInitialMapSelection = (st) => {
+        const rawR = getVal(st, '世界.当前区域', '帝都·神陨大皇宫');
+        const rawS = getVal(st, '世界.具体位置', '');
+        const m = matchRegionId(`${rawR} ${rawS}`);
+        selectedMapId = m || (String(rawR || '').trim() ? EXPEDITION_ID : '帝都·神陨大皇宫');
+      };
+
+      latestStat = resolveStatData();
+      syncInitialMapSelection(latestStat);
+      renderAll();
+
+      if (typeof waitGlobalInitialized === 'function') {
+        try {
+          await waitGlobalInitialized('Mvu');
+          latestStat = resolveStatData();
+          syncInitialMapSelection(latestStat);
+          renderAll();
+
+          if (typeof eventOn === 'function') {
+            if (typeof Mvu !== 'undefined' && Mvu?.events?.VARIABLE_UPDATE_ENDED) {
+              eventOn(Mvu.events.VARIABLE_UPDATE_ENDED, (vars) => {
+                const st = getVal(vars, 'stat_data');
+                if (st) syncInitialMapSelection(st);
+                renderAll(vars);
+              });
+            }
+            eventOn('ag_stat_synced', (payload) => {
+              const st = getVal(payload, 'stat_data');
+              if (st) syncInitialMapSelection(st);
+              renderAll(payload);
+            });
+            eventOn('ag_portraits_updated', () => {
+              renderNpcs(getVal(latestStat, 'NPC状态', {}));
+              renderMap(latestStat);
+            });
+            eventOn('ag_v3_media_updated', () => {
+              initMapBackgroundArt();
+              renderMap(latestStat);
+            });
+            if (typeof tavern_events !== 'undefined' && tavern_events.MESSAGE_SWIPED) {
+              eventOn(tavern_events.MESSAGE_SWIPED, () => setTimeout(() => renderAll(), 80));
+            }
+          }
+        } catch (err) {
+          console.warn('[神权终端] Mvu 监听跳过:', err);
+        }
+      }
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', () => { initTerminal().catch(console.error); });
+    } else {
+      initTerminal().catch(console.error);
+    }
+  </script>
+</body>
+</html>

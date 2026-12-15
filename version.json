@@ -1,0 +1,210 @@
+{
+  "name": "Innerworld · Official Hot-Update & Asset Repository",
+  "project": "Innerworld",
+  "author": "777 (QiQiQi)",
+  "license": "Proprietary — All Rights Reserved",
+  "copyright": "Copyright (c) 2026 777 (QiQiQi). All Rights Reserved.",
+  "antiRippingNotice": "Unauthorized card ripping, unpacking, decompilation, reverse engineering, scraping, asset/prompt extraction, repackaging, redistribution, resale, or AI model training using Innerworld is strictly prohibited without prior written permission from the author, 777 (QiQiQi).",
+  "version": "3.3.1",
+  "tag": "v3.3.1",
+  "updatedAt": "2026-12-16T05:55:18+08:00",
+  "repo": "https://github.com/Pancho-P/Innerworld",
+  "cdnBase": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1",
+  "pagesLoaderUrl": "https://pancho-p.github.io/Innerworld/loader.js",
+  "jsdelivrLoaderUrl": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@main/loader.js",
+  "counts": {
+    "audioTracks": 17,
+    "audioTotalBytes": 11933213,
+    "imageHostUrls": 34,
+    "embeddedRelics": 8,
+    "characters": 27,
+    "hotScripts": 5,
+    "uiTemplates": 4
+  },
+  "files": {
+    ".gitignore": {
+      "bytes": 58,
+      "sha256": "c0415c839545eb9d12901b93039bbde8ed58c1b7338282cb482e180b0d2501ea"
+    },
+    "assets/v3_audio/amb_east_bamboo_snow.mp3": {
+      "bytes": 360848,
+      "sha256": "e83627d131115009a4bb9f7943f82a8a89fd79fb841150786459f2f852b11014"
+    },
+    "assets/v3_audio/amb_palace_incense.mp3": {
+      "bytes": 360848,
+      "sha256": "78112ac924fecfc324faa46dc29197fc73d1440b61f052ab37bac91fbed65600"
+    },
+    "assets/v3_audio/amb_south_night_forest.mp3": {
+      "bytes": 360848,
+      "sha256": "194d609a9e194da549a50bf3a58711c62b1d914fced1a8b052891a5092e37fcd"
+    },
+    "assets/v3_audio/amb_west_harbor_tide.mp3": {
+      "bytes": 360848,
+      "sha256": "db22189764dcf655e250f27a2ab7740eb5d3d91cca6695fa613230bad1a60a77"
+    },
+    "assets/v3_audio/bgm_divine_clash.mp3": {
+      "bytes": 1473132,
+      "sha256": "ec3b8a221f8234748f87ce2eaf76016a85cd2f9ba681fe15206f6f2bb8173c1d"
+    },
+    "assets/v3_audio/bgm_dual_spring.mp3": {
+      "bytes": 1473120,
+      "sha256": "5da6ccec6d3c38c495b32f2be0b4f223fef4f068f32cab2fbe54b07cb46d6f9f"
+    },
+    "assets/v3_audio/bgm_east.mp3": {
+      "bytes": 1473135,
+      "sha256": "d0dbe6f251ecd4b6ef6e34ad93c517eedae172d16cfeed148865178e80a8aa6b"
+    },
+    "assets/v3_audio/bgm_empire.mp3": {
+      "bytes": 1473134,
+      "sha256": "dc42148313a76922416282668f3db5d4e5aa62fa2856d8a56924b0e12fcf113a"
+    },
+    "assets/v3_audio/bgm_north.mp3": {
+      "bytes": 1473136,
+      "sha256": "571b9561bd4917567f665b3da376dc7c2dffcc3591ac919c32fba9f7b6a1c63f"
+    },
+    "assets/v3_audio/bgm_south.mp3": {
+      "bytes": 1473130,
+      "sha256": "28b677c52c7e92432baea50e339a00cb912b53039bf91ecdda6cb7c0879ca7de"
+    },
+    "assets/v3_audio/bgm_west.mp3": {
+      "bytes": 1473140,
+      "sha256": "440d3ed8b7393f73b7ac19fee6adf219df96403516f4eb1bdb8a19b71ddfbcab"
+    },
+    "assets/v3_audio/MANIFEST.txt": {
+      "bytes": 2117,
+      "sha256": "4d315c725dcde12cd93a75f35441a97859924893470203ad82c89414b2d3d810"
+    },
+    "assets/v3_audio/sfx_d20_roll.mp3": {
+      "bytes": 23449,
+      "sha256": "10afba741f5dbedb7eb07dc9c3d976acded72d3bcb93a2c63a2281713bce50b8"
+    },
+    "assets/v3_audio/sfx_divine_crest.mp3": {
+      "bytes": 36406,
+      "sha256": "d0f18e1953113b31625ea1b3054778c756edcc7790cecaf9a9cdc2f122d1ef97"
+    },
+    "assets/v3_audio/sfx_lust_overload.mp3": {
+      "bytes": 29719,
+      "sha256": "29dbc5293ed5c247bd8eb6b097f291594d4a42e681bef32271a2fe09d2862ca3"
+    },
+    "assets/v3_audio/sfx_nat1_backlash.mp3": {
+      "bytes": 26793,
+      "sha256": "3bbd5c3831947330e244e8b48cd30f13254d110ec3febd2349af7fbf348670f2"
+    },
+    "assets/v3_audio/sfx_nat20_miracle.mp3": {
+      "bytes": 36406,
+      "sha256": "74569002fb17f352edc6bec18a8403e55e950b0a1dbdd74dd4f36ebbafc79f97"
+    },
+    "assets/v3_audio/sfx_ward_shatter.mp3": {
+      "bytes": 25121,
+      "sha256": "2f89e3ccb1bdda3220db11cef3196e80682453878f0043843b7ee4b6c0d299d2"
+    },
+    "COPYRIGHT.md": {
+      "bytes": 2308,
+      "sha256": "095dbc57e4577fdb5bc4396cd44eb65f8f35caa5bfd7c3712b4599553421b17f"
+    },
+    "data/character_portraits.json": {
+      "bytes": 158266,
+      "sha256": "c8d6c142d4138021c888bfb1faa9750872178a758e9954348407d3a78dd4593f"
+    },
+    "data/COPYRIGHT.txt": {
+      "bytes": 2257,
+      "sha256": "7dab5df78bbecb7b84de8f97e3a8264781a479e33c6658bb5a70b58dff8460fc"
+    },
+    "data/decree_openings.json": {
+      "bytes": 47557,
+      "sha256": "8b4a524273f660fe585a03e53f9d53e84663c8b374126a44ab9dd864db9677cd"
+    },
+    "data/v3_audio_manifest.json": {
+      "bytes": 5019,
+      "sha256": "3b52a86af2ad3104fecce848e175bc51acf175af079890818758f60906ef89b1"
+    },
+    "data/v3_embedded_relics.json": {
+      "bytes": 33204,
+      "sha256": "a1683f097fea53039d645860f47105538f5649e6344116fb1b3e96a5af7e6bce"
+    },
+    "data/v3_image_host_urls.json": {
+      "bytes": 3948,
+      "sha256": "94a3c51c2a9fca8c80bad8aaa64f90d3745af183a6bdbffed4ee5f81cbc2d564"
+    },
+    "docs/27角色气质姿势专属立绘生图提示词全案_V3.3.md": {
+      "bytes": 222595,
+      "sha256": "8f4471136f041c1ced8808de4d4a57b692feab0346d131b5b09024a4ed7b7a2c"
+    },
+    "docs/V3.3_玩法D_动态氛围音轨与音效生成提示词档案.md": {
+      "bytes": 11276,
+      "sha256": "8eadd709453ba3eef03f045d617d5c63f1b86c316cd71b3871c2c6ee51225653"
+    },
+    "LICENSE": {
+      "bytes": 2257,
+      "sha256": "7dab5df78bbecb7b84de8f97e3a8264781a479e33c6658bb5a70b58dff8460fc"
+    },
+    "loader.js": {
+      "bytes": 1872,
+      "sha256": "698e5a9323ce156a502134d2340d06f9bc6cde60027c442b126749e10fdc3bda"
+    },
+    "loaders/02_mvu_zod_schema.js": {
+      "bytes": 992,
+      "sha256": "270498d9060664dabe629c83d681ac510af14f7c8169a78895a7d3338a98e97e"
+    },
+    "loaders/03_divine_engine.js": {
+      "bytes": 990,
+      "sha256": "f26d3f6274f9d3ebdf32c05387fbd002be38a6b61be0e31fdb5a15e924f2cb95"
+    },
+    "loaders/04_theme_beautifier.js": {
+      "bytes": 996,
+      "sha256": "d9ed414e2e2becb080af48fe81c981523206ed9000ec0efe5e15f502fe040815"
+    },
+    "loaders/05_divine_eye_codex.js": {
+      "bytes": 996,
+      "sha256": "6423196a71b8fde4158cc41c2c9fe31a6a20dbe385b4caa1a23ed0cabad7a987"
+    },
+    "loaders/06_chronicle_and_communicator.js": {
+      "bytes": 1016,
+      "sha256": "f4df90d3e72cd71d6c38bb89da0c8f2b765277af95faf57fb130c8d813ca020c"
+    },
+    "README.md": {
+      "bytes": 6455,
+      "sha256": "6d8dee821352bf0e878a41aa88f9e991495a9e214fe95b9e54e453b085f9b969"
+    },
+    "release.js": {
+      "bytes": 2007,
+      "sha256": "660b6c569f389b5f7d8c0026ca8782337b93b92d8a065f6ee8f544f10eda16a8"
+    },
+    "scripts/02_mvu_zod_schema.js": {
+      "bytes": 6106,
+      "sha256": "453d04aaa34dbc67ea2d9b0df97bfd7a760333aac13b623482c01c12a23342f8"
+    },
+    "scripts/03_divine_engine.js": {
+      "bytes": 53598,
+      "sha256": "7326f3c4ff8ea3ca5e56ee173f1c58346b913cae9cc4d4994bb3a5b315692312"
+    },
+    "scripts/04_theme_beautifier.js": {
+      "bytes": 80304,
+      "sha256": "914bb989e32cb6386628edfd8a46c18480e5cbefb96b73ebc7935b879205ae7c"
+    },
+    "scripts/05_divine_eye_codex.js": {
+      "bytes": 356171,
+      "sha256": "eee323f0ec9ab5fe8497c40f7d19511d6b3ef56cc8b2964b3b0d75de21c81562"
+    },
+    "scripts/06_chronicle_and_communicator.js": {
+      "bytes": 75474,
+      "sha256": "87152db21eec2b33a213b931c2f99203a352c25b29b9ae0360ca2c1d8114e9da"
+    },
+    "ui/divine_clash.html": {
+      "bytes": 100205,
+      "sha256": "21f5925a8118ced50455c61194be0f2b8c135849ffb55fdd6fcc31388ed381cd"
+    },
+    "ui/homepage.html": {
+      "bytes": 94028,
+      "sha256": "21655ab11607ded2441e2521b86e2b51da5e54ffb2f6ca76cd77d5fdac60deba"
+    },
+    "ui/statusbar.html": {
+      "bytes": 174252,
+      "sha256": "269b811c5946c7b9d9538a803c65601dd71bfb7c0101fe6ada4fb43e7456a049"
+    },
+    "ui/statusbar_mobile.html": {
+      "bytes": 172088,
+      "sha256": "6c239169ed0b847c8fe0bf74ee7e6cb9fa9624bcf6bc815557b70d0bd1dbf94b"
+    }
+  }
+}
