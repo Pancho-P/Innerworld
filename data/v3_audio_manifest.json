@@ -7,95 +7,95 @@
   "bgm": {
     "bgm_empire": {
       "label": "帝都三枢 · 黄铜蒸汽与神圣管风琴",
-      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/bgm_empire.mp3",
+      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/bgm_empire.mp3",
       "sizeBytes": 1473134
     },
     "bgm_east": {
       "label": "东州大瑶 · 孤峰寒雪与太清古琴",
-      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/bgm_east.mp3",
+      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/bgm_east.mp3",
       "sizeBytes": 1473135
     },
     "bgm_south": {
       "label": "南境树海 · 绯月幽林与魅惑竖琴",
-      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/bgm_south.mp3",
+      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/bgm_south.mp3",
       "sizeBytes": 1473130
     },
     "bgm_west": {
       "label": "西海潮汐港 · 黄金海风与暗巷鲁特琴",
-      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/bgm_west.mp3",
+      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/bgm_west.mp3",
       "sizeBytes": 1473140
     },
     "bgm_north": {
       "label": "北境阿兹拉特 · 焦土熔炉与星骸低鸣",
-      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/bgm_north.mp3",
+      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/bgm_north.mp3",
       "sizeBytes": 1473136
     },
     "bgm_dual_spring": {
       "label": "温床双修 · 灵樱暖泉与神香靡音",
-      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/bgm_dual_spring.mp3",
+      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/bgm_dual_spring.mp3",
       "sizeBytes": 1473120
     },
     "bgm_divine_clash": {
       "label": "2.5D 神威破阵 · 星骰博弈紧凑战曲",
-      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/bgm_divine_clash.mp3",
+      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/bgm_divine_clash.mp3",
       "sizeBytes": 1473132
     }
   },
   "ambient": {
     "amb_palace_incense": {
       "label": "皇宫/修道院 · 圣香炉火与钟摆滴答",
-      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/amb_palace_incense.mp3",
+      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/amb_palace_incense.mp3",
       "sizeBytes": 360848
     },
     "amb_east_bamboo_snow": {
       "label": "万云关/白玉京 · 关山风雪与剑鸣",
-      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/amb_east_bamboo_snow.mp3",
+      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/amb_east_bamboo_snow.mp3",
       "sizeBytes": 360848
     },
     "amb_south_night_forest": {
       "label": "妖灵大树海 · 暖泉水声与夜林虫鸣",
-      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/amb_south_night_forest.mp3",
+      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/amb_south_night_forest.mp3",
       "sizeBytes": 360848
     },
     "amb_west_harbor_tide": {
       "label": "翡翠潮汐港 · 海浪拍岸与远航船铃",
-      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/amb_west_harbor_tide.mp3",
+      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/amb_west_harbor_tide.mp3",
       "sizeBytes": 360848
     }
   },
   "sfx": {
     "sfx_d20_roll": {
       "label": "二十面星骰清脆滚动落盘",
-      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/sfx_d20_roll.mp3",
+      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/sfx_d20_roll.mp3",
       "sizeBytes": 23449
     },
     "sfx_nat20_miracle": {
       "label": "NAT 20 至高神迹圣咏金钟",
-      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/sfx_nat20_miracle.mp3",
+      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/sfx_nat20_miracle.mp3",
       "sizeBytes": 36406
     },
     "sfx_nat1_backlash": {
       "label": "NAT 1 禁制反噬碎裂低震",
-      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/sfx_nat1_backlash.mp3",
+      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/sfx_nat1_backlash.mp3",
       "sizeBytes": 26793
     },
     "sfx_ward_shatter": {
       "label": "护体灵甲崩解与裂帛破衣",
-      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/sfx_ward_shatter.mp3",
+      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/sfx_ward_shatter.mp3",
       "sizeBytes": 25121
     },
     "sfx_lust_overload": {
       "label": "100% 极乐过载心跳潮涌",
-      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/sfx_lust_overload.mp3",
+      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/sfx_lust_overload.mp3",
       "sizeBytes": 29719
     },
     "sfx_divine_crest": {
       "label": "圣眷烙印铭刻神威共鸣",
-      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/sfx_divine_crest.mp3",
+      "url": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/sfx_divine_crest.mp3",
       "sizeBytes": 36406
     }
   },
-  "_cdnBase": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio",
+  "_cdnBase": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio",
   "_updated": "2026-12-16",
-  "_tag": "v3.3.1"
+  "_tag": "v3.3.2"
 }

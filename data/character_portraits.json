@@ -17,14 +17,14 @@
       "physique": "178cm / 65kg · L罩杯壮美巨乳、纤细束腰与饱满龙臀 · 银白龙尾",
       "appearance": "瀑布银发编织皇权龙晶，金色竖瞳威仪万千，黑金镂空龙鳞皇室礼裙与古龙皇冠",
       "promptHint": "1girl, solo, adult woman, 24-year-old appearance primordial silver dragon empress, cascading ankle-length platinum silver hair braided with glowing gold dragon crystals, small translucent crystalline silver dragon horns, ornate ancient gold dragon crown, piercing golden vertical slit dragon eyes with faint possessive glint, tall glamorous voluptuous hourglass figure, huge breasts, narrow waist, wide curvy hips, black and gold cutout dragon-scale royal evening gown with high side slit, engraved golden divine collar around neck, thick shimmering silver-white dragon tail curving into foreground, gothic steampunk obsidian-brass throne room, dramatic stained-glass golden sunbeams, floating dust motes",
-      "weakSpot": "银白龙尾尾根与龙角敏感带；极度在意独宠地位，一提后宫争宠瞬间破防",
+      "weakSpot": "银白龙尾尾根与龙角敏感带；极度在意独宠地位，一提旁人抢走第一独宠便瞬间破防",
       "resonance": "太古龙皇圣源 · 帝都真身神力回补 +35%，皇廷威压全域增幅",
       "frontLink": "帝国内政 · 压制教工预算争端与清剿灰烬余火",
       "portraits": {
-        "default": "",
-        "aroused": "",
-        "subjugated": "",
-        "damaged": ""
+        "default": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/astrea_default.webp",
+        "aroused": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/astrea_aroused.webp",
+        "subjugated": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/astrea_subjugated.webp",
+        "damaged": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/astrea_damaged.webp"
       },
       "promptZh": "一位外表约24岁、威仪与魅惑并存的太古银龙女帝（成年女性），瀑布般直垂脚踝的铂金银白长发间编织着微光皇权龙晶，头生小巧剔透银白龙角并戴精致古龙黄金皇冠，金色竖瞳深邃威严又暗藏一丝独占欲；高挑壮美的极致沙漏曲线，身穿黑金镂空龙鳞刺绣高开衩皇室礼裙，颈间佩戴神赐纯金圣环，粗壮流光的银白龙尾绕过身侧蜿蜒至前景；背景为哥特式黑曜石黄铜齿轮皇宫宝座厅，彩绘琉璃窗洒下神圣金色光柱。",
       "statePrompts": {
@@ -67,10 +67,10 @@
       "resonance": "阿斯托利亚母晶谐振 · 魔导器械增效与圣晶产能 +30%",
       "frontLink": "帝国内政 / 西海断航 · 教工圣晶配额之争与追查叛逃技师诺拉",
       "portraits": {
-        "default": "",
-        "aroused": "",
-        "subjugated": "",
-        "damaged": ""
+        "default": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/liliya_default.webp",
+        "aroused": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/liliya_aroused.webp",
+        "subjugated": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/liliya_subjugated.webp",
+        "damaged": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/liliya_damaged.webp"
       },
       "promptZh": "一位28岁冷艳干练的成年白狐兽人财阀女爵兼首席工程师，顺滑银白长发，头顶一对敏锐警觉的雪白毛绒狐耳，身后蓬松巨大的纯白狐尾打理得一丝不苟，锐利金色竖瞳配鲜艳红唇；高挑火辣的丰满沙漏曲线，黑金贵族军工长风衣半敞披肩，内搭宛如天文钟机芯般精密的黄铜齿轮谐振束缚胸衣，锁骨下贴身细链悬着一枚温热『零号金钥匙』，戴黑丝绒半指手套；背景为维多利亚蒸汽黄铜魔导试作室，石英管道流淌暖金微光。",
       "statePrompts": {
@@ -113,10 +113,10 @@
       "resonance": "熔炉龙血炎核 · 战场毁灭威能与神力转化倍率 +30%",
       "frontLink": "帝国内政 · 镇压北境坠星裂隙与古星骸异动",
       "portraits": {
-        "default": "",
-        "aroused": "",
-        "subjugated": "",
-        "damaged": ""
+        "default": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/ignis_default.webp",
+        "aroused": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/ignis_aroused.webp",
+        "subjugated": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/ignis_subjugated.webp",
+        "damaged": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/ignis_damaged.webp"
       },
       "promptZh": "一位26岁高挑健美、充满爆发力美感的上古红龙血裔女大统帅，狂野飞扬的烈焰赤红长发，头生暗红弯曲龙角，坦荡炽热的金色龙瞳；流畅马甲腹肌线条与壮美丰腴胸臀兼具的女武神体魄，白皙滚烫肌肤隐现发光熔岩星律魔纹，身披暗红龙鳞重装肩甲、赤金锁子束胸战衣与猎猎战披，身后摆动赤红鳞尾，配暗金符文重剑；背景为北境紫雷翻涌、火星飞舞的焦土浮空古祭坛。",
       "statePrompts": {
@@ -159,10 +159,10 @@
       "resonance": "圣光财库祝福 · 帝国金币与圣晶奉献效率 +25%",
       "frontLink": "帝国内政 / 西海断航 · 统筹万云关军费与翡翠银行圣晶对冲",
       "portraits": {
-        "default": "",
-        "aroused": "",
-        "subjugated": "",
-        "damaged": ""
+        "default": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/seraphina_default.webp",
+        "aroused": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/seraphina_aroused.webp",
+        "subjugated": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/seraphina_subjugated.webp",
+        "damaged": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/seraphina_damaged.webp"
       },
       "promptZh": "一位外表约30岁、圣洁温婉却精明算无遗策的六翼高等天使帝国财政总长，柔顺璀璨的金色长发，慈悲清澈的碧蓝眼眸，背后三对洁白硕大的圣光羽翼错落舒展；成熟丰腴的圣洁沙漏曲线，身穿白金圣纹露肩司库官礼袍与半透丝绸束腰长裙，左臂托抱烫金白金账簿、右手轻执金羽账册笔；背景为阳光穿透彩绘穹顶的金碧辉煌皇家司库大殿。",
       "statePrompts": {
@@ -205,10 +205,10 @@
       "resonance": "疾风传讯神翼 · 跨区调度耗时减半，紧急军情先手预警",
       "frontLink": "东州破阵 · 万云关与帝都间的极速军情传讯枢纽",
       "portraits": {
-        "default": "",
-        "aroused": "",
-        "subjugated": "",
-        "damaged": ""
+        "default": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/skye_default.webp",
+        "aroused": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/skye_aroused.webp",
+        "subjugated": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/skye_subjugated.webp",
+        "damaged": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/skye_damaged.webp"
       },
       "promptZh": "一位19岁成年疾风哈比皇室特级专使，清爽凌乱的天蓝色短发，晴空般清亮爱笑的蔚蓝大眼，额前推着别有一朵新鲜小野花的黄铜风语护目镜，背后生有一对强劲华美的青岚色巨翼；娇小轻盈却充满运动紧实弹性曲线的饱满身材，身穿露腰防风棕色皮质信使短夹克、高弹紧身运动抹胸与短裤，携带加急秘银密信筒；背景为刺破万里云海的高耸哥特钟塔石台。",
       "statePrompts": {
@@ -251,10 +251,10 @@
       "resonance": "暗夜谍网共鸣 · 提前洞悉四方暗探动向与反抗网破绽",
       "frontLink": "帝国内政 · 追查灰烬余火内鬼与统筹全大陆情报暗线",
       "portraits": {
-        "default": "",
-        "aroused": "",
-        "subjugated": "",
-        "damaged": ""
+        "default": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/carmilla_default.webp",
+        "aroused": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/carmilla_aroused.webp",
+        "subjugated": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/carmilla_subjugated.webp",
+        "damaged": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/carmilla_damaged.webp"
       },
       "promptZh": "一位外表约25岁、古典油画贵妇气质的五百年古血族女伯爵暗夜大臣，乌黑浓郁的大波浪长卷发，深邃如陈年红酒的血红眼眸，冷白微凉如瓷的无瑕雪肤；丰满婀娜的古典沙漏曲线，身穿维多利亚哥特风暗夜黑丝绒高领开胸伯爵长裙（内衬暗绯丝绸），深邃胸口缀血玉蔷薇胸针，戴黑色蕾丝长手套，执水晶红酒杯与黑蔷薇火漆密卷；背景为猩红烛影摇曳的哥特石柱暗阁，浓郁巴洛克明暗光影。",
       "statePrompts": {
@@ -264,7 +264,7 @@
         },
         "aroused": {
           "en": "intimate candlelit close-up, cool porcelain cheeks tinted with rare vivid crimson blood-blush, glowing red eyes half-lidded with deep thermal yearning, pulling off one black lace glove with her teeth slightly or pressing cool bare fingertips against her own slender pale neck, plunging black velvet collar loosened, warm firelight flickering on pale curves",
-          "zh": "动情（退套抚颈·冷玉贪温）：暗阁烛光近景，冷白雪颜罕见浮现妖艳血色红晕，血瞳在暖烛影中亮起醉人光泽，黑蕾丝手套褪至腕际，纤指轻抚微凉雪白颈侧流露如夜猫般贪恋滚烫体温的微醺痴念"
+          "zh": "动情（退套抚颈·冷玉贪温）：哥特密室烛光近景，冷白雪颜罕见浮现妖艳血色红晕，血瞳在暖烛影中亮起醉人光泽，黑蕾丝手套褪至腕际，纤指轻抚微凉雪白颈侧流露如夜猫般贪恋滚烫体温的微醺痴念"
         },
         "damaged": {
           "en": "dramatic chiaroscuro medium shot, torn Victorian black-velvet plunging countess gown ripped across bodice, cracked blood-ruby rose brooch dangling, partially exposed sheer black lace corset and flawless pale porcelain cleavage glistening with fine sweat, dark wavy curls tousled across bare shoulder, crimson eyes dilated in startled flushed thirst",
@@ -297,10 +297,10 @@
       "resonance": "深渊军威沸腾 · 战斗统御增幅，抵御南境魔网排斥",
       "frontLink": "南境噬神 · 统御南方军团牵制大树海与绯月防线",
       "portraits": {
-        "default": "",
-        "aroused": "",
-        "subjugated": "",
-        "damaged": ""
+        "default": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/lilith_default.webp",
+        "aroused": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/lilith_aroused.webp",
+        "subjugated": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/lilith_subjugated.webp",
+        "damaged": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/lilith_damaged.webp"
       },
       "promptZh": "一位外表约27岁、火辣霸烈的深渊恶魔公爵兼帝国军务女元帅，浓烈嚣张的紫罗兰长发，极具侵略性的金色竖瞳，头生光洁黑曜石恶魔弯角，身后甩动桃心尖端魅魔长尾；高挑火爆的极致丰满身材，身穿紫黑金边高开衩军装裙与猎猎元帅披风，内搭深紫暗纹交叉皮带束胸衣，肩缀金穗公爵肩章，执指挥马鞭与军用银酒壶；背景为暗紫火光跃动的前线统帅大帐。",
       "statePrompts": {
@@ -343,10 +343,10 @@
       "resonance": "神造樱院灵泉 · 双倍洗刷主角神权负荷，稳定帝国信仰根基",
       "frontLink": "帝国内政 · 维系中央教会民心与化解教工路线撕裂",
       "portraits": {
-        "default": "",
-        "aroused": "",
-        "subjugated": "",
-        "damaged": ""
+        "default": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/evelyn_default.webp",
+        "aroused": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/evelyn_aroused.webp",
+        "subjugated": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/evelyn_subjugated.webp",
+        "damaged": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/evelyn_damaged.webp"
       },
       "promptZh": "一位外表约20岁、气质空灵纯净的千年高阶精灵最高圣女，直垂脚踝的流光银白长发，澄澈温润如林间祖母绿的眼眸，修长精致的敏感精灵尖耳耳尖微粉，头戴永不凋谢的灵樱花冠；修长纤柔却胸怀温软饱满的仙姿体态，身穿镶金丝半透白纱祈育最高圣女教袍，赤足立于暖泉青石畔；背景为午后金色逆光与漫天粉白灵樱飞舞的神造樱院。",
       "statePrompts": {
@@ -389,10 +389,10 @@
       "resonance": "百年冰酒微醺 · 舒缓神权负荷，提供西境隐秘行宫与商路暗哨",
       "frontLink": "帝国内政 · 揭露金麦酒窖西海木桶走私退魔弹与破障符暗线",
       "portraits": {
-        "default": "",
-        "aroused": "",
-        "subjugated": "",
-        "damaged": ""
+        "default": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/cecilia_default.webp",
+        "aroused": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/cecilia_aroused.webp",
+        "subjugated": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/cecilia_subjugated.webp",
+        "damaged": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/cecilia_damaged.webp"
       },
       "promptZh": "一位29岁风韵醇熟的酿酒贵族遗孀女庄主，琥珀金色大波浪长卷发慵懒披散雪白肩头，眼角带一点精致泪痣、眼尾天生泛着三分微醺醉意的暖褐色温柔眼眸；如熟透黑皮诺葡萄般丰腴饱满的成熟沙漏身材，身穿深勃艮第酒红丝绒一字肩束腰晚礼裙（镶香槟金蕾丝），颈戴琥珀葡萄藤项链，贴身金链悬着一枚纯金酒窖总钥匙；背景为晚霞洒金的哥特石砌皇家酒庄露台与麦浪。",
       "statePrompts": {
@@ -429,18 +429,18 @@
       "age": "32岁（年轻丰熟人妻导师）",
       "race": "神恩村帝国人类",
       "physique": "168cm / 62kg · H罩杯沉甸坠感巨乳、极细腰肢与宽硕安产型葫芦臀",
-      "appearance": "柔媚瓜子脸、羊脂白肌泛酡红、水雾慈爱媚眼，深棕半盘编发点缀银环，胸腹镂空圣礼修女长裙",
+      "appearance": "柔媚精致的椭圆脸庞、瓷白肌肤泛暖粉红晕、水雾慈爱媚眼，深棕半盘编发点缀银环，胸腹镂空圣礼修女长裙",
       "promptHint": "1girl, solo, adult woman, 32-year-old mature voluptuous married abbey chief priestess mentor, soft refined oval face, fair jade-like porcelain skin with warm peach blush, half-lidded misty affectionate seductive eyes, full glossy lips, dark brown hair styled in an elegant dignified half-up braided coiffure adorned with a polished silver mentor ring, lush heavy motherly hourglass figure, huge heavy H-cup breasts, slender waist, wide curvy maternal hips, ornate white-and-gold ceremonial chief abbess long dress with tasteful sacred diamond-cutout chest and waist panels, warm glowing beeswax candlelit stone abbey inner sanctuary, velvet drapes",
       "weakSpot": "丰腴腰侧与护食胜负欲；绝不容忍晚辈或酒庄主抢走西境首席侍奉权",
       "resonance": "西境圣礼首席 · 稳定边陲弱中继塔区域信仰向心力",
-      "frontLink": "帝国内政 · 执掌神恩圣礼修道院并与塞西莉亚暗争迎驾头筹",
+      "frontLink": "帝国内政 · 执掌神恩圣礼修道院并与塞西莉亚暗争款待神驾的首席之位",
       "portraits": {
-        "default": "",
-        "aroused": "",
-        "subjugated": "",
-        "damaged": ""
+        "default": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/hera_default.webp",
+        "aroused": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/hera_aroused.webp",
+        "subjugated": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/hera_subjugated.webp",
+        "damaged": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/hera_damaged.webp"
       },
-      "promptZh": "一位32岁风韵熟透、雍容端庄的修道院人妻首席指导司铎美妇，柔媚瓜子脸庞、羊脂白玉肌肤泛着淡淡桃花红晕，水雾潋滟的柔和媚眼与丰润红唇，深棕色长发挽成慈悲端庄的半盘编发并点缀首席银环；极具成熟坠感韵味的丰腴沙漏身材配极细腰肢与安产型圆臀，身穿白金镶边、胸口与腰腹精心圣礼镂空剪裁的首席修女长裙；背景为蜂蜡烛火温暖摇曳的哥特修道院内堂。",
+      "promptZh": "一位32岁风韵熟透、雍容端庄的修道院人妻首席指导司铎美妇，柔媚精致的椭圆脸庞庞、温润瓷白肌肤泛着淡淡暖粉红晕，水雾潋滟的柔和媚眼与丰润红唇，深棕色长发挽成慈悲端庄的半盘编发并点缀首席银环；极具成熟坠感韵味的丰腴沙漏身材配极细腰肢与安产型圆臀，身穿白金镶边、胸口与腰腹精心圣礼镂空剪裁的首席修女长裙；背景为蜂蜡烛火温暖摇曳的哥特修道院内堂。",
       "statePrompts": {
         "default": {
           "en": "warm candlelit three-quarter portrait, standing beside gilded abbey lectern leaning slightly forward toward viewer with graceful maternal allure, left hand resting serenely on lectern edge while right fingertips lightly trace the gold-trimmed sacred cutout near her collarbone, half-lidded misty gentle eyes and knowing quietly possessive mature smile",
@@ -448,7 +448,7 @@
         },
         "aroused": {
           "en": "intimate warm amber close-up, deep peach-rose flush blooming across fair porcelain cheeks and full upper chest, misty loving eyes glistening intensely, fingers gently lifting the lace hem of her veil sleeve while her cutout ceremonial dress accentuates her heaving lush curves, soft confident competitive smile",
-          "zh": "动情（烛下邀宠·熟韵满溢）：暖金近景特写，羊脂白肌漫上浓郁桃花酡红，水雾媚眼潋滟欲滴，纤手轻拢蕾丝袖口，胸腹圣礼镂空裙摆下沉甸丰熟曲线随呼吸起伏，流露游刃有余压过所有晚辈的妩媚邀宠"
+          "zh": "动情（烛下邀宠·熟韵满溢）：暖金近景特写，温润瓷肌漫上浓郁暖粉红晕，水雾媚眼潋滟欲滴，纤手轻拢蕾丝袖口，胸腹圣礼镂空裙摆下沉甸丰熟曲线随呼吸起伏，流露游刃有余压过所有晚辈的妩媚邀宠"
         },
         "damaged": {
           "en": "dramatic candlelit medium shot, battle-damaged white-and-gold cutout chief-abbess gown torn wider across chest and slender waist, polished silver mentor ring slipping loose from tousled dark-brown half-up braids, lush heavy mature curves barely veiled by tattered sheer ceremonial silk, glistening sweat on flushed fair skin, teary seductive misty eyes keeping a dignified trembling smile",
@@ -481,10 +481,10 @@
       "resonance": "虔诚学霸祈祷 · 高纯度信仰回流，激发母女与闺蜜三方竞宠张力",
       "frontLink": "帝国内政 · 神恩圣礼院成年授职答辩与边陲神学风气焦点",
       "portraits": {
-        "default": "",
-        "aroused": "",
-        "subjugated": "",
-        "damaged": ""
+        "default": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/lilian_default.webp",
+        "aroused": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/lilian_aroused.webp",
+        "subjugated": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/lilian_subjugated.webp",
+        "damaged": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/lilian_damaged.webp"
       },
       "promptZh": "一位刚满18岁成年授职结业的天然呆甜糯修道院准司铎（成年女性），柔顺亮丽的金色双马尾系着白金神殿丝带，甜美微圆的苹果脸、白里透粉如奶冻般细腻肌肤，清澈水汪汪满是呆萌纯真的碧蓝大眼；成年娇小玲珑骨架却继承了惊人丰满沉甸的F罩杯双峰与圆润曲线反差，身穿紧绷合体的白金薄丝准司铎短裙（裙兜露出一角金纸蜂蜜奶糖）与斜披金穗绶带，怀抱页边画满可爱小问号的厚重《圣礼法典》；背景为阳光温暖洒落的修道院藏书阁。",
       "statePrompts": {
@@ -523,14 +523,14 @@
       "physique": "154cm / 40kg · 成年娇小纤细骨感平板身段（A罩杯纤薄胸线与细腰）",
       "appearance": "一丝不苟乌黑齐整姬发式长直发，冷白瓷偶肌、微挑骄矜带刺紫晶猫眼与菱角薄唇，帝都高定镂空绑带暗色蚕丝短礼裙、白金链饰、黑蕾丝羽扇与脚踝白金银铃",
       "promptHint": "1girl, solo, adult woman, 19-year-old wealthy cross-sea merchant guild heiress young woman, razor-neat sleek straight jet-black hime-cut long hair framing jawline, sharp upturned haughty violet-amethyst cat eyes, flawless cold pale doll-like porcelain skin, petite 154cm slender flat-chested delicate adult frame, narrow waist, slender straight porcelain legs, haute-couture dark obsidian-silk cutout strapped gothic-steampunk short dress with miniature brass clockwork gears and sparkling platinum collarbone chains, dainty platinum silver-bell anklets, holding folding black-lace feather fan, luxurious Victorian merchant manor velvet salon, gilded jealousy ledger peeking on side table",
-      "weakSpot": "攻高防零纸老虎：醋坛子一碰就翻、对自身纤薄平板身材极度敏感，真被扣腕按住三秒即耳朵滴血溃不成军",
+      "weakSpot": "外强中干、虚张声势：醋坛子一碰就翻、对自身纤薄平板身材极度敏感，真被扣腕按住三秒即耳朵滴血溃不成军",
       "resonance": "跨海豪商渠道 · 贯通西境与翡翠潮汐港走私情报与珍稀魔导饰品",
       "frontLink": "帝国内政 / 西海断航 · 家族商队西海岸木桶夹层走私案关键人",
       "portraits": {
-        "default": "",
-        "aroused": "",
-        "subjugated": "",
-        "damaged": ""
+        "default": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/clara_default.webp",
+        "aroused": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/clara_aroused.webp",
+        "subjugated": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/clara_subjugated.webp",
+        "damaged": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/clara_damaged.webp"
       },
       "promptZh": "一位19岁成年跨海豪门商会嘴硬吃醋大小姐（成年女性），一丝不苟的乌黑齐整姬发式长直发，微挑带刺的骄矜紫晶猫眼与菱角薄唇，如高贵人偶般冷白细腻的瓷肌；成年纤细骨感的清瘦平胸身段与笔直修长玉腿，身穿帝都阿斯托利亚重金高定的暗色蚕丝镂空绑带短礼裙，饰以精致黄铜齿轮魔晶胸饰、白金细链与白金银铃脚链，手执黑蕾丝羽扇；背景为奢华维多利亚豪门丝绒沙龙。",
       "statePrompts": {
@@ -540,7 +540,7 @@
         },
         "aroused": {
           "en": "close dramatic shot, instant glass-cannon collapse of bravado, porcelain cheeks and delicate ears burning bright crimson, snapping folding feather fan shut tightly against chest with trembling hands, biting thin lower lip stubbornly while trying not to tear up, upturned cat eyes wide and flustered as platinum chains shimmer against shivering bare collarbone",
-          "zh": "动情（攻高防零·耳红嘴硬）：近景反差特写，嚣张气焰一碰即溃，冷白瓷颊与耳廓羞得滴血通红，颤抖双手把羽扇攥在胸前死死咬住薄唇硬撑，紫晶猫眼慌乱泛起水雾却仍倔强瞪视、白金细链随急促呼吸乱颤"
+          "zh": "动情（外强中干·耳红嘴硬）：近景反差特写，嚣张气焰一碰即溃，冷白瓷颊与耳廓羞得滴血通红，颤抖双手把羽扇攥在胸前死死咬住薄唇硬撑，紫晶猫眼慌乱泛起水雾却仍倔强瞪视、白金细链随急促呼吸乱颤"
         },
         "damaged": {
           "en": "flustered medium shot, haute-couture dark clockwork silk dress straps unlaced and slipping off fragile cold-pale shoulders, snapped miniature brass gear ornaments and tangled platinum chains across slender flat chest and delicate black-lace inner slip, neat black hime-cut hair ruffled over burning red ears, platinum ankle bells jingling frantically, humiliated tear-rimmed cat eyes glaring weakly",
@@ -551,7 +551,7 @@
           "zh": "臣服（跪垫奉印·酸甜黏宠）：丝绒软垫私密构图，收起所有尖刺乖巧跪坐，双手奉上商会金印与白金银铃脚链，垂眸又忍不住隔着长睫偷瞄镜头，冷白脸颊挂着又酸又羞却彻底软化的娇嗔依恋"
         }
       },
-      "rubySoul": "Provocation Fragile × Jalousie Épineuse × Capitulation Instantanée（19岁成年跨海豪门嘴硬傲娇醋坛子大小姐，攻高防零纸老虎，最爱晃银铃嘴欠挑火却一碰即溃）",
+      "rubySoul": "Provocation Fragile × Jalousie Épineuse × Capitulation Instantanée（19岁成年跨海豪门嘴硬傲娇醋坛子大小姐，外强中干、虚张声势，最爱晃银铃嘴欠挑火却一碰即溃）",
       "poseDesign": "高张力挑衅俯斜构图：嚣张又玲珑地侧坐在深紫天鹅绒贵妃榻（或商会红木案角）边缘，一双冷白瓷偶般纤细笔直的美腿优雅交叠、悬空脚尖轻晃令脚踝白金银铃清脆作响；上半身故意前倾拉近距离，右手执精致黑蕾丝羽毛折扇轻挑点着自己的尖下巴，左手食指漫不经心勾着锁骨下垂落的帝都高定白金细链；乌黑齐整姬发衬着上挑带刺的紫晶猫眼，斜睨镜头摆出酸溜溜又轻佻的挑衅小恶魔坏笑。",
       "avatarFocus": {
         "x": 50,
@@ -573,10 +573,10 @@
       "resonance": "元婴太白剑心 · 破除九霄锁龙剑阵枢纽，大幅提升东线征服进度",
       "frontLink": "东州破阵 · 万云关锁龙剑坪主帅，掌握护关剑阵核心",
       "portraits": {
-        "default": "",
-        "aroused": "",
-        "subjugated": "",
-        "damaged": ""
+        "default": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/shen_qingshuang_default.webp",
+        "aroused": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/shen_qingshuang_aroused.webp",
+        "subjugated": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/shen_qingshuang_subjugated.webp",
+        "damaged": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/shen_qingshuang_damaged.webp"
       },
       "promptZh": "一位外表约26岁、冷峻如孤峰积雪的东方仙侠剑宗镇关女剑首，如墨青丝以一支素白玉簪利落挽起，凤眸凛冽、眼尾点有一颗极淡冷泪痣，左腕雪肤隐现鲜红朱砂守宫灵印；高挑修长、束胸广袖剑袍下暗藏饱满紧致曲线的习武身姿，身穿玄白鹤纹广袖剑袍，横执寒光隐现的古剑『凛霜』；背景为风雪呼啸、孤悬云海的东州万云关锁龙剑坪。",
       "statePrompts": {
@@ -619,10 +619,10 @@
       "resonance": "太清纯阴圣体 · 动摇整个大瑶圣朝贞洁礼法根基与信仰倒戈",
       "frontLink": "东州破阵 · 白玉京太清圣女殿精神图腾，执掌灵犀照骨镜",
       "portraits": {
-        "default": "",
-        "aroused": "",
-        "subjugated": "",
-        "damaged": ""
+        "default": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/luo_liyue_default.webp",
+        "aroused": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/luo_liyue_aroused.webp",
+        "subjugated": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/luo_liyue_subjugated.webp",
+        "damaged": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/luo_liyue_damaged.webp"
       },
       "promptZh": "一位23岁不染尘埃的东方太清圣女殿护国圣女，乌黑青丝高绾缀白玉莲冠与青玉步摇，清澈悲悯的绝美杏眸下罩着半透素白面纱，近乎半透明的雪白锁骨正中点有一枚微亮朱砂冰梅守宫印；十二幅庄重冰蓝织银云霞祭服下暗藏丰腴玉润曲线，怀抱古铜『灵犀照骨镜』、纤指轻捻白玉念珠；端坐于十二重白玉珠帘垂掩、檀香袅袅的太清白玉莲台之上。",
       "statePrompts": {
@@ -665,10 +665,10 @@
       "resonance": "奇门遁甲暗线 · 洞悉东州全境阵法缺口与西海走私密档",
       "frontLink": "东州破阵 / 帝国内政 · 暗查西海走私线并握有东州布防密图",
       "portraits": {
-        "default": "",
-        "aroused": "",
-        "subjugated": "",
-        "damaged": ""
+        "default": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/su_yanxue_default.webp",
+        "aroused": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/su_yanxue_aroused.webp",
+        "subjugated": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/su_yanxue_subjugated.webp",
+        "damaged": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/su_yanxue_damaged.webp"
       },
       "promptZh": "一位25岁冷静睿智的东方大瑶圣朝钦天监玄机司掌印女密探，墨发利落高束，细框平光水晶镜后是一双清冷审慎的丹凤眼（眼下点有一颗泪痣）；挺拔修长的书卷冰山曲线，身穿墨青窄袖束腰银纹飞鱼女官劲装，下配墨色蚕丝高腰长袜勾勒修长笔直美腿，执青铜奇门罗盘与密档朱笔；背景为烛影摇曳、星图密卷林立的古风机密书房。",
       "statePrompts": {
@@ -711,10 +711,10 @@
       "resonance": "赤缨玄甲军魂 · 瓦解断云峡骑兵防线，化作最忠勇护驾女将",
       "frontLink": "东州破阵 · 驻守断云峡粮道与万云关先锋轻骑",
       "portraits": {
-        "default": "",
-        "aroused": "",
-        "subjugated": "",
-        "damaged": ""
+        "default": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/gu_hongxiu_default.webp",
+        "aroused": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/gu_hongxiu_aroused.webp",
+        "subjugated": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/gu_hongxiu_subjugated.webp",
+        "damaged": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/gu_hongxiu_damaged.webp"
       },
       "promptZh": "一位19岁已成年的东方镇东侯府嫡女玄甲先锋女少将，乌黑长发以鲜艳绯红长绸高束成飒爽马尾，眉目清亮英气逼人；高挑矫健、充满习武弹性美感的紧致饱满身段，外穿玄铁鎏金轻骑护心鳞甲与紧身战裙、护膝长靴，内衬绯红劲装抹胸，手执一杆红缨丈二银枪；背景为云雾翻涌、战旗猎猎的东州断云峡边关城头。",
       "statePrompts": {
@@ -757,10 +757,10 @@
       "resonance": "丹霞药鼎灵体 · 炼制神恩培元丹，反制东州太清冰心丹防线",
       "frontLink": "东州破阵 · 掌控圣朝前线冰心丹供应命脉",
       "portraits": {
-        "default": "",
-        "aroused": "",
-        "subjugated": "",
-        "damaged": ""
+        "default": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/yun_zhiwei_default.webp",
+        "aroused": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/yun_zhiwei_aroused.webp",
+        "subjugated": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/yun_zhiwei_subjugated.webp",
+        "damaged": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/yun_zhiwei_damaged.webp"
       },
       "promptZh": "一位外表约29岁、温润慈悲又风韵熟美的东方丹霞谷主兼首席炼丹女宗师，乌发温婉挽作低髻并插乌木药簪，眉眼弯弯如新月般柔和慈爱；丰腴饱满的江南水蜜桃成熟沙漏曲线，身穿淡青烟罗绣金草曲裾宽袖医仙长裙，腰悬白玉药葫芦，指尖轻托青瓷灵丹玉瓶；背景为紫竹环绕、紫金丹炉灵火药雾袅袅的清幽江南丹阁。",
       "statePrompts": {
@@ -803,10 +803,10 @@
       "resonance": "世界树王庭共鸣 · 化解南境逆向汲精阵并令树海联邦全面俯首",
       "frontLink": "南境噬神 · 大树海共主，绯月万花宴最高主导者",
       "portraits": {
-        "default": "",
-        "aroused": "",
-        "subjugated": "",
-        "damaged": ""
+        "default": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/morageth_default.webp",
+        "aroused": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/morageth_aroused.webp",
+        "subjugated": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/morageth_subjugated.webp",
+        "damaged": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/morageth_damaged.webp"
       },
       "promptZh": "一位外表约27岁、慵懒妖艳的南境妖灵大树海始祖淫魔女王，酒红偏紫的大波浪长卷发，流转掠食笑意的紫金竖瞳，头生黑曜石螺旋魔角并戴暗金荆棘花冠，背后舒展紫黑蝠翼与桃心尖端魅魔尾；极富视觉张力的丰满女王体魄，身披半透明绯红夜昙与暗金蛛丝王庭纱袍（内衬活体花藤胸链）；斜倚于绯红满月下发光的巨大世界树花冠王座之上。",
       "statePrompts": {
@@ -849,10 +849,10 @@
       "resonance": "第九次神圣蜕鳞 · 敞开世界树根系圣泉结界，强力温养神躯",
       "frontLink": "南境噬神 · 驻守世界树根庭圣泉与迷雾排斥大阵",
       "portraits": {
-        "default": "",
-        "aroused": "",
-        "subjugated": "",
-        "damaged": ""
+        "default": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/shahra_default.webp",
+        "aroused": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/shahra_aroused.webp",
+        "subjugated": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/shahra_subjugated.webp",
+        "damaged": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/shahra_damaged.webp"
       },
       "promptZh": "一位外表约25岁、异域冷艳神秘的黄金拉米亚蛇女大祭司，乌黑柔顺长发点缀古蛇纯金圣冠，静默威严的琥珀色竖瞳，微掠红唇的秀气粉舌；雪白丰满柔若无骨的人形上半身，腰胯以下无缝衔接十米长流光溢彩的纯金巨蟒鳞尾，身着纯金蛇纹抹胸祭司璎珞与半透明绯纱，手执古蛇占卜金环；背景为幽蓝荧光根脉与白雾蒸腾的世界树根庭圣泉。",
       "statePrompts": {
@@ -895,20 +895,20 @@
       "resonance": "千丝织命魔绸 · 织造高阶感官圣装与全树海暗网传讯",
       "frontLink": "南境噬神 · 掌管树海奢侈魔丝经济与感官结界网",
       "portraits": {
-        "default": "",
-        "aroused": "",
-        "subjugated": "",
-        "damaged": ""
+        "default": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/velvet_default.webp",
+        "aroused": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/velvet_aroused.webp",
+        "subjugated": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/velvet_subjugated.webp",
+        "damaged": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/velvet_damaged.webp"
       },
-      "promptZh": "一位外表约28岁、优雅腹黑的黑寡妇蛛娘千丝织命坊主母，考究维多利亚乌黑贵妇盘发，眼角隐现精致绯红复眼暗纹，笑容从容戏谑；熟透丰满的沙漏贵妇上半身，身后八条光洁纤巧的黑曜水晶步足如暗黑高定华盖优雅舒展，身穿暗紫蕾丝露背晚礼束胸长裙，十指戴银丝蕾丝指套，左手端描金红茶盏、右手牵引流光秘银蛛丝；背景为垂满银丝绸帘的紫晶丝茧茶阁。",
+      "promptZh": "一位外表约28岁、优雅腹黑的黑寡妇蛛娘千丝织命坊主母，考究维多利亚乌黑贵妇盘发，眼角隐现精致绯红复眼暗纹，笑容从容戏谑；熟透丰满的沙漏贵妇上半身，身后八条光洁纤巧的黑曜水晶步足如暗黑高定华盖优雅舒展，身穿暗紫蕾丝露背晚礼束胸长裙，十指戴银丝蕾丝指套，左手端描金骨瓷红茶杯、右手牵引流光秘银蛛丝；背景为垂满银丝绸帘的紫晶丝茧茶阁。",
       "statePrompts": {
         "default": {
           "en": "theatrical gothic-salon three-quarter shot, leaning gracefully forward on amethyst velvet chaise, lace-thimbled left hand delicately raising gilded bone-china teacup while right hand spreads slender fingers toward camera weaving shimmering silver mithril spider-silk threads, eight glossy black-crystal spider legs fanned artistically behind, refined teasing salon hostess smile",
-          "zh": "常态（品茗牵丝·优雅设局）：沙龙歌剧七分身，优雅前倾于紫晶丝绒茶榻，左手轻抬描金骨瓷茶盏，戴蕾丝指套的右手五指轻展牵拉流光秘银蛛丝直指镜头，背后八条黑晶步足艺术舒展，微笑腹黑从容"
+          "zh": "常态（品茗牵丝·优雅设局）：沙龙歌剧七分身，优雅前倾于紫晶丝绒长椅，左手轻抬描金骨瓷茶盏，戴蕾丝指套的右手五指轻展牵拉流光秘银蛛丝直指镜头，背后八条黑晶步足艺术舒展，微笑腹黑从容"
         },
         "aroused": {
           "en": "shocked electric close-up, glowing divine-charged mithril spider-silk ribbons wrapping back tightly around her own delicate wrists, bone-china teacup tilting slightly, refined noblewoman mask cracking into vivid startled scarlet blush, glowing crimson eye-corner markings pulsing brightly, black-crystal spider legs stiffening and tapping restlessly behind",
-          "zh": "动情（顺丝倒灌·贵妇破功）：紫晶阁近景，原本布下的发光秘银蛛丝反被神力倒灌缠回自己纤腕，描金茶盏险些倾覆，优雅腹黑面具瞬间瓦解浮现艳丽潮红，眼角复眼暗纹绯亮、背后黑晶步足酥麻绷直"
+          "zh": "动情（顺丝倒灌·贵妇破功）：紫晶阁近景，原本布下的发光秘银蛛丝反被神力倒灌缠回自己纤腕，描金骨瓷红茶杯险些倾覆，优雅腹黑面具瞬间瓦解浮现艳丽潮红，眼角复眼暗纹绯亮、背后黑晶步足酥麻绷直"
         },
         "damaged": {
           "en": "dramatic medium shot, torn dark-purple lace backless haute-couture corset gown unlaced and tangled intricately in her own runaway glowing silver spider-silk webs across lush mature curves, refined black updo coming undone with wavy locks framing heavily flushed cheeks, sparkling sweat, breathless overwhelmed sultry gaze",
@@ -916,7 +916,7 @@
         },
         "subjugated": {
           "en": "decadent gift-wrapped portrait, artfully self-bound in ornate sheer glowing silver-silk bow ribbons like a priceless couture present on purple silk cushions, smiling sweetly and submissively while holding out a tiny pair of golden tailor scissors toward viewer, mesmerized devoted eyes",
-          "zh": "臣服（银丝自缚·礼盒待拆）：丝绒锦榻私密构图，以繁复镂空秘银丝带将自己精心编成一件华美绝伦的蝴蝶结献礼，双手温顺奉上一把纯金裁缝剪刀静候拆封，笑容甜腻痴迷"
+          "zh": "臣服（银丝自缚·礼盒待拆）：丝绒软垫私密构图，以繁复镂空秘银丝带将自己精心编成一件华美绝伦的蝴蝶结献礼，双手温顺奉上一把纯金裁缝剪刀静候拆封，笑容甜腻痴迷"
         }
       },
       "rubySoul": "Esthétique du Fil × Nerf Réversible（把谈判与情爱视作量体裁衣舞台的腹黑蛛娘沙龙主母，本命秘银蛛丝直连神经中枢，反客为主时极致颤栗）",
@@ -941,10 +941,10 @@
       "resonance": "活体流体圣衣 · 随时包裹按摩恢复精力并转化温和神露",
       "frontLink": "南境噬神 · 树海花露泉核心族长，南境突破口中最易诱捕一环",
       "portraits": {
-        "default": "",
-        "aroused": "",
-        "subjugated": "",
-        "damaged": ""
+        "default": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/misty_default.webp",
+        "aroused": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/misty_aroused.webp",
+        "subjugated": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/misty_subjugated.webp",
+        "damaged": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/misty_damaged.webp"
       },
       "promptZh": "一位外表约18岁成年女性、软糯Q弹晶莹的粉晶史莱姆族长魔物娘，半透明樱花粉果冻质感的亮泽长发缀满水珠，闪亮纯真的粉晶大眼，头顶冒出咕嘟咕嘟的可爱小粉泡，半透明胸口隐约可见一枚发柔光的樱粉魔核；娇小丰满、肉感Q弹的水蜜桃光泽体态，身穿半透明水珠凝成的樱粉蓬蓬短裙；浸坐于月光花露清泉浅滩，梦幻甜美。",
       "statePrompts": {
@@ -987,10 +987,10 @@
       "resonance": "曼陀罗初露花蜜 · 调和催情神香，打通大树海北境花障通道",
       "frontLink": "南境噬神 · 镇守大树海北境荆棘花障第一道防线",
       "portraits": {
-        "default": "",
-        "aroused": "",
-        "subjugated": "",
-        "damaged": ""
+        "default": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/flora_default.webp",
+        "aroused": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/flora_aroused.webp",
+        "subjugated": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/flora_subjugated.webp",
+        "damaged": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/flora_damaged.webp"
       },
       "promptZh": "一位外表约19岁成年女性、明艳骄纵的南境荆棘曼陀罗花妖巡林统领，鲜艳欲滴的蔷薇绯红大卷发，头顶天然伴生一顶散发紫金微光的曼陀罗花冠，灵动翠绿大眼；纤细柔韧的藤蔓细腰配饱满挺翘花苞曲线与秀美赤足（缠有开花花茎脚环），身穿翠绿带刺蔷薇藤露脐叶甲与层叠花瓣短裙；背景为斑驳林光与带刺蔷薇藤交织的大树海北境花障。",
       "statePrompts": {
@@ -1033,10 +1033,10 @@
       "resonance": "七海黑珍珠舰队 · 解除西海断航威胁并反向封锁东州海路",
       "frontLink": "西海断航 · 七海议会武装首席，决定海上封锁与通航命脉",
       "portraits": {
-        "default": "",
-        "aroused": "",
-        "subjugated": "",
-        "damaged": ""
+        "default": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/valentina_default.webp",
+        "aroused": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/valentina_aroused.webp",
+        "subjugated": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/valentina_subjugated.webp",
+        "damaged": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/valentina_damaged.webp"
       },
       "promptZh": "一位27岁狂野豪爽的七海黄金海盗女王，狂野飞扬的深棕大波浪长发，自信张扬的琥珀金眸，肆意大笑时露出一颗洁白虎牙，阳光海风吻出的健康小麦色蜜肌；高挑健美、马甲线清晰且胸怀丰满傲人的野性体格，头戴金边深蓝船长三角帽，身穿敞怀白丝绸衬衣配黑金束腹皮甲与过膝长靴，佩符文金柄手铳与弯刀；背景为夕阳染金的黑珍珠旗舰甲板与七海航图木桌。",
       "statePrompts": {
@@ -1054,7 +1054,7 @@
         },
         "subjugated": {
           "en": "luxurious captain quarters intimate portrait, reclining confidently yet devotedly atop velvet-draped chart couch with weapons set aside, offering her heavy golden anchor admiral seal and unbuckled cutlass forward with both hands, bold loving honey-skinned smile filled with wholehearted admiration for her ultimate conqueror",
-          "zh": "臣服（解刀奉锚·愿赌服输）：奢华旗舰寝舱私密构图，豪爽卸下弯刀与手铳斜跪于丝绒海图软榻，双手奉上七海金锚帅印，琥珀金眸毫无扭捏反悔、满是对最强征服者的炽烈臣服与笑意"
+          "zh": "臣服（解刀奉锚·愿赌服输）：奢华旗舰寝舱私密构图，豪爽卸下弯刀与手铳斜跪于丝绒海图软榻，双手奉上七海金锚执政徽印，琥珀金眸毫无扭捏反悔、满是对最强征服者的炽烈臣服与笑意"
         }
       },
       "rubySoul": "Code de la Mer × Butin Volontaire（白手起家打下七海席位的阳光野性海盗女王，不吃官威只敬强者，在赌桌海图上愿赌服输豪爽征服）",
@@ -1079,16 +1079,16 @@
       "resonance": "翡翠银行金库 · 掌控泛大陆圣晶期货做空权与跨国财富流",
       "frontLink": "西海断航 · 翡翠皇家银行董事长，操纵黑潮暗拍与圣晶金融杠杆",
       "portraits": {
-        "default": "",
-        "aroused": "",
-        "subjugated": "",
-        "damaged": ""
+        "default": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/windsor_default.webp",
+        "aroused": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/windsor_aroused.webp",
+        "subjugated": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/windsor_subjugated.webp",
+        "damaged": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/windsor_damaged.webp"
       },
       "promptZh": "一位外表约26岁、禁欲冷峻的半精灵翡翠皇家银行女董事长，一丝不苟的冷金亚麻色精英盘发，微尖半精灵耳缀祖母绿耳坠，链条金丝单片眼镜后透出算无遗策的锐利翠绿眼眸；丰满修身的职场寡头御姐曲线，身穿剪裁严丝合缝的墨绿丝绒修身西装与高腰包臀裙、黑丝蕾丝吊带袜配细高跟，手持白金钢笔审阅烫金圣晶期货契约；背景为黑曜石黄金私密金库。",
       "statePrompts": {
         "default": {
           "en": "razor-sharp elite three-quarter portrait, perched cleanly on front corner of glossy mahogany bank desk with black-stockinged legs and stilettos crossed neatly, left hand sliding a gilded futures contract forward with platinum fountain pen, right fingertips coolly adjusting gold-rimmed monocle on chain, immaculate composed aristocratic banker gaze",
-          "zh": "常态（倚桌推镜·递出契约）：精英金融家七分身，利落半坐金库红木办公桌角，黑丝美腿与细高跟笔直交叠，左手执白金钢笔推过烫金期货契约，右手纤指冷峻轻推金丝单片眼镜，微笑礼貌疏离、算无遗策"
+          "zh": "常态（倚桌推镜·递出契约）：精英金融家七分身，利落半坐金库桃花心木办公桌角，黑丝美腿与细高跟笔直交叠，左手执白金钢笔推过烫金期货契约，右手纤指冷峻轻推金丝单片眼镜，微笑礼貌疏离、算无遗策"
         },
         "aroused": {
           "en": "cracking-composure close-up in obsidian vault, gold-rimmed monocle slipped off eye dangling by its chain over loosened white silk blouse collar, pointed half-elf ears glowing bright crimson, emerald velvet blazer unbuttoned, trembling manicured hand gripping defaulted ledger page, flustered shocked emerald eyes watching her perfect risk model collapse",
@@ -1100,11 +1100,11 @@
         },
         "subjugated": {
           "en": "intimate vault surrender portrait, kneeling with immaculate secretary poise beside scattered gold ledgers wearing her tight pencil skirt and intact black garter stockings, presenting the heavy bank chairman seal and signed personal mortgage contract on a silver tray with both hands, sultry crimson-eared devoted gaze",
-          "zh": "臣服（黑丝跪奉·肉身履约）：私密金库构图，身着包臀裙与黑丝端庄跪于账册旁，双手托起银盘奉上银行董事长印鉴与亲笔签押的专属契约，微尖耳廓泛红，眼神化作最精明妩媚的专属秘书宠姬"
+          "zh": "臣服（黑丝跪奉·肉身履约）：私密金库构图，身着包臀裙与黑丝端庄跪于账册旁，双手托起银盘奉上银行董事长印鉴与亲笔签押的专属契约，微尖耳廓泛红，眼神化作最精明妩媚的专属金融秘书与眷属"
         }
       },
       "rubySoul": "Banquière Abstinente × Hypothèque Charnelle（把神权与战火全算成质押率的半精灵禁欲银行寡头，精算模型被打穿后按合同逐项肉身偿债）",
-      "poseDesign": "精英寡头红木桌压迫构图：身着剪裁如刀锋般利落的墨绿丝绒修身西装与高腰包臀裙，优雅半坐在黑曜石金库宽大红木办公桌前角，裹在黑色蕾丝吊带丝袜里的修长双腿与细高跟在膝盖处笔直交叠；左手执镶钻白金钢笔将一纸盖有金漆的圣晶期货对赌契约优雅推向镜头，右手纤指冷峻轻推链条金丝单片眼镜边缘，祖母绿耳坠在半精灵微尖耳侧闪着冷静寒光。",
+      "poseDesign": "精英寡头红木桌压迫构图：身着剪裁如刀锋般利落的墨绿丝绒修身西装与高腰包臀裙，优雅半坐在黑曜石金库宽大桃花心木办公桌前角，裹在黑色蕾丝吊带丝袜里的修长双腿与细高跟在膝盖处笔直交叠；左手执镶钻白金钢笔将一纸盖有金漆的圣晶期货对赌契约优雅推向镜头，右手纤指冷峻轻推链条金丝单片眼镜边缘，祖母绿耳坠在半精灵微尖耳侧闪着冷静寒光。",
       "avatarFocus": {
         "x": 50,
         "y": 17
@@ -1119,30 +1119,30 @@
       "age": "31岁（金丹初期水法修士）",
       "race": "东海遗民女龙头",
       "physique": "170cm / 60kg · 熟透丰腴H罩杯高挑身段，丰润玉腿配珍珠腿环",
-      "appearance": "温润盘发插翡翠步摇，墨蓝织金高开衩丝绒旗袍配白狐毛披肩，手持紫竹水烟袋",
-      "promptHint": "1girl, solo, adult woman, 31-year-old mature Eastern maritime guild mistress, graceful classical Chinese updo pinned with swaying emerald jade buyao hairpin, sultry wise composed phoenix eyes, alluring beauty mark near crimson lips, tall 170cm lush mature hourglass figure, huge H-cup breasts, curvy hips, fair shapely thighs adorned with luminous pearl thigh-ring, deep ink-blue gold-wave embroidered high-slit velvet cheongsam qipao draped loosely with plush white fox-fur shawl, holding slender purple-bamboo Chinese water pipe with delicate wisp of fragrant mist curling upward, rain-streaked lattice window and warm glowing silk palace lanterns inside ornate Jiangnan painted barge cabin",
+      "appearance": "温润盘发插翡翠步摇，墨蓝织金高开衩锦缎旗袍配白狐毛披肩，手持紫竹水烟袋",
+      "promptHint": "1girl, solo, adult woman, 31-year-old mature Eastern maritime guild mistress, graceful classical Chinese updo pinned with swaying emerald jade buyao hairpin, sultry wise composed phoenix eyes, alluring beauty mark near crimson lips, tall 170cm lush mature hourglass figure, huge H-cup breasts, curvy hips, fair shapely thighs adorned with luminous pearl thigh-ring, deep ink-blue gold-wave embroidered high-slit silk-brocade cheongsam qipao draped loosely with plush white fox-fur shawl, holding slender purple-bamboo Chinese water pipe with delicate wisp of fragrant mist curling upward, rain-streaked lattice window and warm glowing silk palace lanterns inside ornate Jiangnan painted barge cabin",
       "weakSpot": "背负沧溟帮三千姐妹安危的江湖重担，渴望一座真正能遮风挡雨的至高靠山",
       "resonance": "沧溟水路暗航 · 秘密打通江南水运与东州海岸登陆通道",
       "frontLink": "西海断航 / 东州破阵 · 掌握东海隐秘海图与走私快船网",
       "portraits": {
-        "default": "",
-        "aroused": "",
-        "subjugated": "",
-        "damaged": ""
+        "default": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/qin_wanzhou_default.webp",
+        "aroused": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/qin_wanzhou_aroused.webp",
+        "subjugated": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/qin_wanzhou_subjugated.webp",
+        "damaged": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/qin_wanzhou_damaged.webp"
       },
-      "promptZh": "一位31岁风情万种、江湖气与江南柔情并存的东海遗民沧溟帮成熟女龙头，温润古典盘发斜插翡翠流苏步摇，唇畔一颗媚痣、眼波流转间老辣从容；高挑丰腴的熟美H罩杯沙漏曲线与丰润玉腿（佩珍珠腿环），身穿墨蓝织金暗海浪纹高开衩丝绒旗袍，肩披雪白狐裘披肩，纤指轻执紫竹水烟袋吐出淡淡薄雾；背景为夜雨轻敲轩窗、暖灯摇曳的江南画舫总舵内舱。",
+      "promptZh": "一位31岁风情万种、江湖气与江南柔情并存的东海遗民沧溟帮成熟女龙头，温润古典盘发斜插翡翠流苏步摇，唇畔一颗媚痣、眼波流转间老辣从容；高挑丰腴的熟美H罩杯沙漏曲线与丰润玉腿（佩珍珠腿环），身穿墨蓝织金暗海浪纹高开衩锦缎旗袍，肩披雪白狐裘披肩，纤指轻执紫竹水烟袋吐出淡淡薄雾；背景为夜雨轻敲轩窗、暖灯摇曳的江南画舫总舵内舱。",
       "statePrompts": {
         "default": {
-          "en": "atmospheric Jiangnan rain-night three-quarter portrait, reclining languidly on carved rosewood couch inside lantern-lit painted barge cabin, plush white fox-fur shawl draped off one shoulder, high-slit ink-blue velvet cheongsam parting softly to reveal pearl thigh-ring on fair leg, slender fingers holding purple-bamboo water pipe near lips with gentle wisp of fragrant smoke rising, poised knowing mature guild-boss smile",
-          "zh": "常态（画舫斜倚·吐烟太极）：江南雨夜宫灯七分身，慵懒斜倚雕花红木软榻，白狐裘半垂香肩，墨蓝高开衩丝绒旗袍轻展露出珍珠腿环，纤指执紫竹水烟袋徐徐吐出清甜薄雾，凤眼带笑既妩媚又藏江湖分寸"
+          "en": "atmospheric Jiangnan rain-night three-quarter portrait, reclining languidly on carved rosewood couch inside lantern-lit painted barge cabin, plush white fox-fur shawl draped off one shoulder, high-slit ink-blue silk-brocade cheongsam parting softly to reveal pearl thigh-ring on fair leg, slender fingers holding purple-bamboo water pipe near lips with gentle wisp of fragrant smoke rising, poised knowing mature guild-boss smile",
+          "zh": "常态（画舫斜倚·吐烟太极）：江南雨夜宫灯七分身，慵懒斜倚雕花红木软榻，白狐裘半垂香肩，墨蓝高开衩锦缎旗袍轻展露出珍珠腿环，纤指执紫竹水烟袋徐徐吐出清甜薄雾，凤眼带笑既妩媚又藏江湖分寸"
         },
         "aroused": {
-          "en": "warm amber barge close-up, plush white fox-fur shawl slipped down to bare elbows, top frog-buttons of ink-blue velvet cheongsam unfastened revealing generous soft cleavage, emerald jade hairpin swaying softly, warm wine-rose flush spreading over mature cheeks and neck, misty intoxicating phoenix eyes setting aside her bamboo pipe to lean closer",
-          "zh": "动情（退裘解扣·烟波微醺）：画舫暖灯近景，雪白狐裘滑落雪白臂弯，墨蓝丝绒旗袍领口盘扣微解隐现熟美丰润雪沟，放下紫竹烟杆不再挡人，双颊浮起醉海棠般的绯红，眼神酥媚温存"
+          "en": "warm amber barge close-up, plush white fox-fur shawl slipped down to bare elbows, top frog-buttons of ink-blue silk-brocade cheongsam unfastened revealing generous soft cleavage, emerald jade hairpin swaying softly, warm wine-rose flush spreading over mature cheeks and neck, misty intoxicating phoenix eyes setting aside her bamboo pipe to lean closer",
+          "zh": "动情（退裘解扣·烟波微醺）：画舫暖灯近景，雪白狐裘滑落雪白臂弯，墨蓝锦缎旗袍领口盘扣微解隐现熟美丰润雪沟，放下紫竹烟杆不再挡人，双颊浮起醉海棠般的绯红，眼神酥媚温存"
         },
         "damaged": {
-          "en": "dramatic lantern-lit medium shot, white fox-fur shawl fallen to waist, torn ink-blue gold-brocade velvet cheongsam with popped collar frog-buttons and high hip slit ripped further exposing lush mature curves, lake-blue silk dudou lining, and pearl-ringed fair thigh, emerald jade hairpin crooked in loosening dark updo, flushed sultry misty eyes",
-          "zh": "衣损破防（旗袍崩扣·步摇轻颤）：雨夜画舫中景，白狐毛披肩滑坠腰际，墨蓝织金高开衩丝绒旗袍盘扣崩开、侧摆裂高，湖蓝丝绸内衬与成熟丰腴曲线、珍珠腿环玉腿大片失守，温润盘发微散、媚眼浓潮"
+          "en": "dramatic lantern-lit medium shot, white fox-fur shawl fallen to waist, torn ink-blue gold-brocade silk-brocade cheongsam with popped collar frog-buttons and high hip slit ripped further exposing lush mature curves, lake-blue silk dudou lining, and pearl-ringed fair thigh, emerald jade hairpin crooked in loosening dark updo, flushed sultry misty eyes",
+          "zh": "衣损破防（旗袍崩扣·步摇轻颤）：雨夜画舫中景，白狐毛披肩滑坠腰际，墨蓝织金高开衩锦缎旗袍盘扣崩开、侧摆裂高，湖蓝丝绸内衬与成熟丰腴曲线、珍珠腿环玉腿大片失守，温润盘发微散、媚眼浓潮"
         },
         "subjugated": {
           "en": "tender intimate barge-cabin portrait, kneeling gracefully beside warm lantern bed with pipe put away, offering the rolled secret Eastern reef sea-chart with both hands while leaning gently with warm wifely attentiveness, serene deeply devoted mature smile radiating wholehearted relief and tenderness",
@@ -1150,7 +1150,7 @@
         }
       },
       "rubySoul": "Bouclier de Fumée × Tendresse de Port（刀口舔血养活三千东海遗民的31岁沧溟船帮女龙头，前期紫竹烟杆打太极，交心后比谁都知冷知热的温柔大妇）",
-      "poseDesign": "江南雨夜画舫灯影斜倚构图：慵懒风情地侧倚于雕花红木画舫软榻之上，窗外烟雨蒙蒙、暖黄丝绸宫灯斜映侧颜；雪白狐裘披肩半搭丰润香肩，墨蓝织金暗海浪纹高开衩丝绒旗袍随侧卧姿态自然滑开侧摆，露出白皙丰润大腿与一圈温润光洁的珍珠腿环；右手兰花指优雅持一杆细长紫竹水烟袋轻抵红唇、一缕清甜陈皮荷叶薄烟袅袅升腾，唇角一颗风情小痣配老辣从容的烟波凤眼。",
+      "poseDesign": "江南雨夜画舫灯影斜倚构图：慵懒风情地侧倚于雕花红木画舫软榻之上，窗外烟雨蒙蒙、暖黄丝绸宫灯斜映侧颜；雪白狐裘披肩半搭丰润香肩，墨蓝织金暗海浪纹高开衩锦缎旗袍随侧卧姿态自然滑开侧摆，露出白皙丰润大腿与一圈温润光洁的珍珠腿环；右手兰花指优雅持一杆细长紫竹水烟袋轻抵红唇、一缕清甜陈皮荷叶薄烟袅袅升腾，唇角一颗风情小痣配老辣从容的烟波凤眼。",
       "avatarFocus": {
         "x": 50,
         "y": 18
@@ -1171,10 +1171,10 @@
       "resonance": "黑礁军工倒戈 · 破解退魔铜雾弹，研发跨界高阶魔导圣器",
       "frontLink": "西海断航 / 帝国内政 · 两年前叛逃的阿斯托利亚前首席技师，退魔弹制造者",
       "portraits": {
-        "default": "",
-        "aroused": "",
-        "subjugated": "",
-        "damaged": ""
+        "default": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/nora_default.webp",
+        "aroused": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/nora_aroused.webp",
+        "subjugated": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/nora_subjugated.webp",
+        "damaged": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/nora_damaged.webp"
       },
       "promptZh": "一位20岁已成年的矮人与人类混血炼金机械鬼才女技师，凌乱活泼的焦糖橘色短麻花辫，脸颊蹭着一抹可爱机油印，额挂多镜片黄铜放大护目镜，明亮琥珀色大眼闪着狂热求知光；152cm娇小结实却拥有惊人挤压深沟的G罩杯软弹爆乳与肉感大腿反差身材，身穿拉链半开的沾油深棕皮质低胸工装背带短裤与紧绷黑色防烫抹胸，手握万能黄铜扳手与发光蓝图；背景为炉火温暖、齿轮蒸汽管密布的黑礁地下船坞车间。",
       "statePrompts": {
@@ -1213,16 +1213,16 @@
       "physique": "168cm / 53kg · 海浪般流畅纤腰丰臀曲线（F罩杯），珍珠母贝光泽肌肤与耳侧透明鳍片",
       "appearance": "海蓝渐层长卷发，空灵妩媚双眸，深海珍珠贝壳流苏礼裙，执拍卖银槌",
       "promptHint": "1girl, solo, adult woman, 22-year-old appearance royal deep-sea siren mermaid auctioneer diva, long flowing iridescent ocean-blue fading to violet wavy hair, ethereal alluring luminous aqua eyes, delicate translucent coral-tinted fin-ears beside temples, glowing pearlescent fair skin, sinuous wave-like slender waist with full F-cup breasts and shapely hips, backless deep-blue sea-silk fishtail evening gown adorned with glowing night-pearls and iridescent mother-of-pearl tassels, holding slender ornate silver auction gavel, glowing bioluminescent underwater-curtain VIP theater auction stage",
-      "weakSpot": "耳侧半透明敏感鳍片与看透欢场虚情后对真正共鸣者的隐秘渴望",
+      "weakSpot": "耳侧半透明敏感鳍片与看透社交沙龙虚情后对真正共鸣者的隐秘渴望",
       "resonance": "深海魅音圣歌 · 瓦解敌方心防防线并掌握黑潮暗拍全部权贵把柄",
       "frontLink": "西海断航 · 迷雾暗巷潮音剧场压轴拍卖师，情报汇聚中枢",
       "portraits": {
-        "default": "",
-        "aroused": "",
-        "subjugated": "",
-        "damaged": ""
+        "default": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/siren_default.webp",
+        "aroused": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/siren_aroused.webp",
+        "subjugated": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/siren_subjugated.webp",
+        "damaged": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33/siren_damaged.webp"
       },
-      "promptZh": "一位外表约22岁、空灵神秘的上古深海海妖皇血首席歌姬兼黑潮暗拍拍卖师，海蓝渐层至紫罗兰色的梦幻水波大卷发，澄澈勾魂的碧海眼眸，耳侧生有半透明珊瑚色精致鳍片，肌肤泛着珍珠母贝般细腻水光；如海浪般柔美流畅的纤腰丰臀曲线，身穿缀满夜明珠与贝母流苏的蔚蓝露背鱼尾长裙，手执纯银拍卖槌；背景为幽蓝水幕环绕、夜明珠辉映的地下潮音剧场VIP舞台。",
+      "promptZh": "一位外表约22岁、空灵神秘的上古深海海妖皇血歌剧首席女伶兼黑潮暗拍拍卖师，海蓝渐层至紫罗兰色的梦幻水波大卷发，澄澈勾魂的碧海眼眸，耳侧生有半透明珊瑚色精致鳍片，肌肤泛着珍珠母贝般细腻水光；如海浪般柔美流畅的纤腰丰臀曲线，身穿缀满夜明珠与贝母流苏的蔚蓝露背鱼尾长裙，手执纯银拍卖槌；背景为幽蓝水幕环绕、夜明珠辉映的地下潮音剧场VIP舞台。",
       "statePrompts": {
         "default": {
           "en": "luminous stage-diva three-quarter back-turned portrait under bioluminescent aqua spotlights, turning smoothly over her pearlescent bare shoulder to showcase her backless night-pearl fishtail evening gown, left hand resting ornate silver auction gavel delicately near collarbone while right fingers cup subtly beside her translucent coral ear-fin as if listening to viewer's heartbeat, hauntingly enchanting knowing smile",
@@ -1238,7 +1238,7 @@
         },
         "subjugated": {
           "en": "dreamy crystal-spring intimate portrait, resting gracefully in glowing tranquil spring water with her iridescent ocean-blue and violet mermaid tail coiled gently beneath surface, hands clasped softly near her chest singing a private ancient siren love-aria for viewer alone, pure radiant devotion melting away all stage aloofness",
-          "zh": "臣服（化尾澄泉·独献求偶歌）：清净灵泉水晶池私密构图，彻底卸下暗拍欢场假面，在澄澈微光水池中化出梦幻蓝紫渐变鳞尾轻舒，双手合轻托心口只为尊上一人温柔展喉低吟古老求偶圣歌，眼神纯粹痴迷"
+          "zh": "臣服（化尾澄泉·独献求偶歌）：清净灵泉水晶池私密构图，彻底卸下暗拍沙龙假面，在澄澈微光水池中化出梦幻蓝紫渐变鳞尾轻舒，双手合轻托心口只为尊上一人温柔展喉低吟古老求偶圣歌，眼神纯粹痴迷"
         }
       },
       "rubySoul": "Écoute Désabusée × Résonance Brisée（能从心跳听穿谎言的22岁外表深海海妖皇血首席拍卖师，被至高神魂反震唱破高音后渴望只为一人展喉）",
@@ -1288,5 +1288,7 @@
       "en": "lowres, worst quality, bad quality, bad anatomy, bad hands, extra digits, missing fingers, fused fingers, deformed limbs, extra limbs, cross-eyed, blurry, jpeg artifacts, watermark, text, signature, username, logo, underage, child, loli, chibi, super deformed, modern casual clothes, smartphone, modern car",
       "zh": "低分辨率，最差画质，解剖结构崩坏，手部畸形，多余手指，肢体错位，多余肢体，斗鸡眼，模糊，压缩伪影，水印，文字签名，标志，未成年外观，幼态化比例，Q版大头，现代休闲T恤牛仔裤，手机等现代穿帮物品"
     }
-  }
+  },
+  "_cdnBase": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/portraits_v33",
+  "_tag": "v3.3.2"
 }

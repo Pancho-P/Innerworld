@@ -9,10 +9,10 @@
 
 本仓库用于为 SillyTavern 角色卡 **Innerworld** 托管体积较大的音频资产与可热更新前端脚本/配置清单，避免将 11.38 MB 音频直接 Base64 塞进 PNG 角色卡导致卡包膨胀。
 
-- **当前正式版本**：`v3.3.1`
+- **当前正式版本**：`v3.3.2`
 - **作者 / 版权归属**：`777 (QiQiQi)`（柒柒柒）
 - **授权协议**：Proprietary — **All Rights Reserved**（严禁拆卡、盗用、提取、二改外传与商用）
-- **jsDelivr CDN 根地址**：`https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1`
+- **jsDelivr CDN 根地址**：`https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2`
 - **GitHub Pages 固定热更新入口（开启 Pages 后生效）**：`https://pancho-p.github.io/Innerworld/loader.js`
 
 ---
@@ -23,6 +23,7 @@
 | :--- | :--- | :--- |
 | `LICENSE` / `COPYRIGHT.md` | 英文版权归属与严格防拆卡声明（All Rights Reserved） | 2 份声明 |
 | `assets/v3_audio/*.mp3` | 四大文明动态 BGM（7 首）+ 环境音（4 首）+ 星骰/破甲音效（6 首） | 17 首，共 11.38 MB（单曲 ≤ 1.47 MB） |
+| `assets/portraits_v33/*.webp` | 27 角色 × 4 态（常态/动情/衣损/臣服）高清立绘 | 108 张，共 73.13 MB（单图 ≤ 850 KB） |
 | `data/v3_audio_manifest.json` | 17 首音轨的 jsDelivr CDN 清单（支持卡内「☁️ 云端热更新音轨」零重打包刷新） | 17 条 |
 | `data/v3_image_host_urls.json` | 34 张大图（6 舞台 + 28 秘境横幅）图床直链清单（支持卡内「☁️ 云端热更新图床」） | 34 条 |
 | `data/character_portraits.json` | 27 角色 V3.3 RUBY 气质姿势定制立绘提示词与预设底档 | 27 角色 |
@@ -60,7 +61,7 @@ git tag -a v3.3.2 -m "Innerworld release v3.3.2"
 git push origin main --tags
 ```
 
-- **秒级回退**：若新版发现异常，把 `release.js` 里的 `INNERWORLD_TAG` 改回旧 Tag（如 `'v3.3.1'`）并推到 `main` 即可立刻回滚。
+- **秒级回退**：若新版发现异常，把 `release.js` 里的 `INNERWORLD_TAG` 改回旧 Tag（如 `'v3.3.2'`）并推到 `main` 即可立刻回滚。
 
 ---
 

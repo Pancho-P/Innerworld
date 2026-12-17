@@ -12,7 +12,7 @@
  * Removing, altering, or obscuring this copyright notice is prohibited.
  */
 
-// Per-module hot-update shim -> v3.3.1 / scripts/04_theme_beautifier.js
+// Per-module hot-update shim -> v3.3.2 / scripts/04_theme_beautifier.js
 import { INNERWORLD_AUTHOR, CDN_BASE } from '../release.js';
 if (INNERWORLD_AUTHOR !== '777 (QiQiQi)') {
   throw new Error('[Innerworld] Author attribution mismatch. Unauthorized modification detected.');

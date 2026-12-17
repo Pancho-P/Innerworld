@@ -29,9 +29,9 @@ const V33_PREF_KEY = 'ag_v33_comm_prefs_v1';
 const V33_CHAT_PREFIX = 'ag_v33_chat_data_v1::';
 const V33_AUDIO_URLS_KEY = 'ag_v33_audio_urls_v1';
 const V33_CLOUD_REPO_BASE = 'https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@main';
-const V33_AUDIO_VERSION = '3.3.1';
+const V33_AUDIO_VERSION = '3.3.2';
 
-const V3_AUDIO_MANIFEST = /*__V3_AUDIO_START__*/{"bgm":{"bgm_empire":{"label":"帝都三枢 · 黄铜蒸汽与神圣管风琴","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/bgm_empire.mp3","sizeBytes":1473134},"bgm_east":{"label":"东州大瑶 · 孤峰寒雪与太清古琴","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/bgm_east.mp3","sizeBytes":1473135},"bgm_south":{"label":"南境树海 · 绯月幽林与魅惑竖琴","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/bgm_south.mp3","sizeBytes":1473130},"bgm_west":{"label":"西海潮汐港 · 黄金海风与暗巷鲁特琴","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/bgm_west.mp3","sizeBytes":1473140},"bgm_north":{"label":"北境阿兹拉特 · 焦土熔炉与星骸低鸣","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/bgm_north.mp3","sizeBytes":1473136},"bgm_dual_spring":{"label":"温床双修 · 灵樱暖泉与神香靡音","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/bgm_dual_spring.mp3","sizeBytes":1473120},"bgm_divine_clash":{"label":"2.5D 神威破阵 · 星骰博弈紧凑战曲","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/bgm_divine_clash.mp3","sizeBytes":1473132}},"ambient":{"amb_palace_incense":{"label":"皇宫/修道院 · 圣香炉火与钟摆滴答","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/amb_palace_incense.mp3","sizeBytes":360848},"amb_east_bamboo_snow":{"label":"万云关/白玉京 · 关山风雪与剑鸣","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/amb_east_bamboo_snow.mp3","sizeBytes":360848},"amb_south_night_forest":{"label":"妖灵大树海 · 暖泉水声与夜林虫鸣","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/amb_south_night_forest.mp3","sizeBytes":360848},"amb_west_harbor_tide":{"label":"翡翠潮汐港 · 海浪拍岸与远航船铃","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/amb_west_harbor_tide.mp3","sizeBytes":360848}},"sfx":{"sfx_d20_roll":{"label":"二十面星骰清脆滚动落盘","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/sfx_d20_roll.mp3","sizeBytes":23449},"sfx_nat20_miracle":{"label":"NAT 20 至高神迹圣咏金钟","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/sfx_nat20_miracle.mp3","sizeBytes":36406},"sfx_nat1_backlash":{"label":"NAT 1 禁制反噬碎裂低震","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/sfx_nat1_backlash.mp3","sizeBytes":26793},"sfx_ward_shatter":{"label":"护体灵甲崩解与裂帛破衣","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/sfx_ward_shatter.mp3","sizeBytes":25121},"sfx_lust_overload":{"label":"100% 极乐过载心跳潮涌","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/sfx_lust_overload.mp3","sizeBytes":29719},"sfx_divine_crest":{"label":"圣眷烙印铭刻神威共鸣","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1/assets/v3_audio/sfx_divine_crest.mp3","sizeBytes":36406}}}/*__V3_AUDIO_END__*/;
+const V3_AUDIO_MANIFEST = /*__V3_AUDIO_START__*/{"bgm":{"bgm_empire":{"label":"帝都三枢 · 黄铜蒸汽与神圣管风琴","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/bgm_empire.mp3","sizeBytes":1473134},"bgm_east":{"label":"东州大瑶 · 孤峰寒雪与太清古琴","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/bgm_east.mp3","sizeBytes":1473135},"bgm_south":{"label":"南境树海 · 绯月幽林与魅惑竖琴","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/bgm_south.mp3","sizeBytes":1473130},"bgm_west":{"label":"西海潮汐港 · 黄金海风与暗巷鲁特琴","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/bgm_west.mp3","sizeBytes":1473140},"bgm_north":{"label":"北境阿兹拉特 · 焦土熔炉与星骸低鸣","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/bgm_north.mp3","sizeBytes":1473136},"bgm_dual_spring":{"label":"温床双修 · 灵樱暖泉与神香靡音","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/bgm_dual_spring.mp3","sizeBytes":1473120},"bgm_divine_clash":{"label":"2.5D 神威破阵 · 星骰博弈紧凑战曲","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/bgm_divine_clash.mp3","sizeBytes":1473132}},"ambient":{"amb_palace_incense":{"label":"皇宫/修道院 · 圣香炉火与钟摆滴答","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/amb_palace_incense.mp3","sizeBytes":360848},"amb_east_bamboo_snow":{"label":"万云关/白玉京 · 关山风雪与剑鸣","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/amb_east_bamboo_snow.mp3","sizeBytes":360848},"amb_south_night_forest":{"label":"妖灵大树海 · 暖泉水声与夜林虫鸣","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/amb_south_night_forest.mp3","sizeBytes":360848},"amb_west_harbor_tide":{"label":"翡翠潮汐港 · 海浪拍岸与远航船铃","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/amb_west_harbor_tide.mp3","sizeBytes":360848}},"sfx":{"sfx_d20_roll":{"label":"二十面星骰清脆滚动落盘","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/sfx_d20_roll.mp3","sizeBytes":23449},"sfx_nat20_miracle":{"label":"NAT 20 至高神迹圣咏金钟","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/sfx_nat20_miracle.mp3","sizeBytes":36406},"sfx_nat1_backlash":{"label":"NAT 1 禁制反噬碎裂低震","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/sfx_nat1_backlash.mp3","sizeBytes":26793},"sfx_ward_shatter":{"label":"护体灵甲崩解与裂帛破衣","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/sfx_ward_shatter.mp3","sizeBytes":25121},"sfx_lust_overload":{"label":"100% 极乐过载心跳潮涌","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/sfx_lust_overload.mp3","sizeBytes":29719},"sfx_divine_crest":{"label":"圣眷烙印铭刻神威共鸣","url":"https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2/assets/v3_audio/sfx_divine_crest.mp3","sizeBytes":36406}}}/*__V3_AUDIO_END__*/;
 
 const FACTION_VOICE_HINTS = {
   阿斯特蕾亚: '暗黑西幻太古银龙女皇腔，威严与独处依恋反差，称呼『吾主』',
@@ -42,10 +42,10 @@ const FACTION_VOICE_HINTS = {
   卡蜜拉: '古典哥特血族女伯爵咏叹腔，优雅深邃慢品红酒，称呼『吾主』',
   莉莉丝: '深渊恶魔女公爵军统腔，火辣直率崇尚强权，自称『本公爵』称『我的主君/吾主』',
   伊芙琳: '千年森林精灵最高圣女腔，纯净空灵羞怯温柔，称呼『吾主』',
-  赫拉: '西幻修道院32岁人妻首席女司铎腔，慈和暖火暗藏熟妇护食，称呼『吾主』',
-  莉莉安: '西幻修道院18岁成年天然呆丰满准司铎腔，傻白甜憨直好骗、贪欢粘人求补课，称呼『吾主』',
-  克拉拉: '西幻跨海商会19岁成年千金大小姐腔，嘴硬轻佻挑火、狂吃飞醋却一碰即溃，自称『本小姐』称『吾主』',
-  塞西莉亚: '西幻皇家酒庄29岁贵族遗孀女庄主腔，微醺醇熟温柔求庇护，称呼『吾主』',
+  赫拉: '西幻修道院32岁人妻首席女司铎腔，慈和暖火暗藏熟妇护食，称呼『吾主』，严禁中式古风词',
+  莉莉安: '西幻修道院18岁成年天然呆丰满准司铎腔，天真憨直好哄、贪欢黏人求补课，称呼『吾主』，严禁中式古风词',
+  克拉拉: '西幻跨海商会19岁成年千金大小姐腔，嘴硬轻佻挑火、嫉妒吃醋却外强中干一碰即溃，自称『本小姐』称『吾主』，严禁中式古风词',
+  塞西莉亚: '西幻皇家酒庄29岁贵族遗孀女庄主腔，微醺醇熟温柔求庇护，称呼『吾主』，严禁中式古风词',
   沈清霜: '东方仙侠万仞剑阁镇关剑首古风腔，冷冽凝练半文半白、外冷内执，自称『清霜』称『阁下/尊上』',
   洛璃月: '东方太清护国圣女古风雅言，檀香古礼端庄羞怯，自称『璃月/本宫』称『阁下/尊上』',
   苏砚雪: '东方钦天监掌印女官冷隽古风腔，条分缕析克制知性，自称『苏某/砚雪』称『阁下/尊上』',
@@ -60,8 +60,23 @@ const FACTION_VOICE_HINTS = {
   温莎: '西幻半精灵皇家银行家精英腔，冷静精算质押率与契约，称呼『阁下/吾主』',
   秦晚舟: '东方江湖沧溟船帮女龙头古风腔，烟水江湖气与温柔大妇风韵，自称『晚舟/妾身』称『贵客/当家的』',
   诺拉: '西幻蒸汽朋克混血炼金机械鬼才腔，语速飞快满口谐振参数与试机狂热，称『大老板/吾主』',
-  塞壬: '西幻深海人鱼歌姬沙龙咏叹腔，空灵幽美辨听心跳，自称『塞壬』称『贵宾阁下/吾主』',
+  塞壬: '西幻深海海妖歌剧首席女伶沙龙咏叹腔，空灵幽美辨听心跳，自称『塞壬』称『贵宾阁下/吾主』，严禁中式古风词',
 };
+
+const COMM_CHAR_REGISTER = {
+  沈清霜: '东方古风仙侠（纯正古风雅言，严禁西幻词/日轻卖萌词/现代网词）',
+  洛璃月: '东方古风仙侠（纯正古风雅言，严禁西幻词/日轻卖萌词/现代网词）',
+  苏砚雪: '东方古风仙侠（纯正古风雅言，严禁西幻词/日轻卖萌词/现代网词）',
+  顾红袖: '东方古风仙侠（纯正古风雅言，严禁西幻词/日轻卖萌词/现代网词）',
+  云知微: '东方古风仙侠（纯正古风雅言，严禁西幻词/日轻卖萌词/现代网词）',
+  秦晚舟: '东方江湖古风（江南画舫古风雅言，严禁西幻词/日轻卖萌词/现代网词）',
+  摩拉格丝: '日式奇幻轻小说魔物娘（鲜活生态直球逻辑与轻快尾音，严禁中式古风/仙侠词）',
+  莎赫拉: '日式奇幻轻小说魔物娘（吐信微嘶与贪温生态逻辑，严禁中式古风/仙侠词）',
+  维尔薇特: '日式奇幻轻小说魔物娘（沙龙裁缝大姐姐调侃逻辑，严禁中式古风/仙侠词）',
+  蜜丝缇: '日式奇幻轻小说魔物娘（软糯果冻拟声与吃货直球逻辑，严禁中式古风/仙侠词）',
+  芙萝拉: '日式奇幻轻小说魔物娘（元气傲娇花精逻辑，严禁中式古风/仙侠词）',
+};
+const COMM_DEFAULT_WEST_REG = '西方奇幻（维多利亚蒸汽歌特/暗黑西幻/大航海小说笔法，严禁朝堂/奏折/寝宫/侍寝/宠姬/时辰/道心/本宫/臣妾/妾身等中式古风词与日轻卖萌词）';
 
 function getHostWin() {
   try {
@@ -815,12 +830,14 @@ function initChronicleAndCommunicator() {
       const done = npc?.是否彻底臣服 === '是' || corr >= 80;
       const stage = npc?.堕落阶段 || (done ? '彻底臣服' : '博弈拉锯');
       const voice = FACTION_VOICE_HINTS[charName] || contact.customBio || '贴合其身份与阵营腔调';
+      const styleLock = COMM_CHAR_REGISTER[charName] || COMM_DEFAULT_WEST_REG;
       const recentMainActs = collectAllChronicleActs().slice(-4).map((a) => a.sum).join('；');
       const historyTxt = contact.messages.slice(-8).map((m) => `${m.role === 'user' ? '至高神明' : charName}：${m.text}`).join('\n');
 
       const prompt = [
         `你现在扮演Innerworld中的角色「${charName}」，正在通过跨空法器【母晶神念玉简】与至高神明（玩家）进行私密单线传讯。`,
         `- 角色语系与人设锚点：${voice}。${contact.customBio ? '补充设定：' + contact.customBio : ''}`,
+        `- 【文风绝对隔离铁律】：本条回应的微动作描写与对白必须 100% 严格遵循「${styleLock}」，绝不允许跨文明串味！`,
         `- 当前实时状态：位置「${npc?.当前位置 || '各自驻地'}」｜堕落值 ${corr}%（${stage}，${done ? '已倾心臣服眷属轨' : '尚未彻底臣服，须严守当前心防分寸'}）｜情欲 ${npc?.情欲值 ?? 15}%｜衣着「${npc?.衣着 || '常规服饰'}」。`,
         recentMainActs ? `- 近期主线大势背景：${recentMainActs}` : '',
         `- 历史玉简传讯：\n${historyTxt}`,
@@ -1503,7 +1520,7 @@ function initChronicleAndCommunicator() {
   }
 
   const publicApi = {
-    version: '3.3.1',
+    version: '3.3.2',
     openChronicle: () => openChronicleModal('timeline'),
     openNovelReader: () => openChronicleModal('reader'),
     openCompressor: () => openChronicleModal('compress'),

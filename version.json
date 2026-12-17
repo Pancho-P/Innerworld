@@ -5,16 +5,18 @@
   "license": "Proprietary — All Rights Reserved",
   "copyright": "Copyright (c) 2026 777 (QiQiQi). All Rights Reserved.",
   "antiRippingNotice": "Unauthorized card ripping, unpacking, decompilation, reverse engineering, scraping, asset/prompt extraction, repackaging, redistribution, resale, or AI model training using Innerworld is strictly prohibited without prior written permission from the author, 777 (QiQiQi).",
-  "version": "3.3.1",
-  "tag": "v3.3.1",
-  "updatedAt": "2026-12-16T05:55:18+08:00",
+  "version": "3.3.2",
+  "tag": "v3.3.2",
+  "updatedAt": "2026-12-18T04:00:30+08:00",
   "repo": "https://github.com/Pancho-P/Innerworld",
-  "cdnBase": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.1",
+  "cdnBase": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2",
   "pagesLoaderUrl": "https://pancho-p.github.io/Innerworld/loader.js",
   "jsdelivrLoaderUrl": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@main/loader.js",
   "counts": {
     "audioTracks": 17,
     "audioTotalBytes": 11933213,
+    "portraitImages": 108,
+    "portraitsTotalBytes": 76686520,
     "imageHostUrls": 34,
     "embeddedRelics": 8,
     "characters": 27,
@@ -25,6 +27,438 @@
     ".gitignore": {
       "bytes": 58,
       "sha256": "c0415c839545eb9d12901b93039bbde8ed58c1b7338282cb482e180b0d2501ea"
+    },
+    "assets/portraits_v33/astrea_aroused.webp": {
+      "bytes": 704580,
+      "sha256": "368a0322e7a327d1f3413b2c2af95d0cee6dee716739b5095216ce794c273457"
+    },
+    "assets/portraits_v33/astrea_damaged.webp": {
+      "bytes": 760942,
+      "sha256": "93b089a4d01241bd545ceb14bb43af85b5de784687afd761891ff93ea49d3c40"
+    },
+    "assets/portraits_v33/astrea_default.webp": {
+      "bytes": 764706,
+      "sha256": "662e3824a6bf32fb389aa7c4178306077315d0fd4c89d353a0a20b76411a15a1"
+    },
+    "assets/portraits_v33/astrea_subjugated.webp": {
+      "bytes": 762428,
+      "sha256": "a3d6642a9379100e4ae0652c3d1ce4f87b179961083bf371a1a9238309f64c99"
+    },
+    "assets/portraits_v33/carmilla_aroused.webp": {
+      "bytes": 540338,
+      "sha256": "48735934504201e45992f400c1321b835ec61db4172a0d1501eda27cce4a9cac"
+    },
+    "assets/portraits_v33/carmilla_damaged.webp": {
+      "bytes": 630380,
+      "sha256": "8809f589fdedc2ab86a801c9c5a256c6467ebd8f6c83793812e36fd5b8265939"
+    },
+    "assets/portraits_v33/carmilla_default.webp": {
+      "bytes": 571720,
+      "sha256": "9a939abf0a27d0f5661a91a79fa8e7c5d45c236ff96363de40c513270d01d5cd"
+    },
+    "assets/portraits_v33/carmilla_subjugated.webp": {
+      "bytes": 617234,
+      "sha256": "5c3a89e15585663b8ea5516e90e674c2240de0e7bd2195a5a6d828bc37397ec3"
+    },
+    "assets/portraits_v33/cecilia_aroused.webp": {
+      "bytes": 687112,
+      "sha256": "721f148bd22f1e593af69277a9335069482584e1eb8bb38ee349e864bb5053d5"
+    },
+    "assets/portraits_v33/cecilia_damaged.webp": {
+      "bytes": 746948,
+      "sha256": "9c7249ba11c991f8b507ae43ee8988ce39cc21bcf31c3e8842f3cce4d51333a4"
+    },
+    "assets/portraits_v33/cecilia_default.webp": {
+      "bytes": 730908,
+      "sha256": "1ae308802d0a984e1da2df7e85a820946c8a272e2b9dcf74363aab02ee284dad"
+    },
+    "assets/portraits_v33/cecilia_subjugated.webp": {
+      "bytes": 781914,
+      "sha256": "fa180a50ba82cbf3dc2dee3a7fbbb825f8aa76161fc17085efe02531999c50bc"
+    },
+    "assets/portraits_v33/clara_aroused.webp": {
+      "bytes": 679620,
+      "sha256": "ccc6c6f32ffce50ccb5b3f7faa742e2aabde8df01e30785ba04f1b55f6ec7dd9"
+    },
+    "assets/portraits_v33/clara_damaged.webp": {
+      "bytes": 680880,
+      "sha256": "f1f5c913bb28320af8f1cdf5ca9ad7188714c8075f0ac2b226969285108ace0d"
+    },
+    "assets/portraits_v33/clara_default.webp": {
+      "bytes": 580622,
+      "sha256": "5ffa36b33a5062982a50e50264b710ddc42569aff6ac8fb50ff1e937aad9efaa"
+    },
+    "assets/portraits_v33/clara_subjugated.webp": {
+      "bytes": 680548,
+      "sha256": "624a1acde15e635bd208c609b631b3c008e558a90a9f3b24c0299675e4a0a50b"
+    },
+    "assets/portraits_v33/evelyn_aroused.webp": {
+      "bytes": 763004,
+      "sha256": "18a211f4865517dda439c03aec5d8f3c11d45c2c874d6fcc600cfa273e55ca17"
+    },
+    "assets/portraits_v33/evelyn_damaged.webp": {
+      "bytes": 823000,
+      "sha256": "d19518640ff4dff23c0bf8bee3f9df00f98e2937975388a6abd301db297ecf87"
+    },
+    "assets/portraits_v33/evelyn_default.webp": {
+      "bytes": 814784,
+      "sha256": "bafe22355e754945d9ecc918acd056985db6b346358daaaa700c249641904983"
+    },
+    "assets/portraits_v33/evelyn_subjugated.webp": {
+      "bytes": 788972,
+      "sha256": "df6c1bb0a98ebb8a958ad26e715ebe05cb4d3a9e1785321d41dcad8903e03d55"
+    },
+    "assets/portraits_v33/flora_aroused.webp": {
+      "bytes": 736148,
+      "sha256": "8caa2b32d08c560b2c079ecbf0ecec73fe721026adb29de49f393b2ee4d7b275"
+    },
+    "assets/portraits_v33/flora_damaged.webp": {
+      "bytes": 789512,
+      "sha256": "6dca691a9fa9ada0a193735ea9382d94645d0f33895bd6ec260c0cb4f46efd1b"
+    },
+    "assets/portraits_v33/flora_default.webp": {
+      "bytes": 804648,
+      "sha256": "6449542b6193eb5cee85bb655a213ba5bfa7dff3799f3fd9c1f5e9be5f84e920"
+    },
+    "assets/portraits_v33/flora_subjugated.webp": {
+      "bytes": 869088,
+      "sha256": "bf80a6657ad2ca8195aacb94f9846aba6f40263a6463fcc1be3d87b76673ff24"
+    },
+    "assets/portraits_v33/gu_hongxiu_aroused.webp": {
+      "bytes": 613010,
+      "sha256": "afd9daa79764849da5f065447834127d2fd8c12e9db350532b8ac5b42739daf8"
+    },
+    "assets/portraits_v33/gu_hongxiu_damaged.webp": {
+      "bytes": 706164,
+      "sha256": "1279794dd2494b266cf353077eaa6f07fa157636347fca8ba31b6b6ca0ca13e2"
+    },
+    "assets/portraits_v33/gu_hongxiu_default.webp": {
+      "bytes": 665628,
+      "sha256": "8d62777b181e25d0e825b61d4198070a0adf55b080f6079e9080b19299711847"
+    },
+    "assets/portraits_v33/gu_hongxiu_subjugated.webp": {
+      "bytes": 676884,
+      "sha256": "ea4b66eb5f3fd8d519ba7d5b2d6dd79fd227e6850f1e760f85a2cc96e026461c"
+    },
+    "assets/portraits_v33/hera_aroused.webp": {
+      "bytes": 611704,
+      "sha256": "5c04c98d7c9e3723e6525c10dea1720d01c79fa331c2a20aec43d505afd03ee0"
+    },
+    "assets/portraits_v33/hera_damaged.webp": {
+      "bytes": 631004,
+      "sha256": "eeb3614994ccfee89be4864914c7936ae9145e71b57880174c7a1d6534e14beb"
+    },
+    "assets/portraits_v33/hera_default.webp": {
+      "bytes": 608056,
+      "sha256": "7d45802d753af9e5d4d67020c4e5eb34a106ab20384792745e61afa0f697147f"
+    },
+    "assets/portraits_v33/hera_subjugated.webp": {
+      "bytes": 619458,
+      "sha256": "be10a3d6b58160df49c5fdee4d29365a72a32f48be214c06b7523e65b2a49987"
+    },
+    "assets/portraits_v33/ignis_aroused.webp": {
+      "bytes": 678218,
+      "sha256": "bbbfb44445d5cb2f37f89ce17fe39bfbd7379a516aada6bc9aaed3c39d06e72f"
+    },
+    "assets/portraits_v33/ignis_damaged.webp": {
+      "bytes": 806392,
+      "sha256": "6311a466f46720af3db8380047350532e3070f2b0d8f23dcd733e8fe33a97260"
+    },
+    "assets/portraits_v33/ignis_default.webp": {
+      "bytes": 804646,
+      "sha256": "f4ca9a30893a1680ae96b43ae52a13cc9c6bfdc0faefed5f92f5c9e5fc93dcf8"
+    },
+    "assets/portraits_v33/ignis_subjugated.webp": {
+      "bytes": 677840,
+      "sha256": "3a1a6b4ab9814c41bf26249eee1528263e00321f3bc3c2635c79a63b16633a86"
+    },
+    "assets/portraits_v33/lilian_aroused.webp": {
+      "bytes": 619572,
+      "sha256": "ab95de1f43181b6f22edd5c170123e752d0250c5d817f4c678c938fc89262bd4"
+    },
+    "assets/portraits_v33/lilian_damaged.webp": {
+      "bytes": 688478,
+      "sha256": "50c70d746c3d3b886b890433f17c6c9029935299638e75e925019ed123d3d3eb"
+    },
+    "assets/portraits_v33/lilian_default.webp": {
+      "bytes": 593142,
+      "sha256": "ad488ac46e897db25a7726685a982c38c535bbef3eb39ffa29a099ce02953622"
+    },
+    "assets/portraits_v33/lilian_subjugated.webp": {
+      "bytes": 674970,
+      "sha256": "080f1529c29d3b95cca98b165dd70147247c4fb555c418bfeb050ca5412d0ecb"
+    },
+    "assets/portraits_v33/lilith_aroused.webp": {
+      "bytes": 626570,
+      "sha256": "0e6f1a605c5cc85dd673cb51b8a92fbb749abb09a804248e52342daf0ef492db"
+    },
+    "assets/portraits_v33/lilith_damaged.webp": {
+      "bytes": 665964,
+      "sha256": "74dd9cdfcb525fb61cc9ca498437ae290d08bb0c51d416d202dbc5c2147fa1d3"
+    },
+    "assets/portraits_v33/lilith_default.webp": {
+      "bytes": 553800,
+      "sha256": "21a410d4f8f881d6c1b9a4561ab55b284f443eefa33544409c24deee3cf523e9"
+    },
+    "assets/portraits_v33/lilith_subjugated.webp": {
+      "bytes": 590472,
+      "sha256": "f3e2de5eab09ba14a3954eeb7af31151cb104c4eb8b8ec651646ee4f02841d79"
+    },
+    "assets/portraits_v33/liliya_aroused.webp": {
+      "bytes": 693526,
+      "sha256": "10edbe77ea75588cebc48ce09ddb420994b8027df8578d4769ef5f835acac402"
+    },
+    "assets/portraits_v33/liliya_damaged.webp": {
+      "bytes": 760982,
+      "sha256": "3c1b9b52301a88cee4772395241e915ac5cbd2d616013f5160ce174673c21d7d"
+    },
+    "assets/portraits_v33/liliya_default.webp": {
+      "bytes": 711794,
+      "sha256": "3ba8666b87d07033f91f75e094cd2a74daebbedf5b54f311d7b9029a4b9c9750"
+    },
+    "assets/portraits_v33/liliya_subjugated.webp": {
+      "bytes": 693956,
+      "sha256": "57ec76fbf9ef52a7495e05ea56230eb1bbd28abdaf8e2b8bea54f9deb460eea3"
+    },
+    "assets/portraits_v33/luo_liyue_aroused.webp": {
+      "bytes": 655206,
+      "sha256": "88d652a908eacd32dd2578abb07f9b952547adc3fb1413938f2661396fa01552"
+    },
+    "assets/portraits_v33/luo_liyue_damaged.webp": {
+      "bytes": 738376,
+      "sha256": "1ad1219b0b5da87e50f98b21d298b04794c0c688018dd6d01446ebf92a0cee31"
+    },
+    "assets/portraits_v33/luo_liyue_default.webp": {
+      "bytes": 676178,
+      "sha256": "cb6785b8c2cdf84ed5cd9cd204238524dc65e40e425ec302c013fafd5f744b6f"
+    },
+    "assets/portraits_v33/luo_liyue_subjugated.webp": {
+      "bytes": 688084,
+      "sha256": "14a399478fe3dfcff2d4fecc1dacbd0fc8d80d171441a7f07506e46c54d60366"
+    },
+    "assets/portraits_v33/misty_aroused.webp": {
+      "bytes": 731128,
+      "sha256": "265f3a6f555e3c5588ae7d7f71542d898f0e46842bb8a5525f4abd170e42be0f"
+    },
+    "assets/portraits_v33/misty_damaged.webp": {
+      "bytes": 866438,
+      "sha256": "c39291ab85e0e8c4e756dc3929dc97f3e1f96c4bedc237795d76aa081d541000"
+    },
+    "assets/portraits_v33/misty_default.webp": {
+      "bytes": 662250,
+      "sha256": "133643c5705e9ff2852899f14322aec147e21d9ceef577dbb8973e2abf6d85c1"
+    },
+    "assets/portraits_v33/misty_subjugated.webp": {
+      "bytes": 864040,
+      "sha256": "acade30ed63575def042319b9bfadebe52609428e99b81a85e5b69dcb862ec71"
+    },
+    "assets/portraits_v33/morageth_aroused.webp": {
+      "bytes": 694084,
+      "sha256": "416e733f981d509b614cc02b406477eda2321aea7198980f152600f8f58ee80d"
+    },
+    "assets/portraits_v33/morageth_damaged.webp": {
+      "bytes": 818676,
+      "sha256": "aed952d4457e3b1bd1f9fe08eb01d20d6832f06b8e0cdb59448c8b8e45a61605"
+    },
+    "assets/portraits_v33/morageth_default.webp": {
+      "bytes": 728420,
+      "sha256": "7ed09d69716bffce7b14dec9627f972af14c00409e99d1b71349d9918e8d4ac5"
+    },
+    "assets/portraits_v33/morageth_subjugated.webp": {
+      "bytes": 806538,
+      "sha256": "c91038aee331ceb6f6f3eb4b9406b63b8e763dd6c1e813432098b91921a18f4f"
+    },
+    "assets/portraits_v33/nora_aroused.webp": {
+      "bytes": 760370,
+      "sha256": "1b9c114b68ca1381ec35297f0f755b07586a675eac2006943fd0ed261fc36b21"
+    },
+    "assets/portraits_v33/nora_damaged.webp": {
+      "bytes": 822434,
+      "sha256": "33ffffbfc1c75b2be7e53ace1e988e03c267a096838ff9350055f38af17d69d2"
+    },
+    "assets/portraits_v33/nora_default.webp": {
+      "bytes": 752438,
+      "sha256": "fa0f556240dd3306d00043db9246b156905538ff6bb1ac23b12193cbbb46ef16"
+    },
+    "assets/portraits_v33/nora_subjugated.webp": {
+      "bytes": 740540,
+      "sha256": "5cdf2632cb54c2bca5fbfbd9b2e878192f4e6d69d9b3331f2c4c8e38512f8679"
+    },
+    "assets/portraits_v33/qin_wanzhou_aroused.webp": {
+      "bytes": 639290,
+      "sha256": "1b9dad99873db0d2958fbb24af03e7682b933b027c9a10997fc356114e81dce3"
+    },
+    "assets/portraits_v33/qin_wanzhou_damaged.webp": {
+      "bytes": 696474,
+      "sha256": "2c4bd3648cc86d0a3c74cbe4a0049cd24811080a1423fc0881621abca115189b"
+    },
+    "assets/portraits_v33/qin_wanzhou_default.webp": {
+      "bytes": 659676,
+      "sha256": "b281a68da2567be33f6e8e15512e07c5d09b5cefe338dd26cebe2f869542f06f"
+    },
+    "assets/portraits_v33/qin_wanzhou_subjugated.webp": {
+      "bytes": 734476,
+      "sha256": "a54245b656f5250067ff769c317f5d264bbc875d207e9aead5e0d95272c8e54d"
+    },
+    "assets/portraits_v33/seraphina_aroused.webp": {
+      "bytes": 752340,
+      "sha256": "e559aef91c2a25d1dd169f4fc2c248194a3be7512717ed89f2803204310164d6"
+    },
+    "assets/portraits_v33/seraphina_damaged.webp": {
+      "bytes": 759692,
+      "sha256": "fdbdb6821912fa0421832b5ee434df575a281f97331e4eaca3aa496449f1a901"
+    },
+    "assets/portraits_v33/seraphina_default.webp": {
+      "bytes": 743442,
+      "sha256": "c6bd2e59f551f0aebcd3aec3cacc9f8327853aea2d05d8b10332025a6dc8e0d7"
+    },
+    "assets/portraits_v33/seraphina_subjugated.webp": {
+      "bytes": 760930,
+      "sha256": "c061cdfc032d6bfb6ba71b4aa122dcb0545587e08479aadebe531273ed072d5f"
+    },
+    "assets/portraits_v33/shahra_aroused.webp": {
+      "bytes": 732532,
+      "sha256": "badeb02601a28ceed678112a2f108de9b4042511a0eeef6df303be574b1a1a3c"
+    },
+    "assets/portraits_v33/shahra_damaged.webp": {
+      "bytes": 832008,
+      "sha256": "9ba442f1f1da6007997b47a40a40d1b1842b6fc2303a4e833346c8a60d7c9ce1"
+    },
+    "assets/portraits_v33/shahra_default.webp": {
+      "bytes": 750398,
+      "sha256": "a6d4c529f57d529275f583e00c8ccba3cef33632abc49da30a33b61685f761e3"
+    },
+    "assets/portraits_v33/shahra_subjugated.webp": {
+      "bytes": 747694,
+      "sha256": "300f99b177fdfdc610c3b58926b4d3228b95904b7d1e19ead719670573a4342f"
+    },
+    "assets/portraits_v33/shen_qingshuang_aroused.webp": {
+      "bytes": 532956,
+      "sha256": "e6bf52e9bd572ebf4bca6fdba8155b3f7089ab225e4631bddff66024f9634219"
+    },
+    "assets/portraits_v33/shen_qingshuang_damaged.webp": {
+      "bytes": 701442,
+      "sha256": "01c6ef305996f180b48099dd928b011efb15d04cc52e01b52968f50712435fa6"
+    },
+    "assets/portraits_v33/shen_qingshuang_default.webp": {
+      "bytes": 686288,
+      "sha256": "32ad1bacce8c53a6d029ac141afd9512e0cac2ee3e5fe07f2df7e5d5cf9a5e7c"
+    },
+    "assets/portraits_v33/shen_qingshuang_subjugated.webp": {
+      "bytes": 634858,
+      "sha256": "0c5c86bf081552aede890f147b6c563cffad27accd593ed3a0fe2ad81e8b2a3c"
+    },
+    "assets/portraits_v33/siren_aroused.webp": {
+      "bytes": 746392,
+      "sha256": "58ca773955ea959347f6a0c1084c431880e265cf0a9a9131128a2e9db1b2405e"
+    },
+    "assets/portraits_v33/siren_damaged.webp": {
+      "bytes": 790790,
+      "sha256": "7da1becbdb74355e8630c23f1e13652a989b5ef2ec29d2fc76d11258b7919d32"
+    },
+    "assets/portraits_v33/siren_default.webp": {
+      "bytes": 718422,
+      "sha256": "5ee6b474828845cc65563290d38a544a0699ef4f9ae9ababb52fd3366771fc48"
+    },
+    "assets/portraits_v33/siren_subjugated.webp": {
+      "bytes": 820648,
+      "sha256": "a8d53272c16abe21da6906bb2feca34c8b489379008d5b5bbba086db324d037e"
+    },
+    "assets/portraits_v33/skye_aroused.webp": {
+      "bytes": 711468,
+      "sha256": "2998565ae24231447843bdf6abfedb562275d554daf7f9418d96cdfe283c1ebe"
+    },
+    "assets/portraits_v33/skye_damaged.webp": {
+      "bytes": 748810,
+      "sha256": "a9f90d6a051f352b9bf2092a3b48a73c3f3c049230c8b535df7def3080fb2e32"
+    },
+    "assets/portraits_v33/skye_default.webp": {
+      "bytes": 710610,
+      "sha256": "3131cc353652e5b57448c23fa0ff7ed168ae9ecb5f8006c8843f618dbea7d3d0"
+    },
+    "assets/portraits_v33/skye_subjugated.webp": {
+      "bytes": 781506,
+      "sha256": "67965682524f637b0296ffadeb76296f8dd70d8573f2f35256866b0178699e6b"
+    },
+    "assets/portraits_v33/su_yanxue_aroused.webp": {
+      "bytes": 555836,
+      "sha256": "eb479ad8205a80d019a6bad4f775d36298f10fe075f79ebfb20196d48a090301"
+    },
+    "assets/portraits_v33/su_yanxue_damaged.webp": {
+      "bytes": 662428,
+      "sha256": "2b61ac363971be57121b5a964fa9cef2cef9621659151ac2ccee8ccade4b5fac"
+    },
+    "assets/portraits_v33/su_yanxue_default.webp": {
+      "bytes": 581316,
+      "sha256": "6daa88dfad745246feab0532aca82bcb1d5ccc66e18322d8a64e1e35e2405516"
+    },
+    "assets/portraits_v33/su_yanxue_subjugated.webp": {
+      "bytes": 634416,
+      "sha256": "fa79372bb7cca51f9fac7f8efea3d98eb3a075ebcbdf3e027898c1c11b41fb77"
+    },
+    "assets/portraits_v33/valentina_aroused.webp": {
+      "bytes": 749996,
+      "sha256": "8054add6361acd54f44519fe42c6dd2dab72c9f9a5d32329e381b85917375aef"
+    },
+    "assets/portraits_v33/valentina_damaged.webp": {
+      "bytes": 735530,
+      "sha256": "e6005efb5ef87f3c5265da24f292ae97806ef910d701816f0d600d5f9093b38f"
+    },
+    "assets/portraits_v33/valentina_default.webp": {
+      "bytes": 775518,
+      "sha256": "9af961c7c01aed1f47bf8645c06a5e18f47210a03c92cd8595b4caa2e477a8d6"
+    },
+    "assets/portraits_v33/valentina_subjugated.webp": {
+      "bytes": 802976,
+      "sha256": "429e1fa3ff258b3f182c2fc5e4654db8909a7325f68fa090f7cb6f3642dee365"
+    },
+    "assets/portraits_v33/velvet_aroused.webp": {
+      "bytes": 699492,
+      "sha256": "ff0c88ea65870dc2e5b0c53d42d5eee886893245909384760532bd5e44e13995"
+    },
+    "assets/portraits_v33/velvet_damaged.webp": {
+      "bytes": 796976,
+      "sha256": "17c63595142d5d41b8d0b2589acc07ad8cb0318f88ab0c2f4960a49f33684e51"
+    },
+    "assets/portraits_v33/velvet_default.webp": {
+      "bytes": 697236,
+      "sha256": "d03435cb397661ccbd731cc7ce89728776e676c492827a3a7a69dba3efd69527"
+    },
+    "assets/portraits_v33/velvet_subjugated.webp": {
+      "bytes": 839390,
+      "sha256": "667ebcc3b65c27382371fb912421ea3618a64d6da6dc7aad25d07302bf7d79a5"
+    },
+    "assets/portraits_v33/windsor_aroused.webp": {
+      "bytes": 654878,
+      "sha256": "8bee48d0cedd39ed51f026c9c812c1a001b34db662dea934cf91c749d713c4ef"
+    },
+    "assets/portraits_v33/windsor_damaged.webp": {
+      "bytes": 644678,
+      "sha256": "5ac4d02434005804f3b693c769fc3c60001f04c490578afb2ac04705c9e3bcaa"
+    },
+    "assets/portraits_v33/windsor_default.webp": {
+      "bytes": 613094,
+      "sha256": "0a013961867960f9f5622e1b6d29805d295fda643029a2ec031d65078ac40312"
+    },
+    "assets/portraits_v33/windsor_subjugated.webp": {
+      "bytes": 685888,
+      "sha256": "8417f51c6c68e07326b5ce195d8a2dee5c9782a4a52ac38471c4de4c54416ccd"
+    },
+    "assets/portraits_v33/yun_zhiwei_aroused.webp": {
+      "bytes": 681106,
+      "sha256": "751e57d828ea155264c40545c7ea9b6caad6d387d2289ca720ff991f094c2ff2"
+    },
+    "assets/portraits_v33/yun_zhiwei_damaged.webp": {
+      "bytes": 780904,
+      "sha256": "31e3a233c8977224c3551be27a5827083a7b2ab5276060403537dd85ce6b5d49"
+    },
+    "assets/portraits_v33/yun_zhiwei_default.webp": {
+      "bytes": 700078,
+      "sha256": "e3748a25c3d9c9d9bd4060da29100ec0753732dc402fd51628d35165561fb9e9"
+    },
+    "assets/portraits_v33/yun_zhiwei_subjugated.webp": {
+      "bytes": 714176,
+      "sha256": "0651146188bc7a2c11773fcf0483ac0efc9cbcbee96dd565ac8356f861bd1f1e"
     },
     "assets/v3_audio/amb_east_bamboo_snow.mp3": {
       "bytes": 360848,
@@ -103,20 +537,20 @@
       "sha256": "095dbc57e4577fdb5bc4396cd44eb65f8f35caa5bfd7c3712b4599553421b17f"
     },
     "data/character_portraits.json": {
-      "bytes": 158266,
-      "sha256": "c8d6c142d4138021c888bfb1faa9750872178a758e9954348407d3a78dd4593f"
+      "bytes": 169648,
+      "sha256": "b548ec26ac091c532fc69faa849e0c41641e6cda5d4943ce7b74c85babcfc23f"
     },
     "data/COPYRIGHT.txt": {
       "bytes": 2257,
       "sha256": "7dab5df78bbecb7b84de8f97e3a8264781a479e33c6658bb5a70b58dff8460fc"
     },
     "data/decree_openings.json": {
-      "bytes": 47557,
-      "sha256": "8b4a524273f660fe585a03e53f9d53e84663c8b374126a44ab9dd864db9677cd"
+      "bytes": 47638,
+      "sha256": "8de89725b6c3a0938f2a5b09b0c11bb75afd94162fb14a04fd8cdeec451a6177"
     },
     "data/v3_audio_manifest.json": {
       "bytes": 5019,
-      "sha256": "3b52a86af2ad3104fecce848e175bc51acf175af079890818758f60906ef89b1"
+      "sha256": "b82c8610ac9c6d05d97a29673ab754decc62f1b55740f2023361b31c49f6aea4"
     },
     "data/v3_embedded_relics.json": {
       "bytes": 33204,
@@ -144,59 +578,59 @@
     },
     "loaders/02_mvu_zod_schema.js": {
       "bytes": 992,
-      "sha256": "270498d9060664dabe629c83d681ac510af14f7c8169a78895a7d3338a98e97e"
+      "sha256": "b03da8a1b13b052dd946ec77dc58aacff21c2afa655b8dbc02fa1d7f3eb5ef4a"
     },
     "loaders/03_divine_engine.js": {
       "bytes": 990,
-      "sha256": "f26d3f6274f9d3ebdf32c05387fbd002be38a6b61be0e31fdb5a15e924f2cb95"
+      "sha256": "a668005e5e36ebf2e50e422c2ccf2f7cabe158caa5fa5d549ae0c48b24383588"
     },
     "loaders/04_theme_beautifier.js": {
       "bytes": 996,
-      "sha256": "d9ed414e2e2becb080af48fe81c981523206ed9000ec0efe5e15f502fe040815"
+      "sha256": "ab0e8d87f0f1f96d9ca6818883ddae4f0b6fddf68c69111644d56a40f8972f67"
     },
     "loaders/05_divine_eye_codex.js": {
       "bytes": 996,
-      "sha256": "6423196a71b8fde4158cc41c2c9fe31a6a20dbe385b4caa1a23ed0cabad7a987"
+      "sha256": "1804435f990f9d9bc8e69c2da9f2692fc4bec1cf0771e61d28f50c65e6ca0b30"
     },
     "loaders/06_chronicle_and_communicator.js": {
       "bytes": 1016,
-      "sha256": "f4df90d3e72cd71d6c38bb89da0c8f2b765277af95faf57fb130c8d813ca020c"
+      "sha256": "aa80545fcfa8dcbd124c213302721a585db8695d56298d62cf64b86f895ce34d"
     },
     "README.md": {
-      "bytes": 6455,
-      "sha256": "6d8dee821352bf0e878a41aa88f9e991495a9e214fe95b9e54e453b085f9b969"
+      "bytes": 6604,
+      "sha256": "890fddbc8af91ec8559865de9d0ce1c880fb57f251277a3d377f31df9abfd419"
     },
     "release.js": {
       "bytes": 2007,
-      "sha256": "660b6c569f389b5f7d8c0026ca8782337b93b92d8a065f6ee8f544f10eda16a8"
+      "sha256": "156a1e5b8689b66e19a49b5c6890a3f5590f876bd8bbccb0734ba66c8a079f83"
     },
     "scripts/02_mvu_zod_schema.js": {
       "bytes": 6106,
       "sha256": "453d04aaa34dbc67ea2d9b0df97bfd7a760333aac13b623482c01c12a23342f8"
     },
     "scripts/03_divine_engine.js": {
-      "bytes": 53598,
-      "sha256": "7326f3c4ff8ea3ca5e56ee173f1c58346b913cae9cc4d4994bb3a5b315692312"
+      "bytes": 59561,
+      "sha256": "3ba121477be1d1d485739f5fbd548ac5f95b686441be28e91e20fb7ebe1154c3"
     },
     "scripts/04_theme_beautifier.js": {
       "bytes": 80304,
       "sha256": "914bb989e32cb6386628edfd8a46c18480e5cbefb96b73ebc7935b879205ae7c"
     },
     "scripts/05_divine_eye_codex.js": {
-      "bytes": 356171,
-      "sha256": "eee323f0ec9ab5fe8497c40f7d19511d6b3ef56cc8b2964b3b0d75de21c81562"
+      "bytes": 368256,
+      "sha256": "ddb34dda59f1baecccaf3ef5aedf60ccd6b276759c41bbbe10888f47eb682f17"
     },
     "scripts/06_chronicle_and_communicator.js": {
-      "bytes": 75474,
-      "sha256": "87152db21eec2b33a213b931c2f99203a352c25b29b9ae0360ca2c1d8114e9da"
+      "bytes": 77366,
+      "sha256": "29d907e5f2bd578097f5ad4da1f98b4641e378631baf4927614c46c9d5961b91"
     },
     "ui/divine_clash.html": {
       "bytes": 100205,
       "sha256": "21f5925a8118ced50455c61194be0f2b8c135849ffb55fdd6fcc31388ed381cd"
     },
     "ui/homepage.html": {
-      "bytes": 94028,
-      "sha256": "21655ab11607ded2441e2521b86e2b51da5e54ffb2f6ca76cd77d5fdac60deba"
+      "bytes": 94109,
+      "sha256": "d10b2c835a3d79a569bb31757d9d9fe4f819d9e9bf5d2f450567f2b2cfe765c2"
     },
     "ui/statusbar.html": {
       "bytes": 174252,
