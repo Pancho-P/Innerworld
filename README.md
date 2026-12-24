@@ -9,10 +9,10 @@
 
 本仓库用于为 SillyTavern 角色卡 **Innerworld** 托管体积较大的音频资产与可热更新前端脚本/配置清单，避免将 11.38 MB 音频直接 Base64 塞进 PNG 角色卡导致卡包膨胀。
 
-- **当前正式版本**：`v3.4.0`
+- **当前正式版本**：`v3.4.1`
 - **作者 / 版权归属**：`777 (QiQiQi)`（柒柒柒）
 - **授权协议**：Proprietary — **All Rights Reserved**（严禁拆卡、盗用、提取、二改外传与商用）
-- **jsDelivr CDN 根地址**：`https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.4.0`
+- **jsDelivr CDN 根地址**：`https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.4.1`
 - **GitHub Pages 固定热更新入口（开启 Pages 后生效）**：`https://pancho-p.github.io/Innerworld/loader.js`
 
 ---
@@ -61,7 +61,7 @@ git tag -a v3.3.2 -m "Innerworld release v3.3.2"
 git push origin main --tags
 ```
 
-- **秒级回退**：若新版发现异常，把 `release.js` 里的 `INNERWORLD_TAG` 改回旧 Tag（如 `'v3.4.0'`）并推到 `main` 即可立刻回滚。
+- **秒级回退**：若新版发现异常，把 `release.js` 里的 `INNERWORLD_TAG` 改回旧 Tag（如 `'v3.4.1'`）并推到 `main` 即可立刻回滚。
 
 ---
 

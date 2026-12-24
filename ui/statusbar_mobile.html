@@ -1410,6 +1410,7 @@
           <option value="暗曜星冕">🌙 暗曜星冕</option>
           <option value="纯净原生态">🍃 纯净无包裹</option>
         </select>
+        <button type="button" class="fold-btn" id="btn-top-2d" title="动态折跃切换 2D 星脉远征全景前端" style="background:linear-gradient(135deg,#9f1239,#92400e);border-color:#fda4af;color:#fff1f2;font-weight:700;">🗺️ 2D全景</button>
         <button type="button" class="fold-btn" id="btn-fold">▾ 收起</button>
       </div>
     </div>
@@ -3588,6 +3589,24 @@
 
       byId('qcmd-input')?.addEventListener('keydown', (e) => {
         if (e.key === 'Enter') byId('qcmd-send')?.click();
+      });
+
+      byId('btn-top-2d')?.addEventListener('click', () => {
+        try {
+          const topWin = (window.top && window.top !== window) ? window.top : window.parent;
+          const ctrl = topWin && topWin.__IW_LAYER0_CONTROLLER__;
+          if (ctrl && typeof ctrl.enterStoryFrontend === 'function') {
+            ctrl.enterStoryFrontend({ pane: 'pane-realm', mapMode: 'sandbox2d', source: 'statusbar_mobile' });
+            return;
+          }
+          if (topWin && typeof topWin.postMessage === 'function') {
+            topWin.postMessage({ __iw_bridge__: true, cmd: 'ENTER_2D', pane: 'pane-realm', mapMode: 'sandbox2d', source: 'statusbar_mobile' }, '*');
+            return;
+          }
+        } catch (_) {}
+        try {
+          window.parent?.postMessage({ __iw_bridge__: true, cmd: 'ENTER_2D', pane: 'pane-realm', mapMode: 'sandbox2d', source: 'statusbar_mobile' }, '*');
+        } catch (_) {}
       });
 
       const syncInitialMapSelection = (st) => {

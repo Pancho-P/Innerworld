@@ -1390,6 +1390,7 @@
           <option value="暗曜星冕">🌙 暗曜星冕 (星砂紫晶)</option>
           <option value="纯净原生态">🍃 纯净原生态 (无正文美化包裹)</option>
         </select>
+        <button type="button" class="tool-btn" id="btn-top-2d" title="动态折跃进入 2D 星脉远征全景沙盘前端（随时可切回普通正文且保留草稿）" style="background:linear-gradient(135deg,#9f1239,#92400e);border-color:#fda4af;color:#fff1f2;font-weight:700;box-shadow:0 3px 12px rgba(190,18,60,0.35);">🗺️ 2D全景</button>
         <button type="button" class="tool-btn" id="btn-top-chronicle" title="打开帝国圣典编年史、分支读档与长档大总结">📜 圣典/读档</button>
         <button type="button" class="tool-btn" id="btn-top-reader" title="打开纯享实体书小说阅读模式">📖 阅读器</button>
         <button type="button" class="tool-btn" id="btn-top-comm" title="打开悬浮母晶神念玉简（跨空私聊与暗夜密报）">🔮 神念玉简</button>
@@ -3480,6 +3481,24 @@
       byId('btn-use-relic')?.addEventListener('click', () => {
         if (!selectedRelicKey) return;
         fillSlash(`取出并催动圣物【${selectedRelicKey}】，对`);
+      });
+
+      byId('btn-top-2d')?.addEventListener('click', () => {
+        try {
+          const topWin = (window.top && window.top !== window) ? window.top : window.parent;
+          const ctrl = topWin && topWin.__IW_LAYER0_CONTROLLER__;
+          if (ctrl && typeof ctrl.enterStoryFrontend === 'function') {
+            ctrl.enterStoryFrontend({ pane: 'pane-realm', mapMode: 'sandbox2d', source: 'statusbar' });
+            return;
+          }
+          if (topWin && typeof topWin.postMessage === 'function') {
+            topWin.postMessage({ __iw_bridge__: true, cmd: 'ENTER_2D', pane: 'pane-realm', mapMode: 'sandbox2d', source: 'statusbar' }, '*');
+            return;
+          }
+        } catch (_) {}
+        try {
+          window.parent?.postMessage({ __iw_bridge__: true, cmd: 'ENTER_2D', pane: 'pane-realm', mapMode: 'sandbox2d', source: 'statusbar' }, '*');
+        } catch (_) {}
       });
 
       document.querySelectorAll('[data-qmode]').forEach((btn) => {

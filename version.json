@@ -5,11 +5,11 @@
   "license": "Proprietary — All Rights Reserved",
   "copyright": "Copyright (c) 2026 777 (QiQiQi). All Rights Reserved.",
   "antiRippingNotice": "Unauthorized card ripping, unpacking, decompilation, reverse engineering, scraping, asset/prompt extraction, repackaging, redistribution, resale, or AI model training using Innerworld is strictly prohibited without prior written permission from the author, 777 (QiQiQi).",
-  "version": "3.4.0",
-  "tag": "v3.4.0",
-  "updatedAt": "2026-12-25T01:04:25+08:00",
+  "version": "3.4.1",
+  "tag": "v3.4.1",
+  "updatedAt": "2026-12-25T01:45:39+08:00",
   "repo": "https://github.com/Pancho-P/Innerworld",
-  "cdnBase": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.4.0",
+  "cdnBase": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.4.1",
   "pagesLoaderUrl": "https://pancho-p.github.io/Innerworld/loader.js",
   "jsdelivrLoaderUrl": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@main/loader.js",
   "counts": {
@@ -31,8 +31,8 @@
       "sha256": "c0415c839545eb9d12901b93039bbde8ed58c1b7338282cb482e180b0d2501ea"
     },
     "app/Innerworld_App.html": {
-      "bytes": 716436,
-      "sha256": "1200e32b685ac3f967e47bdebacdddf65bbb761d18e5d027d6976779f69f584d"
+      "bytes": 720476,
+      "sha256": "6c805b632536baa28b26850ad7c58fc620b6f5a469221287734ab540fb4d978a"
     },
     "assets/cover.webp": {
       "bytes": 94138,
@@ -688,35 +688,35 @@
     },
     "loaders/02_mvu_zod_schema.js": {
       "bytes": 992,
-      "sha256": "a756c580576bc4f2222dbdd336424b5781dc7d1c9bd885db9b53fc8d69a69728"
+      "sha256": "a264407e7c1514fc8db39f37fb540fc1ab201cf0d34039855b758205d5fa2011"
     },
     "loaders/03_divine_engine.js": {
       "bytes": 990,
-      "sha256": "989f08f6cb643bb2f3993516da456f394723f3a39c75c4085dbb06fab75c039d"
+      "sha256": "3e51fa9f1e9e431217653488790212ee29aa2eafb2a6227220d771ae1ec239bd"
     },
     "loaders/04_theme_beautifier.js": {
       "bytes": 996,
-      "sha256": "14f6919d5e5f4d3a907441bb323c7976ecaa3c0b5c2cf6691fe90a688a3203c0"
+      "sha256": "d4143fd409e1a912498ca671722cdf2f8f06ec4b3d8fd2bfe2575717632b07bd"
     },
     "loaders/05_divine_eye_codex.js": {
       "bytes": 996,
-      "sha256": "7d9b5e03e5dda1791330ad75d86a77eb762c78c3d19686b2950fe2df2ac0ed97"
+      "sha256": "eff12beef8aea3123fe42058e28e1c11a8cc06c2976c292009f76165eef95ac8"
     },
     "loaders/06_chronicle_and_communicator.js": {
       "bytes": 1016,
-      "sha256": "ec463d32cbf62f55532ad02acf51d16fae2d75f6e01cfe72f118b0033ae830df"
+      "sha256": "ebe2e5e4797a81b8c736c99a5aee6dc174460d5450e74c0804a09f400e5db7b0"
     },
     "loaders/07_layer0_fullscreen.js": {
       "bytes": 998,
-      "sha256": "b84fff14daf49ebb7431fc185ef56898e6e86e9f19ffd7459196d2286a0d90fe"
+      "sha256": "8334865db2ca53ba0bad2489a2d8c7e2524e701096bf6ab50aea104bbcc13c11"
     },
     "README.md": {
       "bytes": 6604,
-      "sha256": "c495015714bbfa3472cbcefb73ed8ce6cbd7e47755e573f6ab0209e2b9b252c3"
+      "sha256": "4c7509c525a78dc4e027c83ecd05f486c6abb303c5eb4313206c783edd05d060"
     },
     "release.js": {
       "bytes": 2007,
-      "sha256": "4d3e07c2efb38e0b4d761b62cff344229fcb3a6fb5b5d8d4adf3d150a0e9863b"
+      "sha256": "9bf00002b8cc5fd8de94eedaaa379c82f90453d67c0e2ec96765059203ae3b84"
     },
     "scripts/02_mvu_zod_schema.js": {
       "bytes": 6106,
@@ -739,12 +739,12 @@
       "sha256": "29d907e5f2bd578097f5ad4da1f98b4641e378631baf4927614c46c9d5961b91"
     },
     "scripts/07_layer0_fullscreen.js": {
-      "bytes": 1245,
-      "sha256": "5eec842f2ca4f280c644b182363075a84eae7a7ec4d5850a2c236f1ac51fd5c8"
+      "bytes": 332715,
+      "sha256": "ba150fb6f9979f38c7d265e1944558df8e9254d1728b7605c8e8302a92625a90"
     },
     "tavern/fullscreen.mjs": {
-      "bytes": 17753,
-      "sha256": "74aec0c500f4dcac5158c07cdde8d9102bbc9b9fc4cb7490d5039407ab2ff9b1"
+      "bytes": 42892,
+      "sha256": "a18a546155e5b044d4883cb29774f7a1b456e5a975a53e0c3b65556d8c7ee93b"
     },
     "tavern/tavern-entry.mjs": {
       "bytes": 2581,
@@ -755,16 +755,16 @@
       "sha256": "21f5925a8118ced50455c61194be0f2b8c135849ffb55fdd6fcc31388ed381cd"
     },
     "ui/homepage.html": {
-      "bytes": 94109,
-      "sha256": "d10b2c835a3d79a569bb31757d9d9fe4f819d9e9bf5d2f450567f2b2cfe765c2"
+      "bytes": 106992,
+      "sha256": "2a9fa85d20836d3b9e3fdaa83c76dcf4d43e67fa70ea6c1774779c025fd32a6d"
     },
     "ui/statusbar.html": {
-      "bytes": 174252,
-      "sha256": "269b811c5946c7b9d9538a803c65601dd71bfb7c0101fe6ada4fb43e7456a049"
+      "bytes": 175524,
+      "sha256": "c4f0dda6eeabec275e44138f973ea6c29f938418743f18ebb4e2d0dc51897aa8"
     },
     "ui/statusbar_mobile.html": {
-      "bytes": 172088,
-      "sha256": "6c239169ed0b847c8fe0bf74ee7e6cb9fa9624bcf6bc815557b70d0bd1dbf94b"
+      "bytes": 173284,
+      "sha256": "9037759c0236f0e7eba5bad7b0f498b351bb268e2832ca7980fbc933dc1ec491"
     }
   }
 }
