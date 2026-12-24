@@ -12,10 +12,10 @@
  * Removing, altering, or obscuring this copyright notice is prohibited.
  */
 
-// Innerworld Hot-Update Release Pointer (Current Release: v3.3.2)
+// Innerworld Hot-Update Release Pointer (Current Release: v3.4.0)
 // Update release: tag a new release (e.g. v3.3.2), bump INNERWORLD_TAG, push to main.
 // Instant rollback: revert INNERWORLD_TAG to a previous tag and push to main.
-export const INNERWORLD_TAG = 'v3.3.2';
+export const INNERWORLD_TAG = 'v3.4.0';
 export const INNERWORLD_AUTHOR = '777 (QiQiQi)';
 export const INNERWORLD_COPYRIGHT = 'Copyright (c) 2026 777 (QiQiQi). All Rights Reserved.';
 export const INNERWORLD_NOTICE = 'Unauthorized card ripping, unpacking, decompilation, reverse engineering, scraping, asset/prompt extraction, repackaging, redistribution, resale, or AI model training using Innerworld is strictly prohibited without prior written permission from the author, 777 (QiQiQi).';

@@ -28,6 +28,7 @@ const MODULES = [
   'scripts/04_theme_beautifier.js',
   'scripts/05_divine_eye_codex.js',
   'scripts/06_chronicle_and_communicator.js',
+  'scripts/07_layer0_fullscreen.js',
 ];
 
 if (typeof window !== 'undefined') {

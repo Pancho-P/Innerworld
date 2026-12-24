@@ -5,11 +5,11 @@
   "license": "Proprietary — All Rights Reserved",
   "copyright": "Copyright (c) 2026 777 (QiQiQi). All Rights Reserved.",
   "antiRippingNotice": "Unauthorized card ripping, unpacking, decompilation, reverse engineering, scraping, asset/prompt extraction, repackaging, redistribution, resale, or AI model training using Innerworld is strictly prohibited without prior written permission from the author, 777 (QiQiQi).",
-  "version": "3.3.2",
-  "tag": "v3.3.2",
-  "updatedAt": "2026-12-18T04:00:30+08:00",
+  "version": "3.4.0",
+  "tag": "v3.4.0",
+  "updatedAt": "2026-12-25T01:04:25+08:00",
   "repo": "https://github.com/Pancho-P/Innerworld",
-  "cdnBase": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.3.2",
+  "cdnBase": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.4.0",
   "pagesLoaderUrl": "https://pancho-p.github.io/Innerworld/loader.js",
   "jsdelivrLoaderUrl": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@main/loader.js",
   "counts": {
@@ -20,13 +20,23 @@
     "imageHostUrls": 34,
     "embeddedRelics": 8,
     "characters": 27,
-    "hotScripts": 5,
-    "uiTemplates": 4
+    "hotScripts": 6,
+    "uiTemplates": 4,
+    "layer0UiTextures": 24,
+    "layer0UiTexturesBytes": 1519080
   },
   "files": {
     ".gitignore": {
       "bytes": 58,
       "sha256": "c0415c839545eb9d12901b93039bbde8ed58c1b7338282cb482e180b0d2501ea"
+    },
+    "app/Innerworld_App.html": {
+      "bytes": 716436,
+      "sha256": "1200e32b685ac3f967e47bdebacdddf65bbb761d18e5d027d6976779f69f584d"
+    },
+    "assets/cover.webp": {
+      "bytes": 94138,
+      "sha256": "bb364fa53b30d44f0113eb7df4eefdc6544c206eb9695eb1260ba8c97f2e02cc"
     },
     "assets/portraits_v33/astrea_aroused.webp": {
       "bytes": 704580,
@@ -532,6 +542,102 @@
       "bytes": 25121,
       "sha256": "2f89e3ccb1bdda3220db11cef3196e80682453878f0043843b7ee4b6c0d299d2"
     },
+    "assets/v52_ui_tex/blueprint.webp": {
+      "bytes": 77846,
+      "sha256": "9b59f460b7c0af4b47758915739ce442fe5ac7149da39ce40e4270fd98253a4f"
+    },
+    "assets/v52_ui_tex/campfire.webp": {
+      "bytes": 32476,
+      "sha256": "3f4d1545f9ae09cbce767bf64b0b7d2f2c00c992995735e6d77109d3baaf626e"
+    },
+    "assets/v52_ui_tex/crest.webp": {
+      "bytes": 44636,
+      "sha256": "3a6150d5da9ab9d8da419b0b4707745766ddbd76e3f16e92b26c45673e4fee3c"
+    },
+    "assets/v52_ui_tex/decree_wax.webp": {
+      "bytes": 45022,
+      "sha256": "94c99ede27356e169896e53ce89282fcbe7c47182e0bf8b2c52b1dc3b52e1b3e"
+    },
+    "assets/v52_ui_tex/forge.webp": {
+      "bytes": 73368,
+      "sha256": "edbaf4212ba389fcab9101ac41199b147dfdb368addf2faca19eb25883955b4f"
+    },
+    "assets/v52_ui_tex/l0_cover.webp": {
+      "bytes": 94138,
+      "sha256": "bb364fa53b30d44f0113eb7df4eefdc6544c206eb9695eb1260ba8c97f2e02cc"
+    },
+    "assets/v52_ui_tex/l0_e1_throne.webp": {
+      "bytes": 108806,
+      "sha256": "3e1111c74b2cb224ed09f5d08a1357902851b39da5a292c3e9d39bf1d7da2b30"
+    },
+    "assets/v52_ui_tex/l0_e2_furnace.webp": {
+      "bytes": 57452,
+      "sha256": "8b0424eb435fbdbb2ffb5a298f75cf004393ca2bc1e4b96b247fe904f21d0abb"
+    },
+    "assets/v52_ui_tex/l0_e3_sakura.webp": {
+      "bytes": 88908,
+      "sha256": "8c2c299482ca37bb057528aece241ff1521943cccde52fec472f56a61af2aed9"
+    },
+    "assets/v52_ui_tex/l0_e4_winery.webp": {
+      "bytes": 72598,
+      "sha256": "0f7b6b71deb35abd78805ec0597d59aa5e83cc474b5097ec83e4bd01a90636f6"
+    },
+    "assets/v52_ui_tex/l0_e5_pass.webp": {
+      "bytes": 84048,
+      "sha256": "c7e0895c86bd304256bc58a81dd050284d8f5e6c5a7368e627810b8753ce3149"
+    },
+    "assets/v52_ui_tex/l0_e6_lab.webp": {
+      "bytes": 83914,
+      "sha256": "94f941c9d5dcab9dd384d93300ace23dbf6e8f48d2f8ff0cee3bdcc723bad4ea"
+    },
+    "assets/v52_ui_tex/l0_e7_observatory.webp": {
+      "bytes": 85380,
+      "sha256": "a9d12a5b7fbb9ee1e685818dc3bcbca1131874948483c053d62cef4c2d278f3e"
+    },
+    "assets/v52_ui_tex/lockdial.webp": {
+      "bytes": 61424,
+      "sha256": "f5a310b5ba206c617dcfc765629a3ba8d257065c25a7c3ab5c9ead376a0ceaea"
+    },
+    "assets/v52_ui_tex/nebula.webp": {
+      "bytes": 45900,
+      "sha256": "a328daebda4f23c4ad95c6c2edf375620cbff852e97b9e344c3a1923ac743cc9"
+    },
+    "assets/v52_ui_tex/opening_hero.webp": {
+      "bytes": 117808,
+      "sha256": "4bd9885a8a82af1c16782602f3c5ef11f32b05732c881d779f10d81d80876c90"
+    },
+    "assets/v52_ui_tex/portal_gate.webp": {
+      "bytes": 75574,
+      "sha256": "8999bc84c2d2c196933d8d827c1c3be375f3a79e421a13cf43fa96a59d6fcac5"
+    },
+    "assets/v52_ui_tex/stones.webp": {
+      "bytes": 65500,
+      "sha256": "abc2f5b8cd6534ab99ffcfecdca79e7220ce2d834d0dee6d3335b00e5771bd26"
+    },
+    "assets/v52_ui_tex/vessel_dual_soul.webp": {
+      "bytes": 22998,
+      "sha256": "9b16bf8ac5518d2dc1563ff944cd07e783c221ad1fdc17ce1e4691ac1851c7d0"
+    },
+    "assets/v52_ui_tex/vessel_star_spirit.webp": {
+      "bytes": 23112,
+      "sha256": "78ba44a364ccac1fb1705972deceb4635bea0ff5aecf8d362eeacfaaa8016dc6"
+    },
+    "assets/v52_ui_tex/vessel_true_god.webp": {
+      "bytes": 26012,
+      "sha256": "b5391048d11cbed6c4a9e5a4887695e4026e866d3988afa5f95aad75ad7cd5bc"
+    },
+    "assets/v52_ui_tex/vessel_zero_null.webp": {
+      "bytes": 20148,
+      "sha256": "b042de18b1c1209b5c45313b7bf167b8cea86fe981d5a2953eb3447584742f86"
+    },
+    "assets/v52_ui_tex/vow_scale.webp": {
+      "bytes": 44038,
+      "sha256": "144363d2c092ea4e3588fe94b1d7c38cec303f53c6b00294e5bc59e9a1d6b2d4"
+    },
+    "assets/v52_ui_tex/wordwall.webp": {
+      "bytes": 67974,
+      "sha256": "da634dc63a816f958d63cdb175262f4cbe05af8c9b045a02eba028f19502cd66"
+    },
     "COPYRIGHT.md": {
       "bytes": 2308,
       "sha256": "095dbc57e4577fdb5bc4396cd44eb65f8f35caa5bfd7c3712b4599553421b17f"
@@ -568,41 +674,49 @@
       "bytes": 11276,
       "sha256": "8eadd709453ba3eef03f045d617d5c63f1b86c316cd71b3871c2c6ee51225653"
     },
+    "fullscreen_loader.js": {
+      "bytes": 1075,
+      "sha256": "df298968d0f7c8260f78b2c42844589327e35bf4dae598c781a4f654e7adb301"
+    },
     "LICENSE": {
       "bytes": 2257,
       "sha256": "7dab5df78bbecb7b84de8f97e3a8264781a479e33c6658bb5a70b58dff8460fc"
     },
     "loader.js": {
-      "bytes": 1872,
-      "sha256": "698e5a9323ce156a502134d2340d06f9bc6cde60027c442b126749e10fdc3bda"
+      "bytes": 1910,
+      "sha256": "388999c9fa067cbe1a3398276c06c2e75f47d17c6e087dc262e7efca30f50f85"
     },
     "loaders/02_mvu_zod_schema.js": {
       "bytes": 992,
-      "sha256": "b03da8a1b13b052dd946ec77dc58aacff21c2afa655b8dbc02fa1d7f3eb5ef4a"
+      "sha256": "a756c580576bc4f2222dbdd336424b5781dc7d1c9bd885db9b53fc8d69a69728"
     },
     "loaders/03_divine_engine.js": {
       "bytes": 990,
-      "sha256": "a668005e5e36ebf2e50e422c2ccf2f7cabe158caa5fa5d549ae0c48b24383588"
+      "sha256": "989f08f6cb643bb2f3993516da456f394723f3a39c75c4085dbb06fab75c039d"
     },
     "loaders/04_theme_beautifier.js": {
       "bytes": 996,
-      "sha256": "ab0e8d87f0f1f96d9ca6818883ddae4f0b6fddf68c69111644d56a40f8972f67"
+      "sha256": "14f6919d5e5f4d3a907441bb323c7976ecaa3c0b5c2cf6691fe90a688a3203c0"
     },
     "loaders/05_divine_eye_codex.js": {
       "bytes": 996,
-      "sha256": "1804435f990f9d9bc8e69c2da9f2692fc4bec1cf0771e61d28f50c65e6ca0b30"
+      "sha256": "7d9b5e03e5dda1791330ad75d86a77eb762c78c3d19686b2950fe2df2ac0ed97"
     },
     "loaders/06_chronicle_and_communicator.js": {
       "bytes": 1016,
-      "sha256": "aa80545fcfa8dcbd124c213302721a585db8695d56298d62cf64b86f895ce34d"
+      "sha256": "ec463d32cbf62f55532ad02acf51d16fae2d75f6e01cfe72f118b0033ae830df"
+    },
+    "loaders/07_layer0_fullscreen.js": {
+      "bytes": 998,
+      "sha256": "b84fff14daf49ebb7431fc185ef56898e6e86e9f19ffd7459196d2286a0d90fe"
     },
     "README.md": {
       "bytes": 6604,
-      "sha256": "890fddbc8af91ec8559865de9d0ce1c880fb57f251277a3d377f31df9abfd419"
+      "sha256": "c495015714bbfa3472cbcefb73ed8ce6cbd7e47755e573f6ab0209e2b9b252c3"
     },
     "release.js": {
       "bytes": 2007,
-      "sha256": "156a1e5b8689b66e19a49b5c6890a3f5590f876bd8bbccb0734ba66c8a079f83"
+      "sha256": "4d3e07c2efb38e0b4d761b62cff344229fcb3a6fb5b5d8d4adf3d150a0e9863b"
     },
     "scripts/02_mvu_zod_schema.js": {
       "bytes": 6106,
@@ -623,6 +737,18 @@
     "scripts/06_chronicle_and_communicator.js": {
       "bytes": 77366,
       "sha256": "29d907e5f2bd578097f5ad4da1f98b4641e378631baf4927614c46c9d5961b91"
+    },
+    "scripts/07_layer0_fullscreen.js": {
+      "bytes": 1245,
+      "sha256": "5eec842f2ca4f280c644b182363075a84eae7a7ec4d5850a2c236f1ac51fd5c8"
+    },
+    "tavern/fullscreen.mjs": {
+      "bytes": 17753,
+      "sha256": "74aec0c500f4dcac5158c07cdde8d9102bbc9b9fc4cb7490d5039407ab2ff9b1"
+    },
+    "tavern/tavern-entry.mjs": {
+      "bytes": 2581,
+      "sha256": "eb73a64c1ca4da5c9d20340c16deeadbc6b52261a5ccfc3ace37ecac98df7ea1"
     },
     "ui/divine_clash.html": {
       "bytes": 100205,
