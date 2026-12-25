@@ -5,11 +5,11 @@
   "license": "Proprietary — All Rights Reserved",
   "copyright": "Copyright (c) 2026 777 (QiQiQi). All Rights Reserved.",
   "antiRippingNotice": "Unauthorized card ripping, unpacking, decompilation, reverse engineering, scraping, asset/prompt extraction, repackaging, redistribution, resale, or AI model training using Innerworld is strictly prohibited without prior written permission from the author, 777 (QiQiQi).",
-  "version": "3.4.1",
-  "tag": "v3.4.1",
-  "updatedAt": "2026-12-25T01:45:39+08:00",
+  "version": "3.4.2",
+  "tag": "v3.4.2",
+  "updatedAt": "2026-12-25T15:33:49+08:00",
   "repo": "https://github.com/Pancho-P/Innerworld",
-  "cdnBase": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.4.1",
+  "cdnBase": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@v3.4.2",
   "pagesLoaderUrl": "https://pancho-p.github.io/Innerworld/loader.js",
   "jsdelivrLoaderUrl": "https://testingcf.jsdelivr.net/gh/Pancho-P/Innerworld@main/loader.js",
   "counts": {
@@ -715,8 +715,8 @@
       "sha256": "4c7509c525a78dc4e027c83ecd05f486c6abb303c5eb4313206c783edd05d060"
     },
     "release.js": {
-      "bytes": 2007,
-      "sha256": "9bf00002b8cc5fd8de94eedaaa379c82f90453d67c0e2ec96765059203ae3b84"
+      "bytes": 1967,
+      "sha256": "afa75e6951e16a9ea39deff83f29762a2e3dcb608540c1dcd7bb569863955d56"
     },
     "scripts/02_mvu_zod_schema.js": {
       "bytes": 6106,
@@ -765,6 +765,10 @@
     "ui/statusbar_mobile.html": {
       "bytes": 173284,
       "sha256": "9037759c0236f0e7eba5bad7b0f498b351bb268e2832ca7980fbc933dc1ec491"
+    },
+    "media/promo-pv.mp4": {
+      "bytes": 18429453,
+      "sha256": "ca439708311a5bfde0151c63918f0e719969ceb91ff6068a9972ef64423f8dd2"
     }
   }
 }
